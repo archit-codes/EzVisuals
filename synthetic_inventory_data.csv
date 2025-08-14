@@ -1,0 +1,1001 @@
+Row ID,Order ID,Order Date,Ship Date,Ship Mode,Customer ID,Customer Name,Segment,Country,City,State,Postal Code,Region,Product ID,Category,Sub-Category,Sales,Quantity,Discount,Profit
+1,ORD-3270,2023-01-01,2023-01-02,First Class,CUST-266,Leslie Lee,Consumer,United States,Port Michelleburgh,West Virginia,17424,Central,PROD-4865,Technology,Tables,12.92,20,0.33,159.93
+2,ORD-9939,2023-01-02,2023-01-03,Second Class,CUST-489,William Ford,Consumer,United States,West Anthony,Georgia,56374,West,PROD-7280,Technology,Storage,311.88,6,0.16,347.21
+3,ORD-9156,2023-01-03,2023-01-04,Standard Class,CUST-650,Robert Fox,Consumer,United States,West Robert,Nebraska,78304,Central,PROD-1697,Office Supplies,Appliances,417.91,10,0.38,34.18
+4,ORD-2721,2023-01-04,2023-01-05,Second Class,CUST-621,Cheryl Alvarez,Home Office,United States,Kellystad,Arizona,48980,West,PROD-5025,Furniture,Chairs,462.7,18,0.06,114.63
+5,ORD-7840,2023-01-05,2023-01-06,Standard Class,CUST-522,Sherri Anderson,Home Office,United States,East Wesleyview,Illinois,12145,Central,PROD-9293,Furniture,Chairs,189.23,16,0.5,140.71
+6,ORD-7307,2023-01-06,2023-01-07,First Class,CUST-768,Manuel Nolan,Corporate,United States,Markmouth,Nebraska,90552,Central,PROD-9225,Office Supplies,Binders,152.67,14,0.33,160.24
+7,ORD-7738,2023-01-07,2023-01-08,Same Day,CUST-122,Timothy Mcclain,Corporate,United States,Terryland,Tennessee,88312,East,PROD-1429,Office Supplies,Storage,953.54,12,0.07,265.52
+8,ORD-6077,2023-01-08,2023-01-09,First Class,CUST-196,Richard Foley,Home Office,United States,Lake Jesse,Arizona,55467,East,PROD-7182,Technology,Phones,850.19,15,0.11,64.33
+9,ORD-9874,2023-01-09,2023-01-10,First Class,CUST-995,Daniel Thomas,Home Office,United States,West Tracey,Indiana,56945,South,PROD-6261,Furniture,Tables,714.82,16,0.36,265.8
+10,ORD-7015,2023-01-10,2023-01-11,Standard Class,CUST-299,Robin Tucker,Consumer,United States,East Kenneth,Michigan,98883,West,PROD-2190,Technology,Storage,143.11,16,0.35,200.49
+11,ORD-7270,2023-01-11,2023-01-12,First Class,CUST-744,Kelly Brown,Consumer,United States,Port Alexandria,New Jersey,55346,West,PROD-6292,Furniture,Accessories,333.76,8,0.48,367.68
+12,ORD-9762,2023-01-12,2023-01-13,Standard Class,CUST-997,Loretta Smith,Consumer,United States,Quinnborough,New York,63681,South,PROD-2885,Furniture,Storage,353.64,8,0.46,271.97
+13,ORD-2405,2023-01-13,2023-01-14,Second Class,CUST-854,William Henderson,Corporate,United States,Lake Jeffburgh,Connecticut,86258,East,PROD-1238,Furniture,Phones,76.39,3,0.2,205.78
+14,ORD-9311,2023-01-14,2023-01-15,First Class,CUST-772,James Pittman,Consumer,United States,Lake Paula,Pennsylvania,25299,West,PROD-1617,Technology,Accessories,149.14,20,0.05,101.64
+15,ORD-7674,2023-01-15,2023-01-16,Second Class,CUST-889,Ashley Bailey,Corporate,United States,Michaelfort,Montana,78958,East,PROD-6412,Furniture,Appliances,671.83,3,0.21,487.97
+16,ORD-7019,2023-01-16,2023-01-17,Second Class,CUST-465,Vincent Martinez,Home Office,United States,Lake Biancaburgh,Connecticut,73596,West,PROD-3680,Furniture,Appliances,231.0,20,0.01,13.65
+17,ORD-4492,2023-01-17,2023-01-18,Second Class,CUST-189,Rachel Black,Corporate,United States,New Ashley,Louisiana,41422,Central,PROD-6573,Furniture,Storage,520.42,19,0.36,133.08
+18,ORD-9647,2023-01-18,2023-01-19,Second Class,CUST-489,Kara Jimenez,Consumer,United States,Lake Nathan,Nevada,11354,Central,PROD-2571,Furniture,Tables,424.52,14,0.32,358.3
+19,ORD-1774,2023-01-19,2023-01-20,First Class,CUST-669,Michelle Kim,Home Office,United States,Port Joshua,Rhode Island,57394,East,PROD-3109,Office Supplies,Storage,986.32,9,0.21,69.42
+20,ORD-3968,2023-01-20,2023-01-21,Standard Class,CUST-797,Mary Ramsey,Home Office,United States,West Andreamouth,Oklahoma,76715,Central,PROD-2178,Technology,Storage,163.0,8,0.36,217.75
+21,ORD-4354,2023-01-21,2023-01-22,Second Class,CUST-435,Elijah Wolf,Home Office,United States,Port Barry,Texas,81324,South,PROD-2263,Technology,Phones,113.92,4,0.47,314.21
+22,ORD-6707,2023-01-22,2023-01-23,Same Day,CUST-948,Patricia Smith,Home Office,United States,South James,Arkansas,58875,South,PROD-6364,Furniture,Phones,487.36,10,0.05,458.48
+23,ORD-5767,2023-01-23,2023-01-24,Second Class,CUST-605,Zachary Castillo II,Consumer,United States,Alexisstad,Nevada,21992,South,PROD-2334,Technology,Phones,186.77,20,0.5,440.07
+24,ORD-8410,2023-01-24,2023-01-25,Second Class,CUST-783,Kelly Hall,Corporate,United States,Port Ryanberg,North Carolina,33084,Central,PROD-7531,Office Supplies,Appliances,491.59,19,0.15,310.32
+25,ORD-3572,2023-01-25,2023-01-26,First Class,CUST-934,Kenneth Contreras,Corporate,United States,Matthewshire,Oregon,13642,West,PROD-7955,Technology,Appliances,339.39,5,0.4,231.89
+26,ORD-1523,2023-01-26,2023-01-27,Same Day,CUST-258,Douglas Powers,Corporate,United States,North Lori,Louisiana,93293,Central,PROD-6342,Technology,Accessories,256.46,8,0.21,35.36
+27,ORD-4940,2023-01-27,2023-01-28,Standard Class,CUST-328,Rachel Smith,Consumer,United States,Gomezhaven,Michigan,20463,Central,PROD-3454,Technology,Phones,974.37,7,0.43,112.38
+28,ORD-7855,2023-01-28,2023-01-29,Second Class,CUST-111,Joshua Dean,Consumer,United States,North Sean,Maryland,10220,South,PROD-3961,Furniture,Tables,788.51,15,0.17,-3.35
+29,ORD-3767,2023-01-29,2023-01-30,Same Day,CUST-678,Victoria Hoffman,Home Office,United States,South Mariah,Michigan,34226,West,PROD-3516,Technology,Appliances,884.69,9,0.08,379.66
+30,ORD-7934,2023-01-30,2023-01-31,Standard Class,CUST-950,Carol King,Corporate,United States,New Amandachester,Rhode Island,27508,West,PROD-6072,Furniture,Phones,302.82,18,0.02,488.25
+31,ORD-6723,2023-01-31,2023-02-01,Second Class,CUST-803,Gary Cohen,Corporate,United States,East Denniston,Washington,18656,South,PROD-3317,Office Supplies,Binders,287.15,3,0.32,18.18
+32,ORD-7688,2023-02-01,2023-02-02,Same Day,CUST-792,Jose Rubio,Consumer,United States,Lake Davidhaven,Maine,24612,South,PROD-3230,Office Supplies,Accessories,150.17,9,0.09,98.67
+33,ORD-5538,2023-02-02,2023-02-03,Second Class,CUST-730,David Diaz,Consumer,United States,West Elizabeth,Mississippi,52226,East,PROD-9694,Technology,Tables,199.55,12,0.16,26.18
+34,ORD-5960,2023-02-03,2023-02-04,Second Class,CUST-883,Deanna Hill,Consumer,United States,Carterfort,Iowa,61595,South,PROD-7518,Furniture,Chairs,569.12,16,0.06,53.77
+35,ORD-4000,2023-02-04,2023-02-05,Standard Class,CUST-626,Curtis Foster,Corporate,United States,North Antoniomouth,West Virginia,79336,East,PROD-7393,Office Supplies,Binders,549.3,7,0.24,2.88
+36,ORD-2166,2023-02-05,2023-02-06,Same Day,CUST-822,Douglas Robinson,Home Office,United States,Amandaberg,Georgia,99604,East,PROD-8708,Office Supplies,Appliances,870.44,16,0.45,433.45
+37,ORD-3879,2023-02-06,2023-02-07,Second Class,CUST-489,Peter Rogers,Corporate,United States,East Katrinafort,North Dakota,46544,West,PROD-3786,Furniture,Chairs,652.03,14,0.45,359.17
+38,ORD-1842,2023-02-07,2023-02-08,Standard Class,CUST-600,David Pierce,Corporate,United States,Scottmouth,Maine,83900,Central,PROD-2603,Technology,Chairs,533.34,10,0.35,362.15
+39,ORD-9440,2023-02-08,2023-02-09,First Class,CUST-914,Stephanie Allen,Home Office,United States,Juliefurt,Texas,83031,South,PROD-2626,Technology,Storage,933.45,4,0.49,329.53
+40,ORD-7890,2023-02-09,2023-02-10,Standard Class,CUST-531,Vicki Massey,Home Office,United States,Lindafurt,Connecticut,66681,East,PROD-3909,Office Supplies,Phones,283.93,8,0.28,196.75
+41,ORD-7836,2023-02-10,2023-02-11,Same Day,CUST-936,Patrick Hunt,Corporate,United States,Port Jessica,Florida,89448,West,PROD-2839,Technology,Appliances,281.6,3,0.28,221.09
+42,ORD-8350,2023-02-11,2023-02-12,First Class,CUST-154,Brad Hopkins,Corporate,United States,Mooreport,Wisconsin,68416,Central,PROD-1816,Furniture,Tables,692.8,16,0.13,332.6
+43,ORD-9202,2023-02-12,2023-02-13,Standard Class,CUST-467,Paul Quinn,Home Office,United States,Joshuafurt,Oklahoma,96313,Central,PROD-3857,Furniture,Accessories,806.25,8,0.2,139.47
+44,ORD-5855,2023-02-13,2023-02-14,First Class,CUST-880,Michelle Gomez,Home Office,United States,South Justinfurt,Idaho,34266,East,PROD-4832,Technology,Chairs,180.21,6,0.27,-29.01
+45,ORD-4457,2023-02-14,2023-02-15,Same Day,CUST-792,Jeffrey Johnson,Corporate,United States,New Davidtown,Michigan,26505,South,PROD-7831,Furniture,Binders,816.09,4,0.45,206.74
+46,ORD-6539,2023-02-15,2023-02-16,Second Class,CUST-842,John Armstrong,Corporate,United States,Lake Danielmouth,Alaska,92383,Central,PROD-7988,Office Supplies,Appliances,401.29,14,0.38,291.26
+47,ORD-8644,2023-02-16,2023-02-17,First Class,CUST-287,Anthony Sanders,Corporate,United States,Rosemouth,Vermont,92833,South,PROD-1981,Furniture,Binders,246.76,1,0.18,293.15
+48,ORD-6996,2023-02-17,2023-02-18,First Class,CUST-452,Sheri Griffin,Consumer,United States,South Dannymouth,Washington,22047,West,PROD-2800,Office Supplies,Binders,363.72,8,0.23,233.24
+49,ORD-3091,2023-02-18,2023-02-19,First Class,CUST-447,Ellen Morgan,Home Office,United States,Gonzalezshire,Montana,68015,East,PROD-2271,Furniture,Appliances,169.32,4,0.46,420.88
+50,ORD-5811,2023-02-19,2023-02-20,First Class,CUST-965,April Brock,Corporate,United States,Juanstad,Pennsylvania,20308,South,PROD-4388,Technology,Phones,491.07,8,0.22,192.78
+51,ORD-7993,2023-02-20,2023-02-21,Same Day,CUST-344,Daniel Todd,Consumer,United States,Campbellmouth,Idaho,91927,Central,PROD-3604,Office Supplies,Binders,853.61,3,0.06,218.87
+52,ORD-3668,2023-02-21,2023-02-22,Same Day,CUST-333,Gina Henderson,Consumer,United States,West Ernest,Florida,23843,West,PROD-3626,Technology,Accessories,811.11,20,0.13,421.89
+53,ORD-4964,2023-02-22,2023-02-23,Second Class,CUST-145,Henry Richardson,Consumer,United States,Murphymouth,Kansas,68102,East,PROD-7637,Office Supplies,Appliances,202.32,20,0.1,-2.25
+54,ORD-7605,2023-02-23,2023-02-24,Second Class,CUST-789,Kayla Bernard,Corporate,United States,Mullenton,Kansas,93541,Central,PROD-4198,Technology,Tables,65.13,12,0.1,-36.21
+55,ORD-3443,2023-02-24,2023-02-25,Same Day,CUST-965,Paul Hall,Home Office,United States,North Andrewburgh,Washington,23773,South,PROD-9178,Office Supplies,Accessories,263.72,6,0.19,130.42
+56,ORD-1071,2023-02-25,2023-02-26,First Class,CUST-308,Peter Parker,Corporate,United States,East Ashley,Georgia,13729,East,PROD-5731,Furniture,Accessories,863.9,13,0.29,65.92
+57,ORD-5513,2023-02-26,2023-02-27,Same Day,CUST-552,Donna Williams,Consumer,United States,Port Michaelborough,Montana,84867,West,PROD-4243,Furniture,Phones,934.41,19,0.18,149.34
+58,ORD-2348,2023-02-27,2023-02-28,Standard Class,CUST-590,Bryan Green,Consumer,United States,Brianburgh,Texas,48827,South,PROD-2350,Office Supplies,Appliances,655.62,2,0.37,257.9
+59,ORD-7994,2023-02-28,2023-03-01,Standard Class,CUST-973,Morgan Hurst,Corporate,United States,West Rachaelside,Vermont,88790,South,PROD-8912,Technology,Binders,68.7,14,0.27,346.35
+60,ORD-3277,2023-03-01,2023-03-02,Second Class,CUST-461,Alyssa Carter,Corporate,United States,Thompsonview,Kentucky,28636,West,PROD-6749,Furniture,Appliances,724.84,1,0.46,380.63
+61,ORD-7455,2023-03-02,2023-03-03,First Class,CUST-898,Sandra Harris,Home Office,United States,New Stephenbury,Maryland,72560,Central,PROD-3904,Furniture,Chairs,301.91,17,0.18,-29.96
+62,ORD-1941,2023-03-03,2023-03-04,Standard Class,CUST-585,William Hernandez,Corporate,United States,Youngbury,Alabama,82218,West,PROD-1342,Furniture,Binders,241.84,18,0.02,270.04
+63,ORD-4751,2023-03-04,2023-03-05,First Class,CUST-945,Meagan Ray,Consumer,United States,Barryburgh,Tennessee,64587,West,PROD-3093,Office Supplies,Appliances,380.73,8,0.15,79.57
+64,ORD-8068,2023-03-05,2023-03-06,Second Class,CUST-426,Kyle Barrett,Consumer,United States,East Jared,West Virginia,37119,West,PROD-2487,Furniture,Storage,643.04,18,0.34,-44.49
+65,ORD-3992,2023-03-06,2023-03-07,First Class,CUST-576,Kevin Castillo,Corporate,United States,Gabrielview,Nevada,60422,South,PROD-1517,Technology,Tables,219.4,12,0.14,393.22
+66,ORD-3488,2023-03-07,2023-03-08,Second Class,CUST-795,Matthew Freeman,Home Office,United States,Barbarafurt,New York,99753,East,PROD-8134,Technology,Binders,854.91,2,0.36,44.93
+67,ORD-7716,2023-03-08,2023-03-09,Second Class,CUST-736,Amy Boyd,Consumer,United States,Dianaberg,North Carolina,98049,East,PROD-8362,Technology,Storage,881.57,18,0.17,-22.66
+68,ORD-3478,2023-03-09,2023-03-10,First Class,CUST-948,Keith Gonzalez,Consumer,United States,Williamsland,Rhode Island,61781,West,PROD-7059,Furniture,Storage,197.76,10,0.17,187.98
+69,ORD-2007,2023-03-10,2023-03-11,Same Day,CUST-419,Lee Bailey,Home Office,United States,Paulfurt,Louisiana,37211,South,PROD-2663,Office Supplies,Appliances,202.91,8,0.31,340.16
+70,ORD-8425,2023-03-11,2023-03-12,Second Class,CUST-460,Ann Hughes,Home Office,United States,Gonzalezview,New Hampshire,74894,East,PROD-8822,Technology,Accessories,265.87,9,0.34,343.7
+71,ORD-3001,2023-03-12,2023-03-13,Standard Class,CUST-852,John Johnston,Corporate,United States,Katelynside,Alaska,42854,West,PROD-5577,Furniture,Binders,251.26,10,0.22,298.31
+72,ORD-8873,2023-03-13,2023-03-14,Standard Class,CUST-714,Teresa Frey,Corporate,United States,Saraburgh,Colorado,92712,South,PROD-1991,Furniture,Accessories,919.72,8,0.18,-8.21
+73,ORD-4529,2023-03-14,2023-03-15,Second Class,CUST-289,Karen Mcknight,Consumer,United States,Priceborough,Nevada,19544,East,PROD-3913,Technology,Appliances,235.88,20,0.39,279.16
+74,ORD-7345,2023-03-15,2023-03-16,Same Day,CUST-283,Jamie Smith,Consumer,United States,Williamsview,Maine,16561,South,PROD-9461,Technology,Chairs,43.36,7,0.46,209.34
+75,ORD-5275,2023-03-16,2023-03-17,First Class,CUST-500,Nicholas Kelly,Home Office,United States,Jesseton,Kentucky,45271,West,PROD-3656,Technology,Tables,143.53,5,0.03,76.93
+76,ORD-8303,2023-03-17,2023-03-18,Second Class,CUST-256,Justin Nguyen,Corporate,United States,Colemanville,Colorado,52821,West,PROD-2860,Furniture,Binders,31.24,18,0.49,295.99
+77,ORD-2720,2023-03-18,2023-03-19,Same Day,CUST-549,Lauren Lopez,Corporate,United States,East Austin,Idaho,38639,East,PROD-9774,Technology,Appliances,75.79,20,0.4,78.39
+78,ORD-4494,2023-03-19,2023-03-20,Standard Class,CUST-833,Jeremy Murphy,Consumer,United States,New Tanya,Virginia,27963,East,PROD-4537,Office Supplies,Storage,136.54,9,0.16,34.18
+79,ORD-7033,2023-03-20,2023-03-21,Second Class,CUST-680,William Turner,Home Office,United States,New Jennifertown,Nevada,10730,Central,PROD-7479,Office Supplies,Appliances,98.95,1,0.5,374.18
+80,ORD-7708,2023-03-21,2023-03-22,Second Class,CUST-568,Joshua Perkins,Corporate,United States,Gonzalezberg,New York,82311,Central,PROD-2568,Furniture,Chairs,994.57,10,0.25,245.71
+81,ORD-6974,2023-03-22,2023-03-23,Second Class,CUST-889,Frederick Dyer,Consumer,United States,Thomasfurt,New Mexico,21274,East,PROD-5111,Office Supplies,Tables,716.34,12,0.47,480.64
+82,ORD-1918,2023-03-23,2023-03-24,Second Class,CUST-223,Susan Chen,Home Office,United States,Samanthahaven,Vermont,95566,South,PROD-3016,Office Supplies,Binders,283.78,14,0.39,230.43
+83,ORD-8565,2023-03-24,2023-03-25,Same Day,CUST-709,Jacqueline Watson PhD,Consumer,United States,Lake Sarah,New Mexico,61276,East,PROD-5468,Furniture,Phones,309.26,17,0.1,390.1
+84,ORD-7425,2023-03-25,2023-03-26,First Class,CUST-328,Sierra Rich,Consumer,United States,Port James,Nebraska,52689,Central,PROD-9436,Office Supplies,Binders,135.72,3,0.21,-32.54
+85,ORD-5143,2023-03-26,2023-03-27,Same Day,CUST-956,Dr. Eric Gutierrez Jr.,Home Office,United States,Port Tammy,New York,80651,Central,PROD-6962,Office Supplies,Accessories,288.73,20,0.08,259.73
+86,ORD-6691,2023-03-27,2023-03-28,Same Day,CUST-893,Mary Santiago,Home Office,United States,Douglashaven,Iowa,19511,West,PROD-7741,Technology,Appliances,630.76,3,0.48,212.73
+87,ORD-3467,2023-03-28,2023-03-29,Same Day,CUST-210,Adam Williams,Consumer,United States,Port Nathan,Georgia,37503,West,PROD-3268,Furniture,Appliances,527.0,9,0.49,53.66
+88,ORD-8073,2023-03-29,2023-03-30,First Class,CUST-387,Ryan Reed,Consumer,United States,Cannonview,Montana,16142,South,PROD-6556,Technology,Appliances,853.66,13,0.28,255.39
+89,ORD-4241,2023-03-30,2023-03-31,Same Day,CUST-295,Joyce Freeman,Home Office,United States,North Elizabeth,Colorado,82307,South,PROD-3744,Office Supplies,Tables,680.51,8,0.06,201.3
+90,ORD-1618,2023-03-31,2023-04-01,First Class,CUST-124,Justin Clark,Home Office,United States,Erinmouth,Kansas,86955,South,PROD-5617,Office Supplies,Binders,82.32,8,0.11,357.92
+91,ORD-8241,2023-04-01,2023-04-02,Second Class,CUST-732,Lauren Harris,Home Office,United States,Duncanmouth,New Mexico,59919,South,PROD-6058,Technology,Chairs,888.66,1,0.36,152.08
+92,ORD-7685,2023-04-02,2023-04-03,First Class,CUST-684,Nicholas Lewis,Corporate,United States,Hunterburgh,Texas,70871,Central,PROD-9637,Office Supplies,Tables,489.59,19,0.36,209.86
+93,ORD-4309,2023-04-03,2023-04-04,Second Class,CUST-557,Heather Wilcox,Home Office,United States,North Nicholasshire,Kentucky,31555,East,PROD-4392,Technology,Storage,481.66,10,0.32,162.52
+94,ORD-9812,2023-04-04,2023-04-05,Same Day,CUST-253,Jeremiah West,Consumer,United States,North Jenniferside,Georgia,97177,South,PROD-4617,Technology,Accessories,510.87,1,0.06,499.94
+95,ORD-5260,2023-04-05,2023-04-06,Standard Class,CUST-138,Raymond Sellers,Corporate,United States,Robertshire,Oregon,41847,East,PROD-9143,Furniture,Accessories,312.58,1,0.35,458.69
+96,ORD-5032,2023-04-06,2023-04-07,First Class,CUST-823,Alexandra Roman,Consumer,United States,Lake Thomasborough,Iowa,70989,West,PROD-1901,Furniture,Tables,734.55,7,0.21,-32.23
+97,ORD-5342,2023-04-07,2023-04-08,First Class,CUST-941,Isaiah Lee,Corporate,United States,Port Rebecca,Arizona,94478,South,PROD-9046,Office Supplies,Tables,67.76,15,0.07,342.25
+98,ORD-8444,2023-04-08,2023-04-09,Standard Class,CUST-727,Michele Young,Home Office,United States,Port David,Connecticut,77361,South,PROD-8821,Office Supplies,Tables,946.97,2,0.18,68.62
+99,ORD-4395,2023-04-09,2023-04-10,First Class,CUST-757,Paige Barnett,Home Office,United States,New Gregory,Colorado,29544,Central,PROD-9259,Furniture,Binders,800.97,18,0.28,245.67
+100,ORD-1594,2023-04-10,2023-04-11,Second Class,CUST-672,Laurie Mcmillan,Corporate,United States,South Thomasmouth,Idaho,90843,East,PROD-6135,Furniture,Binders,776.84,14,0.27,326.47
+101,ORD-9423,2023-04-11,2023-04-12,Same Day,CUST-727,Albert Avila,Corporate,United States,Nicholastown,South Dakota,43056,West,PROD-5314,Office Supplies,Accessories,439.85,2,0.38,220.12
+102,ORD-2992,2023-04-12,2023-04-13,Standard Class,CUST-156,Joshua Mcmahon,Corporate,United States,North Brittanyland,Arizona,81121,West,PROD-8972,Technology,Binders,347.71,18,0.01,-40.29
+103,ORD-4899,2023-04-13,2023-04-14,First Class,CUST-608,Aaron Grant,Consumer,United States,Kristinton,New York,77689,South,PROD-8929,Office Supplies,Binders,338.7,6,0.24,313.17
+104,ORD-4506,2023-04-14,2023-04-15,Same Day,CUST-821,Kathleen Myers,Home Office,United States,West Alexander,Nebraska,70598,East,PROD-4578,Office Supplies,Chairs,245.49,16,0.4,220.32
+105,ORD-8548,2023-04-15,2023-04-16,Second Class,CUST-383,Jessica Burns,Home Office,United States,Port Laurenport,Pennsylvania,49689,West,PROD-7482,Furniture,Binders,727.78,3,0.42,98.88
+106,ORD-5619,2023-04-16,2023-04-17,First Class,CUST-297,Joseph Lewis PhD,Corporate,United States,Josephfort,Colorado,19179,West,PROD-5132,Technology,Binders,46.02,2,0.36,330.98
+107,ORD-7984,2023-04-17,2023-04-18,Standard Class,CUST-394,Elizabeth Gallagher,Home Office,United States,South Justinberg,Iowa,82010,West,PROD-7320,Office Supplies,Phones,958.66,20,0.13,236.99
+108,ORD-1646,2023-04-18,2023-04-19,First Class,CUST-465,Henry Rivas,Consumer,United States,Christopherstad,Kentucky,50770,East,PROD-9219,Furniture,Storage,919.73,4,0.14,139.16
+109,ORD-5727,2023-04-19,2023-04-20,Second Class,CUST-255,Sandra Mejia,Corporate,United States,West Julia,Alaska,21337,South,PROD-1724,Office Supplies,Phones,26.02,10,0.15,345.12
+110,ORD-3757,2023-04-20,2023-04-21,Second Class,CUST-890,Matthew Vazquez,Home Office,United States,East Jamesfort,Texas,71615,South,PROD-1232,Technology,Accessories,826.85,17,0.28,474.89
+111,ORD-2844,2023-04-21,2023-04-22,Second Class,CUST-499,Jennifer Bray,Consumer,United States,East Katelynburgh,Idaho,10568,West,PROD-9938,Technology,Binders,449.57,2,0.09,329.98
+112,ORD-7889,2023-04-22,2023-04-23,Same Day,CUST-897,Jenny Mejia,Consumer,United States,Fostermouth,Texas,12323,West,PROD-3055,Office Supplies,Chairs,351.79,3,0.15,389.45
+113,ORD-6473,2023-04-23,2023-04-24,Standard Class,CUST-319,Eric Turner,Corporate,United States,South Michaelberg,Nebraska,99987,East,PROD-7137,Furniture,Phones,148.58,19,0.05,204.34
+114,ORD-4742,2023-04-24,2023-04-25,Standard Class,CUST-692,John Williams,Consumer,United States,West Barbarafort,Vermont,42720,Central,PROD-7784,Technology,Phones,673.33,15,0.19,283.12
+115,ORD-1159,2023-04-25,2023-04-26,Same Day,CUST-705,Marcus Hernandez,Consumer,United States,East Jacob,Arizona,22118,Central,PROD-1261,Technology,Accessories,386.18,9,0.09,414.13
+116,ORD-2895,2023-04-26,2023-04-27,Same Day,CUST-397,Mrs. Elizabeth Ramirez,Corporate,United States,Pagemouth,Arizona,20629,Central,PROD-9435,Technology,Tables,99.8,20,0.24,62.41
+117,ORD-1122,2023-04-27,2023-04-28,Same Day,CUST-571,William Espinoza,Home Office,United States,Port Melissa,North Carolina,51537,West,PROD-4180,Office Supplies,Binders,343.54,13,0.2,332.24
+118,ORD-1455,2023-04-28,2023-04-29,Standard Class,CUST-875,Nicholas Hess,Home Office,United States,Robertborough,Hawaii,75314,West,PROD-8010,Office Supplies,Accessories,193.09,17,0.44,375.19
+119,ORD-3391,2023-04-29,2023-04-30,Standard Class,CUST-581,Russell Riley,Consumer,United States,Judithfurt,North Dakota,54363,East,PROD-1269,Technology,Chairs,433.22,17,0.06,301.78
+120,ORD-6393,2023-04-30,2023-05-01,Standard Class,CUST-526,Theresa Gregory,Consumer,United States,Richardmouth,Texas,60162,South,PROD-4616,Furniture,Accessories,142.48,1,0.16,114.88
+121,ORD-1077,2023-05-01,2023-05-02,First Class,CUST-206,Emily Sheppard,Home Office,United States,Evelynshire,Idaho,39429,South,PROD-5819,Office Supplies,Tables,526.68,12,0.49,140.76
+122,ORD-9288,2023-05-02,2023-05-03,Same Day,CUST-646,Cody Taylor,Consumer,United States,Brownberg,Missouri,14961,East,PROD-6871,Furniture,Chairs,34.68,11,0.35,14.12
+123,ORD-7567,2023-05-03,2023-05-04,First Class,CUST-712,Nicholas Walton,Corporate,United States,East Thomasstad,Tennessee,27942,South,PROD-6917,Technology,Binders,115.27,9,0.18,357.97
+124,ORD-7603,2023-05-04,2023-05-05,Standard Class,CUST-863,Marissa Cochran,Home Office,United States,Michaelburgh,Colorado,86425,West,PROD-3684,Technology,Tables,982.19,16,0.18,172.06
+125,ORD-8537,2023-05-05,2023-05-06,First Class,CUST-315,Travis Clark,Home Office,United States,Dickersonchester,Louisiana,20837,East,PROD-2219,Office Supplies,Binders,433.25,2,0.44,458.35
+126,ORD-9963,2023-05-06,2023-05-07,First Class,CUST-789,Gerald Valencia,Corporate,United States,Garciastad,Oregon,39843,South,PROD-6338,Office Supplies,Appliances,81.63,17,0.28,480.37
+127,ORD-1880,2023-05-07,2023-05-08,First Class,CUST-745,Jonathan Rose,Corporate,United States,North Mariafurt,Wisconsin,11267,East,PROD-8408,Furniture,Chairs,102.42,5,0.2,431.36
+128,ORD-2731,2023-05-08,2023-05-09,First Class,CUST-389,Tracy Rogers,Consumer,United States,Camachochester,Washington,23924,Central,PROD-2870,Office Supplies,Storage,412.3,1,0.2,67.95
+129,ORD-2448,2023-05-09,2023-05-10,Standard Class,CUST-927,Robert Brewer,Home Office,United States,Yvonnefort,Mississippi,99660,East,PROD-3234,Furniture,Storage,944.19,5,0.12,-33.46
+130,ORD-1596,2023-05-10,2023-05-11,First Class,CUST-913,Diana Davila,Home Office,United States,East Tannerborough,Michigan,76802,East,PROD-3746,Technology,Appliances,231.47,15,0.23,269.95
+131,ORD-6587,2023-05-11,2023-05-12,Same Day,CUST-269,Jennifer Lynn,Home Office,United States,West Gary,Iowa,10750,Central,PROD-8314,Office Supplies,Appliances,733.02,8,0.18,440.14
+132,ORD-1971,2023-05-12,2023-05-13,First Class,CUST-597,Maria Jones,Consumer,United States,Gilesberg,New Jersey,55682,South,PROD-5118,Furniture,Appliances,155.04,3,0.47,-29.58
+133,ORD-7584,2023-05-13,2023-05-14,Standard Class,CUST-939,Jill Smith,Home Office,United States,South Timothy,Nevada,32020,East,PROD-6884,Technology,Accessories,607.51,2,0.32,168.0
+134,ORD-1792,2023-05-14,2023-05-15,Same Day,CUST-283,Cameron Martin,Corporate,United States,North Tonyhaven,South Carolina,68528,Central,PROD-3769,Furniture,Tables,204.72,8,0.05,300.17
+135,ORD-6834,2023-05-15,2023-05-16,First Class,CUST-993,Mark Taylor,Home Office,United States,South Juliehaven,New Mexico,95599,East,PROD-7986,Furniture,Tables,761.27,8,0.01,-17.83
+136,ORD-8739,2023-05-16,2023-05-17,First Class,CUST-458,Erica Patel,Home Office,United States,North Sherry,Texas,42993,West,PROD-8146,Technology,Chairs,750.5,5,0.03,186.06
+137,ORD-1763,2023-05-17,2023-05-18,First Class,CUST-241,Patricia Morales,Corporate,United States,Allisonside,Michigan,47326,South,PROD-1045,Technology,Accessories,710.84,13,0.03,420.18
+138,ORD-5874,2023-05-18,2023-05-19,First Class,CUST-966,Jessica Newman,Consumer,United States,Barrychester,Arkansas,41439,South,PROD-4072,Office Supplies,Tables,58.39,3,0.18,361.26
+139,ORD-5242,2023-05-19,2023-05-20,Same Day,CUST-950,Karen Simon,Home Office,United States,Rayville,Utah,20831,West,PROD-7334,Furniture,Chairs,66.23,14,0.36,73.32
+140,ORD-3708,2023-05-20,2023-05-21,Same Day,CUST-924,Megan Thompson,Consumer,United States,Lake Michele,West Virginia,39448,Central,PROD-4393,Office Supplies,Tables,752.54,6,0.21,184.54
+141,ORD-5728,2023-05-21,2023-05-22,Standard Class,CUST-358,Jonathan Hamilton,Home Office,United States,North Robin,Mississippi,42588,East,PROD-6902,Furniture,Phones,616.43,7,0.03,189.54
+142,ORD-3224,2023-05-22,2023-05-23,First Class,CUST-805,Kenneth Thomas,Home Office,United States,West Micheleborough,Pennsylvania,73812,South,PROD-4783,Furniture,Accessories,587.85,10,0.12,-41.28
+143,ORD-9442,2023-05-23,2023-05-24,Standard Class,CUST-180,Sean Smith,Corporate,United States,Lake Amy,Idaho,85285,Central,PROD-5233,Furniture,Tables,642.47,12,0.1,312.49
+144,ORD-3880,2023-05-24,2023-05-25,Second Class,CUST-381,Mark Roberts,Home Office,United States,North Laura,Georgia,36728,Central,PROD-4070,Technology,Accessories,721.75,5,0.39,442.2
+145,ORD-7425,2023-05-25,2023-05-26,Same Day,CUST-165,Terry Robles,Corporate,United States,South Melanie,South Dakota,75033,West,PROD-2717,Furniture,Binders,969.33,11,0.04,219.34
+146,ORD-3171,2023-05-26,2023-05-27,Second Class,CUST-966,Heather Chambers,Home Office,United States,Jameston,Maryland,93829,West,PROD-3405,Furniture,Chairs,296.19,11,0.07,293.83
+147,ORD-5394,2023-05-27,2023-05-28,Standard Class,CUST-993,Jason Russell,Home Office,United States,North Stephanieton,Indiana,75474,West,PROD-3820,Furniture,Storage,479.58,20,0.1,206.33
+148,ORD-9960,2023-05-28,2023-05-29,Same Day,CUST-917,James Johnson,Consumer,United States,North Shawn,Kansas,74247,West,PROD-5666,Office Supplies,Accessories,389.95,17,0.35,14.99
+149,ORD-6879,2023-05-29,2023-05-30,Standard Class,CUST-948,Kimberly Herrera,Corporate,United States,Port Cynthia,Arkansas,43355,South,PROD-3799,Furniture,Accessories,179.31,15,0.46,170.34
+150,ORD-6858,2023-05-30,2023-05-31,Standard Class,CUST-236,Christopher Garcia,Consumer,United States,Vanessachester,South Carolina,85594,East,PROD-4292,Furniture,Accessories,467.71,8,0.21,396.69
+151,ORD-4248,2023-05-31,2023-06-01,Second Class,CUST-431,Lisa Beck,Corporate,United States,Stevensonborough,Idaho,52306,East,PROD-2311,Furniture,Phones,199.0,4,0.28,443.13
+152,ORD-7942,2023-06-01,2023-06-02,Same Day,CUST-773,Matthew Hall,Home Office,United States,Brandymouth,California,15115,South,PROD-1084,Technology,Accessories,241.16,8,0.04,151.64
+153,ORD-8793,2023-06-02,2023-06-03,Same Day,CUST-846,Amber Munoz,Home Office,United States,West Johnport,Alabama,97841,Central,PROD-5314,Furniture,Accessories,979.77,18,0.3,71.65
+154,ORD-2348,2023-06-03,2023-06-04,Second Class,CUST-133,Lee Anderson,Home Office,United States,North Linda,Kentucky,43238,East,PROD-7460,Technology,Storage,512.19,17,0.17,130.02
+155,ORD-2189,2023-06-04,2023-06-05,Same Day,CUST-927,Jay Thomas,Corporate,United States,Harrisonfort,Pennsylvania,93654,Central,PROD-6966,Office Supplies,Chairs,299.83,3,0.33,348.92
+156,ORD-4562,2023-06-05,2023-06-06,Second Class,CUST-308,Denise Sanders,Corporate,United States,Port Brenda,Wisconsin,10737,East,PROD-2741,Furniture,Chairs,788.8,20,0.24,438.47
+157,ORD-2165,2023-06-06,2023-06-07,First Class,CUST-886,Jennifer Price,Corporate,United States,New Sarahtown,Minnesota,16682,East,PROD-1364,Technology,Binders,316.94,6,0.07,435.07
+158,ORD-4938,2023-06-07,2023-06-08,First Class,CUST-515,Sara Thompson,Home Office,United States,New Russellfort,Hawaii,61442,West,PROD-1565,Technology,Tables,492.65,13,0.41,412.6
+159,ORD-3423,2023-06-08,2023-06-09,Second Class,CUST-173,Kevin Ramos,Home Office,United States,Haynesstad,Nebraska,55123,East,PROD-2052,Office Supplies,Tables,698.91,18,0.11,83.58
+160,ORD-2031,2023-06-09,2023-06-10,Second Class,CUST-674,David Butler,Home Office,United States,Lake Christopherchester,Georgia,82929,Central,PROD-7073,Furniture,Accessories,258.43,16,0.08,4.63
+161,ORD-8327,2023-06-10,2023-06-11,First Class,CUST-659,Mary Bishop,Consumer,United States,North Joshua,Illinois,41313,West,PROD-7926,Furniture,Accessories,314.82,13,0.37,147.76
+162,ORD-8218,2023-06-11,2023-06-12,Standard Class,CUST-512,Kaylee Harrison,Consumer,United States,South Chaseland,New York,78959,Central,PROD-5117,Furniture,Storage,685.38,17,0.08,268.1
+163,ORD-1342,2023-06-12,2023-06-13,Same Day,CUST-806,Stephen Velazquez,Corporate,United States,Williamsbury,Kentucky,28924,West,PROD-4425,Technology,Chairs,197.96,8,0.48,413.2
+164,ORD-8931,2023-06-13,2023-06-14,Second Class,CUST-212,Aaron West,Home Office,United States,Nicholasview,Michigan,82847,Central,PROD-5716,Technology,Accessories,54.69,8,0.42,236.53
+165,ORD-5721,2023-06-14,2023-06-15,Same Day,CUST-495,Shawna Sanchez,Consumer,United States,West Debbiefurt,West Virginia,73698,Central,PROD-9970,Technology,Binders,676.33,18,0.46,84.32
+166,ORD-8370,2023-06-15,2023-06-16,First Class,CUST-881,Jody Meyer,Corporate,United States,Danieltown,Kansas,18187,West,PROD-6100,Office Supplies,Chairs,431.72,7,0.12,44.2
+167,ORD-6096,2023-06-16,2023-06-17,Second Class,CUST-890,Kari Campbell,Consumer,United States,Justinstad,Oklahoma,40359,West,PROD-8458,Furniture,Tables,425.19,19,0.31,88.85
+168,ORD-6004,2023-06-17,2023-06-18,Same Day,CUST-250,Devon George,Corporate,United States,North Garyton,Louisiana,66002,West,PROD-7203,Furniture,Storage,866.82,19,0.03,47.99
+169,ORD-6095,2023-06-18,2023-06-19,Second Class,CUST-975,Sonya Perez,Home Office,United States,North Jose,South Dakota,88109,West,PROD-3137,Office Supplies,Chairs,571.05,10,0.49,421.12
+170,ORD-7906,2023-06-19,2023-06-20,Same Day,CUST-585,Jerry Sanchez,Corporate,United States,South Teresa,Texas,18401,South,PROD-7476,Office Supplies,Appliances,917.62,5,0.13,218.91
+171,ORD-7917,2023-06-20,2023-06-21,Second Class,CUST-445,Brenda Mays,Home Office,United States,Veronicabury,Nevada,86680,West,PROD-9846,Office Supplies,Phones,675.26,12,0.36,390.06
+172,ORD-9549,2023-06-21,2023-06-22,Standard Class,CUST-355,Oscar Shaffer,Home Office,United States,East John,Pennsylvania,14440,South,PROD-5059,Office Supplies,Accessories,579.87,20,0.22,-41.42
+173,ORD-4000,2023-06-22,2023-06-23,Same Day,CUST-413,Tara Williams,Consumer,United States,South Davidtown,Florida,77746,East,PROD-9008,Office Supplies,Appliances,809.57,6,0.0,177.13
+174,ORD-6528,2023-06-23,2023-06-24,Standard Class,CUST-611,Joseph Huffman,Home Office,United States,Loganhaven,Michigan,36646,West,PROD-5784,Technology,Appliances,354.61,20,0.31,70.89
+175,ORD-3362,2023-06-24,2023-06-25,Second Class,CUST-880,Christina Pope,Corporate,United States,Douglasmouth,Wisconsin,55093,West,PROD-2171,Furniture,Appliances,315.62,20,0.1,335.25
+176,ORD-9297,2023-06-25,2023-06-26,Standard Class,CUST-224,Mariah Davis,Corporate,United States,Lake Catherine,Wisconsin,60475,South,PROD-1215,Technology,Phones,155.57,2,0.23,192.84
+177,ORD-6101,2023-06-26,2023-06-27,Same Day,CUST-938,Veronica Hughes,Corporate,United States,Robintown,Minnesota,63423,East,PROD-6524,Furniture,Appliances,492.46,1,0.06,-37.42
+178,ORD-2112,2023-06-27,2023-06-28,First Class,CUST-189,Craig Meyer,Consumer,United States,Thompsonland,Oregon,86068,East,PROD-3835,Office Supplies,Appliances,593.89,12,0.02,349.64
+179,ORD-8214,2023-06-28,2023-06-29,Second Class,CUST-809,Alicia Reeves,Consumer,United States,New Briana,Massachusetts,92831,Central,PROD-6257,Technology,Chairs,238.54,16,0.33,392.75
+180,ORD-9399,2023-06-29,2023-06-30,Same Day,CUST-112,Gregory Steele,Consumer,United States,Riversmouth,California,42874,Central,PROD-8370,Office Supplies,Tables,862.38,4,0.42,10.68
+181,ORD-7722,2023-06-30,2023-07-01,Standard Class,CUST-950,Theodore Guzman,Corporate,United States,Combschester,Wisconsin,97568,West,PROD-4810,Furniture,Chairs,389.76,15,0.19,-30.64
+182,ORD-4253,2023-07-01,2023-07-02,Standard Class,CUST-263,Danielle Austin,Corporate,United States,East Stephanie,Maryland,43085,East,PROD-4964,Office Supplies,Phones,989.05,3,0.08,125.87
+183,ORD-4127,2023-07-02,2023-07-03,Second Class,CUST-243,Kenneth Smith,Home Office,United States,West Lucasside,New Jersey,14220,West,PROD-2574,Furniture,Binders,547.07,9,0.11,377.15
+184,ORD-1424,2023-07-03,2023-07-04,Same Day,CUST-514,Jennifer Hancock,Corporate,United States,Port Sandraburgh,New Mexico,92904,Central,PROD-6843,Technology,Storage,723.82,11,0.08,18.61
+185,ORD-5092,2023-07-04,2023-07-05,First Class,CUST-540,Betty Allen,Corporate,United States,South Colton,Montana,84308,Central,PROD-8569,Furniture,Appliances,454.74,10,0.27,-12.94
+186,ORD-2645,2023-07-05,2023-07-06,Second Class,CUST-731,Krista King,Home Office,United States,East John,Alabama,26713,Central,PROD-3675,Technology,Phones,478.37,6,0.39,76.18
+187,ORD-7748,2023-07-06,2023-07-07,First Class,CUST-192,Jason Cole,Consumer,United States,Lake Stephenview,California,45895,South,PROD-5117,Furniture,Chairs,257.62,15,0.26,272.53
+188,ORD-2165,2023-07-07,2023-07-08,Second Class,CUST-404,Anna Norton,Corporate,United States,West Timothyport,North Dakota,42314,West,PROD-7653,Technology,Tables,991.94,6,0.19,7.76
+189,ORD-9806,2023-07-08,2023-07-09,First Class,CUST-842,William Krueger,Corporate,United States,North Kimberly,Illinois,68960,South,PROD-6543,Office Supplies,Chairs,99.44,20,0.24,463.26
+190,ORD-8894,2023-07-09,2023-07-10,Standard Class,CUST-457,Kimberly Brown MD,Consumer,United States,West Johnland,Delaware,45977,Central,PROD-9160,Office Supplies,Chairs,434.47,4,0.24,236.7
+191,ORD-3789,2023-07-10,2023-07-11,Same Day,CUST-628,Kevin Valdez,Corporate,United States,New Kristin,Georgia,97483,South,PROD-3426,Furniture,Accessories,849.2,13,0.43,468.39
+192,ORD-1282,2023-07-11,2023-07-12,Second Class,CUST-958,Andrea Ross,Consumer,United States,East Stephanie,Arizona,79202,East,PROD-5222,Technology,Appliances,15.55,16,0.47,371.47
+193,ORD-4131,2023-07-12,2023-07-13,Standard Class,CUST-489,Marc Phillips,Consumer,United States,North Richard,Oregon,39945,South,PROD-3025,Technology,Binders,585.51,20,0.3,178.52
+194,ORD-1918,2023-07-13,2023-07-14,Second Class,CUST-572,Yvonne Stone,Home Office,United States,Amyland,New Hampshire,34971,West,PROD-3311,Technology,Chairs,625.0,1,0.27,103.57
+195,ORD-9484,2023-07-14,2023-07-15,Standard Class,CUST-878,Edward Spencer,Consumer,United States,West James,Ohio,23479,West,PROD-4621,Furniture,Chairs,382.72,6,0.06,176.29
+196,ORD-4721,2023-07-15,2023-07-16,Same Day,CUST-378,Kristine Bowen,Consumer,United States,East Donna,Wisconsin,47739,Central,PROD-1929,Technology,Storage,443.28,2,0.28,280.02
+197,ORD-5566,2023-07-16,2023-07-17,Standard Class,CUST-412,Austin Smith,Consumer,United States,West Joseside,Iowa,44813,South,PROD-6750,Technology,Storage,426.95,15,0.26,368.08
+198,ORD-3656,2023-07-17,2023-07-18,Same Day,CUST-585,Steven Wilson,Home Office,United States,Williamshire,Illinois,80345,South,PROD-2366,Furniture,Tables,575.96,19,0.4,206.82
+199,ORD-7661,2023-07-18,2023-07-19,First Class,CUST-838,Michelle Robertson,Home Office,United States,Thompsonport,Alaska,23282,West,PROD-7195,Technology,Tables,69.01,9,0.02,313.24
+200,ORD-3590,2023-07-19,2023-07-20,First Class,CUST-926,Clayton Davis,Consumer,United States,Lake Theresafort,Texas,87353,West,PROD-2470,Office Supplies,Appliances,367.68,2,0.04,189.43
+201,ORD-8771,2023-07-20,2023-07-21,Standard Class,CUST-590,David Smith,Corporate,United States,Port Katherinebury,Michigan,37751,West,PROD-2091,Furniture,Binders,478.57,4,0.46,444.7
+202,ORD-1882,2023-07-21,2023-07-22,Standard Class,CUST-111,Wyatt Barrett,Corporate,United States,Kevinhaven,Louisiana,81790,Central,PROD-8718,Furniture,Accessories,405.11,16,0.26,263.79
+203,ORD-3857,2023-07-22,2023-07-23,Same Day,CUST-504,Jeremy Rodriguez,Home Office,United States,South Joe,Arizona,87960,East,PROD-3857,Technology,Appliances,485.02,13,0.48,131.22
+204,ORD-2800,2023-07-23,2023-07-24,Standard Class,CUST-144,Lori Reynolds,Corporate,United States,West Micheleshire,Ohio,57488,East,PROD-1160,Office Supplies,Storage,711.42,16,0.49,270.68
+205,ORD-1862,2023-07-24,2023-07-25,Second Class,CUST-835,Jeremy Mitchell,Corporate,United States,East Reneeburgh,Pennsylvania,55960,South,PROD-1985,Technology,Binders,408.74,9,0.14,287.69
+206,ORD-1931,2023-07-25,2023-07-26,First Class,CUST-197,Mark Hobbs,Consumer,United States,Markmouth,West Virginia,40397,South,PROD-9920,Furniture,Phones,882.22,5,0.26,48.66
+207,ORD-9866,2023-07-26,2023-07-27,Same Day,CUST-621,Vincent Lester,Consumer,United States,Kramerstad,California,92474,West,PROD-7693,Office Supplies,Accessories,963.61,18,0.4,256.49
+208,ORD-6721,2023-07-27,2023-07-28,Same Day,CUST-216,Michael Poole IV,Corporate,United States,Thompsonport,New Mexico,53729,South,PROD-9866,Furniture,Tables,236.18,5,0.16,245.45
+209,ORD-8926,2023-07-28,2023-07-29,Same Day,CUST-650,James Kelly,Consumer,United States,South Taylorberg,Alabama,24466,East,PROD-9497,Furniture,Tables,361.93,5,0.15,119.69
+210,ORD-4345,2023-07-29,2023-07-30,First Class,CUST-780,Alvin Smith,Home Office,United States,West Josephchester,Nebraska,78628,South,PROD-5912,Furniture,Tables,515.52,18,0.28,-30.11
+211,ORD-7652,2023-07-30,2023-07-31,Same Day,CUST-587,Justin Chandler,Consumer,United States,Petermouth,Iowa,48389,East,PROD-4859,Technology,Appliances,959.31,8,0.46,173.73
+212,ORD-5332,2023-07-31,2023-08-01,First Class,CUST-408,Edward Cain,Home Office,United States,Michaelview,Virginia,74029,West,PROD-8230,Furniture,Tables,256.94,16,0.21,355.87
+213,ORD-3049,2023-08-01,2023-08-02,Second Class,CUST-341,Kathleen Wilson,Consumer,United States,Tannerbury,New Hampshire,42032,Central,PROD-5383,Office Supplies,Chairs,304.24,19,0.11,442.89
+214,ORD-2147,2023-08-02,2023-08-03,Standard Class,CUST-683,Mary Lewis,Consumer,United States,Wareburgh,Wisconsin,62160,Central,PROD-6011,Furniture,Chairs,978.2,5,0.05,167.89
+215,ORD-3555,2023-08-03,2023-08-04,First Class,CUST-444,Nichole Adams,Home Office,United States,North Brianstad,North Carolina,38258,Central,PROD-2836,Furniture,Storage,718.64,14,0.17,250.86
+216,ORD-3333,2023-08-04,2023-08-05,Second Class,CUST-747,Nicholas Medina,Corporate,United States,Brownmouth,North Dakota,31871,West,PROD-8512,Furniture,Tables,749.01,16,0.13,140.44
+217,ORD-1919,2023-08-05,2023-08-06,First Class,CUST-391,James Henry,Corporate,United States,West Kaitlynchester,Kentucky,16285,Central,PROD-1523,Office Supplies,Storage,150.36,4,0.47,5.08
+218,ORD-7496,2023-08-06,2023-08-07,Second Class,CUST-130,Wendy Rodriguez,Home Office,United States,Port Jasmineview,Georgia,91670,East,PROD-6144,Furniture,Storage,18.65,2,0.22,229.47
+219,ORD-5964,2023-08-07,2023-08-08,Second Class,CUST-109,Jeremiah Joseph,Consumer,United States,East Angela,Arizona,20447,Central,PROD-7114,Office Supplies,Storage,572.23,16,0.49,-20.65
+220,ORD-6529,2023-08-08,2023-08-09,Same Day,CUST-453,Anna Gross,Consumer,United States,Cameronton,Washington,23973,South,PROD-3711,Technology,Storage,190.67,5,0.09,465.15
+221,ORD-5058,2023-08-09,2023-08-10,Same Day,CUST-862,Jonathan Fischer,Corporate,United States,Jamesshire,Delaware,49708,Central,PROD-8847,Furniture,Appliances,221.54,19,0.12,-27.53
+222,ORD-3220,2023-08-10,2023-08-11,Same Day,CUST-726,Latoya Burton,Corporate,United States,Spencerton,Pennsylvania,55101,Central,PROD-7477,Office Supplies,Chairs,761.05,7,0.23,-40.6
+223,ORD-9955,2023-08-11,2023-08-12,Second Class,CUST-961,Jennifer Hunt,Corporate,United States,Port Bryanfort,Oregon,68830,South,PROD-6486,Technology,Tables,329.93,6,0.08,277.43
+224,ORD-7080,2023-08-12,2023-08-13,Same Day,CUST-693,Ricky Rodriguez,Home Office,United States,Port Katiebury,Utah,88102,East,PROD-4293,Furniture,Binders,250.06,4,0.46,47.14
+225,ORD-3362,2023-08-13,2023-08-14,Same Day,CUST-207,Steven Church,Home Office,United States,East Mariemouth,Arkansas,52063,South,PROD-1883,Office Supplies,Binders,906.72,4,0.09,-26.74
+226,ORD-3470,2023-08-14,2023-08-15,Standard Class,CUST-884,Paula Crane,Home Office,United States,Finleyshire,Rhode Island,45814,Central,PROD-7293,Technology,Tables,857.86,6,0.44,-23.28
+227,ORD-3368,2023-08-15,2023-08-16,First Class,CUST-716,Anthony Smith,Consumer,United States,Palmerburgh,Vermont,21293,Central,PROD-1964,Furniture,Phones,285.5,4,0.33,233.5
+228,ORD-8911,2023-08-16,2023-08-17,Same Day,CUST-144,Donald Sullivan,Consumer,United States,West Kristin,Pennsylvania,97899,West,PROD-9864,Office Supplies,Phones,854.56,13,0.35,315.23
+229,ORD-9290,2023-08-17,2023-08-18,Standard Class,CUST-889,Lauren Arellano,Home Office,United States,North Brittneyland,New Mexico,22489,Central,PROD-1252,Furniture,Tables,482.05,13,0.39,-27.47
+230,ORD-6290,2023-08-18,2023-08-19,First Class,CUST-965,Peggy Robertson,Corporate,United States,East Jenniferville,Montana,19932,South,PROD-9361,Office Supplies,Chairs,470.81,9,0.07,346.61
+231,ORD-4429,2023-08-19,2023-08-20,Second Class,CUST-787,Sheila Decker,Corporate,United States,Powellside,Massachusetts,82392,West,PROD-8260,Furniture,Phones,783.45,15,0.02,372.12
+232,ORD-5841,2023-08-20,2023-08-21,Same Day,CUST-560,Richard Evans,Home Office,United States,South Robin,Rhode Island,96177,South,PROD-5243,Technology,Chairs,681.38,7,0.16,-21.12
+233,ORD-3382,2023-08-21,2023-08-22,Standard Class,CUST-426,Charles Thomas,Home Office,United States,East Jenniferport,Maine,81161,West,PROD-6950,Furniture,Phones,961.78,4,0.12,266.21
+234,ORD-7643,2023-08-22,2023-08-23,First Class,CUST-769,Joshua Wells Jr.,Corporate,United States,East Hollyfurt,Oklahoma,66893,South,PROD-9199,Furniture,Tables,701.83,7,0.15,180.16
+235,ORD-7142,2023-08-23,2023-08-24,Second Class,CUST-720,Jose Nelson,Home Office,United States,Port Aprilhaven,North Carolina,40427,Central,PROD-6838,Technology,Storage,22.93,1,0.47,267.65
+236,ORD-8115,2023-08-24,2023-08-25,Same Day,CUST-431,John Jimenez,Consumer,United States,South Raymondmouth,Massachusetts,87878,South,PROD-3473,Technology,Binders,549.92,2,0.42,293.97
+237,ORD-5112,2023-08-25,2023-08-26,First Class,CUST-431,Laura Tran,Home Office,United States,Schroederland,Utah,96812,East,PROD-6743,Office Supplies,Binders,922.95,14,0.31,479.36
+238,ORD-5817,2023-08-26,2023-08-27,Standard Class,CUST-325,Adam Peck MD,Consumer,United States,North Robinfort,Hawaii,23095,West,PROD-1264,Technology,Appliances,38.52,18,0.43,150.78
+239,ORD-2828,2023-08-27,2023-08-28,Standard Class,CUST-595,William Harding,Corporate,United States,Lake Austinville,Florida,45897,West,PROD-7614,Furniture,Accessories,633.5,12,0.15,257.83
+240,ORD-3801,2023-08-28,2023-08-29,Same Day,CUST-412,Diana Winters,Home Office,United States,Thomasside,Alaska,92322,Central,PROD-3653,Furniture,Storage,39.6,18,0.21,314.13
+241,ORD-6314,2023-08-29,2023-08-30,First Class,CUST-519,Dr. Katherine Anthony MD,Corporate,United States,Port Antonioville,Maryland,30118,Central,PROD-7661,Technology,Phones,436.47,18,0.18,480.9
+242,ORD-3422,2023-08-30,2023-08-31,Standard Class,CUST-408,Todd Fisher,Consumer,United States,Moranchester,Utah,60322,West,PROD-4588,Furniture,Appliances,379.51,7,0.42,266.66
+243,ORD-1580,2023-08-31,2023-09-01,First Class,CUST-119,Lauren Ward,Consumer,United States,Lake Janetborough,Oklahoma,41659,East,PROD-7279,Furniture,Tables,161.28,3,0.13,-2.91
+244,ORD-1436,2023-09-01,2023-09-02,Same Day,CUST-201,Donald Jackson,Home Office,United States,Taylorfurt,Hawaii,84276,West,PROD-1516,Technology,Storage,144.24,2,0.23,299.7
+245,ORD-6527,2023-09-02,2023-09-03,Second Class,CUST-827,Nicole Huang,Home Office,United States,Jakefurt,Mississippi,20181,Central,PROD-5672,Furniture,Storage,486.61,5,0.41,276.85
+246,ORD-9353,2023-09-03,2023-09-04,Standard Class,CUST-805,Eric Brown,Home Office,United States,Burnston,Arizona,86130,East,PROD-1452,Technology,Accessories,365.92,3,0.34,42.47
+247,ORD-1695,2023-09-04,2023-09-05,Second Class,CUST-241,Nancy Jacobson,Corporate,United States,Lewisfurt,Mississippi,31197,Central,PROD-2234,Technology,Accessories,119.66,15,0.41,448.68
+248,ORD-3857,2023-09-05,2023-09-06,First Class,CUST-801,Jonathan Fry,Home Office,United States,Port Amy,Alaska,58050,South,PROD-7896,Technology,Chairs,463.48,17,0.45,233.22
+249,ORD-1329,2023-09-06,2023-09-07,Second Class,CUST-892,Nicholas Jimenez,Home Office,United States,Singhtown,Oklahoma,13440,West,PROD-7061,Furniture,Phones,696.44,14,0.42,347.56
+250,ORD-3885,2023-09-07,2023-09-08,Second Class,CUST-774,Joseph Brown,Home Office,United States,New Edwardport,Maryland,75676,East,PROD-8730,Technology,Chairs,777.9,18,0.49,298.57
+251,ORD-9795,2023-09-08,2023-09-09,First Class,CUST-466,Robert Garcia,Home Office,United States,Juarezhaven,Florida,33034,East,PROD-9363,Office Supplies,Chairs,689.14,14,0.08,185.74
+252,ORD-1657,2023-09-09,2023-09-10,Standard Class,CUST-138,Janice Anderson,Corporate,United States,New Colleen,Minnesota,62843,South,PROD-8988,Office Supplies,Phones,799.21,19,0.19,467.8
+253,ORD-3727,2023-09-10,2023-09-11,First Class,CUST-519,Lisa Hernandez,Consumer,United States,Garciabury,Delaware,16794,Central,PROD-1079,Furniture,Accessories,166.97,10,0.05,172.82
+254,ORD-9118,2023-09-11,2023-09-12,Same Day,CUST-571,Wendy Evans,Consumer,United States,South Ryan,Nebraska,56685,Central,PROD-8411,Office Supplies,Accessories,472.88,19,0.49,159.67
+255,ORD-5383,2023-09-12,2023-09-13,Same Day,CUST-687,Anna Coleman,Corporate,United States,South Miketown,Wisconsin,60828,Central,PROD-1507,Office Supplies,Chairs,355.9,15,0.46,233.3
+256,ORD-1525,2023-09-13,2023-09-14,First Class,CUST-307,Dustin Adams,Home Office,United States,East Blake,Pennsylvania,47038,Central,PROD-1612,Office Supplies,Accessories,118.85,1,0.05,250.26
+257,ORD-9028,2023-09-14,2023-09-15,Standard Class,CUST-711,Paige Savage,Home Office,United States,Lake Leahport,Vermont,64905,West,PROD-6558,Furniture,Accessories,103.33,15,0.11,494.14
+258,ORD-6463,2023-09-15,2023-09-16,Standard Class,CUST-634,Dr. Mark George,Consumer,United States,South Bryanfort,Kansas,40091,Central,PROD-4359,Technology,Storage,310.39,14,0.34,108.44
+259,ORD-8190,2023-09-16,2023-09-17,First Class,CUST-811,Edward White,Corporate,United States,West Michael,Virginia,54039,South,PROD-8202,Furniture,Accessories,199.45,6,0.28,98.74
+260,ORD-8425,2023-09-17,2023-09-18,First Class,CUST-773,Jose Brown,Consumer,United States,Josephville,Idaho,72663,West,PROD-4324,Furniture,Storage,928.07,6,0.32,-43.81
+261,ORD-3380,2023-09-18,2023-09-19,Second Class,CUST-970,Jacob Phillips,Corporate,United States,Stacyton,Oregon,75068,South,PROD-1774,Technology,Accessories,437.35,17,0.36,347.05
+262,ORD-7901,2023-09-19,2023-09-20,Standard Class,CUST-470,Adam Ponce,Consumer,United States,North Cherylton,Connecticut,55199,South,PROD-9210,Furniture,Binders,25.1,12,0.26,181.91
+263,ORD-4114,2023-09-20,2023-09-21,First Class,CUST-790,Christine Howe,Home Office,United States,Gutierrezbury,New Mexico,85669,South,PROD-1792,Technology,Accessories,846.55,14,0.31,284.84
+264,ORD-7225,2023-09-21,2023-09-22,Second Class,CUST-630,Kim Collins,Home Office,United States,Lake Danielside,North Carolina,29723,South,PROD-4647,Technology,Tables,168.66,4,0.5,308.61
+265,ORD-7928,2023-09-22,2023-09-23,Standard Class,CUST-459,Stephanie Best,Corporate,United States,Lopezfurt,Pennsylvania,22786,South,PROD-5890,Office Supplies,Tables,398.79,19,0.09,173.33
+266,ORD-6540,2023-09-23,2023-09-24,Same Day,CUST-904,Andrew Johnson,Consumer,United States,Codyshire,Florida,23944,West,PROD-2023,Technology,Storage,268.13,14,0.09,99.71
+267,ORD-9404,2023-09-24,2023-09-25,First Class,CUST-611,Kathleen Harrison,Corporate,United States,Whitakershire,Texas,10787,South,PROD-5486,Technology,Accessories,671.1,7,0.46,448.58
+268,ORD-9975,2023-09-25,2023-09-26,Same Day,CUST-679,Karen Hoffman,Consumer,United States,Kristenhaven,New York,24602,South,PROD-4153,Technology,Phones,314.24,5,0.12,-11.16
+269,ORD-2785,2023-09-26,2023-09-27,Standard Class,CUST-142,Loretta Roberts,Consumer,United States,South Sandramouth,Michigan,18322,Central,PROD-3516,Furniture,Binders,786.06,1,0.33,281.67
+270,ORD-7552,2023-09-27,2023-09-28,Standard Class,CUST-814,Nathaniel Coleman,Home Office,United States,East Brandon,New Jersey,32339,South,PROD-2063,Technology,Accessories,615.11,4,0.25,184.45
+271,ORD-8243,2023-09-28,2023-09-29,Same Day,CUST-695,Joseph Hoffman,Consumer,United States,New Natasha,Kansas,35715,East,PROD-6947,Furniture,Appliances,313.0,14,0.12,203.39
+272,ORD-3380,2023-09-29,2023-09-30,Standard Class,CUST-734,Alexander Black,Corporate,United States,Lake Susan,Oklahoma,86892,Central,PROD-9932,Office Supplies,Binders,912.11,18,0.49,272.48
+273,ORD-6075,2023-09-30,2023-10-01,First Class,CUST-129,Anthony Johnston,Home Office,United States,North Donnafurt,Florida,23497,West,PROD-8270,Furniture,Chairs,241.27,9,0.47,270.0
+274,ORD-7162,2023-10-01,2023-10-02,Standard Class,CUST-541,Victoria Daniels,Corporate,United States,Taraland,New Mexico,90623,Central,PROD-7299,Furniture,Chairs,606.64,17,0.32,219.79
+275,ORD-4295,2023-10-02,2023-10-03,Same Day,CUST-659,Robin Elliott,Corporate,United States,Coreyville,Missouri,49661,West,PROD-1687,Furniture,Binders,242.35,12,0.15,-22.49
+276,ORD-8178,2023-10-03,2023-10-04,Same Day,CUST-767,Charles Le,Home Office,United States,Doyleberg,Kentucky,50230,East,PROD-1479,Office Supplies,Tables,200.18,3,0.13,414.04
+277,ORD-1997,2023-10-04,2023-10-05,Same Day,CUST-325,Robert Gilbert,Consumer,United States,Johnshire,Missouri,68933,East,PROD-9520,Office Supplies,Tables,584.07,18,0.36,153.46
+278,ORD-8657,2023-10-05,2023-10-06,Same Day,CUST-498,Aaron Massey,Corporate,United States,North Derrick,North Carolina,96429,East,PROD-9102,Technology,Binders,793.31,15,0.24,324.85
+279,ORD-8075,2023-10-06,2023-10-07,Same Day,CUST-731,Sarah Hill,Corporate,United States,New Joshua,Arizona,26228,East,PROD-8267,Technology,Storage,302.01,7,0.04,352.07
+280,ORD-9745,2023-10-07,2023-10-08,First Class,CUST-764,Mary Goodman,Home Office,United States,Danielton,South Carolina,58127,West,PROD-7492,Technology,Binders,616.76,18,0.28,180.81
+281,ORD-7565,2023-10-08,2023-10-09,Standard Class,CUST-798,Cathy Jones,Corporate,United States,Roberttown,Wisconsin,88054,Central,PROD-1691,Furniture,Phones,704.5,20,0.26,415.7
+282,ORD-2600,2023-10-09,2023-10-10,Standard Class,CUST-700,Alison Reynolds,Consumer,United States,Allenchester,Hawaii,66426,East,PROD-6600,Technology,Tables,636.93,2,0.39,494.05
+283,ORD-9701,2023-10-10,2023-10-11,Standard Class,CUST-285,Edward Garcia,Corporate,United States,South Timothy,Delaware,61714,East,PROD-5777,Technology,Chairs,502.43,2,0.46,91.04
+284,ORD-6000,2023-10-11,2023-10-12,Standard Class,CUST-852,Gabriel Wang,Consumer,United States,Dudleyview,Montana,98221,South,PROD-6350,Office Supplies,Phones,989.39,8,0.48,181.18
+285,ORD-4144,2023-10-12,2023-10-13,Second Class,CUST-260,Denise Anthony,Home Office,United States,Kiddtown,Texas,58949,Central,PROD-9509,Technology,Phones,724.64,17,0.21,180.05
+286,ORD-1279,2023-10-13,2023-10-14,Second Class,CUST-202,Erica Clay,Consumer,United States,Nicholasport,Idaho,69972,Central,PROD-8653,Furniture,Storage,877.48,18,0.19,359.36
+287,ORD-1222,2023-10-14,2023-10-15,Same Day,CUST-670,Terri Sullivan,Consumer,United States,Brendamouth,Oregon,76677,Central,PROD-4589,Furniture,Binders,462.2,8,0.19,129.13
+288,ORD-5516,2023-10-15,2023-10-16,Second Class,CUST-372,Philip Bentley,Corporate,United States,Lake Josephland,Georgia,17142,East,PROD-5814,Furniture,Phones,811.61,3,0.5,38.99
+289,ORD-3641,2023-10-16,2023-10-17,Standard Class,CUST-890,Nancy Harrell,Corporate,United States,Aprilbury,Virginia,77493,South,PROD-2144,Office Supplies,Accessories,422.2,15,0.4,155.33
+290,ORD-2072,2023-10-17,2023-10-18,Same Day,CUST-288,Desiree Rios,Corporate,United States,North Brandon,Idaho,40327,Central,PROD-1513,Office Supplies,Chairs,261.83,20,0.03,433.53
+291,ORD-4899,2023-10-18,2023-10-19,First Class,CUST-326,Whitney Garcia,Corporate,United States,East Lauren,Louisiana,64714,East,PROD-1282,Office Supplies,Storage,928.48,7,0.37,428.16
+292,ORD-4229,2023-10-19,2023-10-20,Same Day,CUST-966,Katelyn Brooks,Corporate,United States,Estradastad,Arkansas,57098,South,PROD-6583,Office Supplies,Phones,975.59,9,0.41,256.8
+293,ORD-2384,2023-10-20,2023-10-21,Standard Class,CUST-711,Kristi Patterson,Consumer,United States,Port Philip,Idaho,96476,West,PROD-3596,Furniture,Tables,647.64,14,0.35,423.43
+294,ORD-1440,2023-10-21,2023-10-22,Second Class,CUST-181,Robert Flores,Corporate,United States,Crosshaven,West Virginia,10266,Central,PROD-9174,Technology,Appliances,210.83,13,0.14,83.79
+295,ORD-1993,2023-10-22,2023-10-23,Standard Class,CUST-408,Jonathan Torres,Home Office,United States,Taylorview,Ohio,60049,East,PROD-8536,Office Supplies,Accessories,281.67,15,0.29,128.65
+296,ORD-5118,2023-10-23,2023-10-24,First Class,CUST-337,Edwin Brown,Home Office,United States,East Bobbyfurt,Nebraska,98282,Central,PROD-7302,Office Supplies,Phones,297.76,11,0.33,105.06
+297,ORD-6296,2023-10-24,2023-10-25,First Class,CUST-184,Derek Obrien,Corporate,United States,South Migueltown,Alaska,38279,West,PROD-2064,Technology,Storage,384.85,5,0.1,414.84
+298,ORD-2408,2023-10-25,2023-10-26,First Class,CUST-778,Julie Gray,Corporate,United States,South Robinfort,Rhode Island,44054,Central,PROD-9981,Furniture,Tables,990.81,15,0.48,140.76
+299,ORD-4826,2023-10-26,2023-10-27,Second Class,CUST-598,Joseph Green,Corporate,United States,New Christopherchester,Utah,86391,West,PROD-9333,Office Supplies,Storage,136.32,4,0.2,31.2
+300,ORD-4715,2023-10-27,2023-10-28,Second Class,CUST-378,Mark Barton,Consumer,United States,Ryanshire,New Hampshire,27835,South,PROD-1996,Furniture,Binders,712.38,6,0.09,393.38
+301,ORD-9571,2023-10-28,2023-10-29,Same Day,CUST-344,Ruth Singleton,Home Office,United States,South Kayla,South Carolina,91133,South,PROD-3019,Technology,Storage,271.66,16,0.11,374.86
+302,ORD-1267,2023-10-29,2023-10-30,Second Class,CUST-533,Tiffany Gutierrez,Consumer,United States,West Jacquelinehaven,Utah,63466,Central,PROD-7991,Furniture,Accessories,827.05,11,0.0,488.55
+303,ORD-2688,2023-10-30,2023-10-31,Second Class,CUST-564,Dr. Michele Burke,Home Office,United States,Burgessbury,Wisconsin,14564,East,PROD-5271,Technology,Tables,183.3,1,0.21,-8.95
+304,ORD-6592,2023-10-31,2023-11-01,Second Class,CUST-715,Sarah Pruitt,Consumer,United States,Margaretbury,Wyoming,72914,South,PROD-9762,Furniture,Phones,766.95,9,0.09,409.07
+305,ORD-1858,2023-11-01,2023-11-02,Same Day,CUST-183,Joe Hahn,Corporate,United States,Lake Desireeland,Rhode Island,25062,East,PROD-4448,Furniture,Accessories,419.99,9,0.21,497.78
+306,ORD-1360,2023-11-02,2023-11-03,First Class,CUST-437,John Brown,Consumer,United States,Kimberlychester,Connecticut,29977,West,PROD-5211,Technology,Storage,564.78,16,0.48,178.51
+307,ORD-5605,2023-11-03,2023-11-04,Standard Class,CUST-458,Daniel Bruce,Consumer,United States,West Derekfort,Florida,87718,Central,PROD-6555,Furniture,Phones,125.05,11,0.26,294.91
+308,ORD-7720,2023-11-04,2023-11-05,Standard Class,CUST-418,Peggy Rich,Corporate,United States,South Juan,New Hampshire,56816,East,PROD-3739,Furniture,Storage,563.63,6,0.16,0.22
+309,ORD-7111,2023-11-05,2023-11-06,First Class,CUST-293,Morgan Nelson,Consumer,United States,North Brian,Oklahoma,56955,South,PROD-2159,Office Supplies,Binders,67.45,11,0.27,200.05
+310,ORD-4219,2023-11-06,2023-11-07,First Class,CUST-734,Nicole Gray,Home Office,United States,South Sarahhaven,Massachusetts,20728,West,PROD-8066,Technology,Binders,762.95,13,0.04,486.11
+311,ORD-5038,2023-11-07,2023-11-08,Second Class,CUST-729,Drew Camacho,Consumer,United States,Port Lisa,Alaska,56686,Central,PROD-4097,Furniture,Appliances,823.7,11,0.47,213.18
+312,ORD-1435,2023-11-08,2023-11-09,Second Class,CUST-505,Erica Garcia,Home Office,United States,Paulaland,Minnesota,11120,East,PROD-3193,Office Supplies,Chairs,465.19,15,0.24,353.22
+313,ORD-8800,2023-11-09,2023-11-10,First Class,CUST-664,Ian Martinez,Consumer,United States,Port Theodoreville,Oregon,67189,East,PROD-5466,Office Supplies,Tables,759.23,16,0.44,205.98
+314,ORD-9225,2023-11-10,2023-11-11,Same Day,CUST-481,David Hunter,Home Office,United States,Nicholaston,Alaska,87678,South,PROD-5395,Furniture,Storage,812.5,4,0.49,398.09
+315,ORD-8457,2023-11-11,2023-11-12,Second Class,CUST-713,Ronald Schmidt,Home Office,United States,Charlesville,Iowa,79852,South,PROD-4471,Office Supplies,Chairs,984.66,15,0.18,357.0
+316,ORD-4343,2023-11-12,2023-11-13,First Class,CUST-500,Destiny Romero,Home Office,United States,North Katherinebury,Kentucky,46048,East,PROD-6316,Office Supplies,Storage,885.55,8,0.45,91.47
+317,ORD-6276,2023-11-13,2023-11-14,First Class,CUST-722,Chad Johnson,Corporate,United States,South Anna,Vermont,67802,South,PROD-6110,Office Supplies,Accessories,744.63,16,0.31,417.23
+318,ORD-1056,2023-11-14,2023-11-15,Standard Class,CUST-304,Margaret Woodward,Consumer,United States,Andrewhaven,Pennsylvania,65662,West,PROD-1320,Furniture,Accessories,458.49,3,0.29,39.92
+319,ORD-6070,2023-11-15,2023-11-16,First Class,CUST-728,David Goodman,Corporate,United States,Jasonfort,Missouri,61897,Central,PROD-2419,Furniture,Accessories,444.69,14,0.44,8.61
+320,ORD-9971,2023-11-16,2023-11-17,Standard Class,CUST-305,Christopher Scott,Corporate,United States,Jacobschester,Utah,74692,East,PROD-3224,Office Supplies,Phones,701.43,17,0.39,227.31
+321,ORD-9164,2023-11-17,2023-11-18,Standard Class,CUST-414,Tanya Owens,Consumer,United States,Grahamton,Mississippi,39617,West,PROD-3161,Office Supplies,Storage,112.53,6,0.19,8.58
+322,ORD-1467,2023-11-18,2023-11-19,First Class,CUST-241,Alan Ford,Home Office,United States,Lesliehaven,Montana,15747,Central,PROD-3930,Furniture,Phones,818.3,4,0.07,346.31
+323,ORD-5919,2023-11-19,2023-11-20,Standard Class,CUST-165,Jennifer Austin,Corporate,United States,North Wesley,Delaware,16698,South,PROD-3671,Technology,Tables,361.69,7,0.48,238.23
+324,ORD-6264,2023-11-20,2023-11-21,Standard Class,CUST-906,Tracy Juarez,Home Office,United States,Jasonside,Nebraska,35645,Central,PROD-2757,Furniture,Appliances,472.48,8,0.23,498.86
+325,ORD-8523,2023-11-21,2023-11-22,Same Day,CUST-394,Amanda Fleming,Corporate,United States,Leefort,Washington,50177,East,PROD-7261,Furniture,Accessories,341.03,6,0.25,249.15
+326,ORD-2796,2023-11-22,2023-11-23,First Class,CUST-612,Sarah Smith,Home Office,United States,Elizabethmouth,Illinois,54506,West,PROD-3002,Technology,Binders,326.4,2,0.18,433.62
+327,ORD-1168,2023-11-23,2023-11-24,Same Day,CUST-992,Kathleen Taylor,Home Office,United States,Deniseshire,Mississippi,45939,West,PROD-7980,Technology,Storage,377.1,3,0.13,267.9
+328,ORD-4399,2023-11-24,2023-11-25,First Class,CUST-412,Gina Rodriguez,Consumer,United States,Robinmouth,Nebraska,98212,Central,PROD-1847,Office Supplies,Binders,702.25,6,0.05,111.44
+329,ORD-6421,2023-11-25,2023-11-26,Standard Class,CUST-359,Chad Fischer,Consumer,United States,Bookerborough,Alabama,75411,Central,PROD-6968,Furniture,Accessories,45.04,9,0.13,292.34
+330,ORD-7937,2023-11-26,2023-11-27,Second Class,CUST-702,Meghan Long,Home Office,United States,West Eric,Massachusetts,14458,Central,PROD-4437,Technology,Accessories,291.25,10,0.01,185.73
+331,ORD-1922,2023-11-27,2023-11-28,Same Day,CUST-966,Pamela Williams,Corporate,United States,Lake Nicholasberg,Virginia,70643,West,PROD-4760,Furniture,Chairs,488.06,13,0.38,402.56
+332,ORD-2871,2023-11-28,2023-11-29,Standard Class,CUST-559,Eric Solis,Consumer,United States,North Tammyland,Wyoming,19869,Central,PROD-7002,Technology,Appliances,876.97,13,0.07,394.36
+333,ORD-7816,2023-11-29,2023-11-30,Same Day,CUST-872,Gregory Bean,Corporate,United States,Brandonville,Missouri,19752,East,PROD-5076,Office Supplies,Chairs,96.17,5,0.13,370.04
+334,ORD-3781,2023-11-30,2023-12-01,Same Day,CUST-978,Francisco Hanson,Home Office,United States,North Kathrynport,Minnesota,79428,East,PROD-7447,Furniture,Tables,216.95,14,0.49,252.67
+335,ORD-3257,2023-12-01,2023-12-02,Same Day,CUST-864,David Myers,Home Office,United States,North Reginaberg,Montana,34165,Central,PROD-2842,Office Supplies,Phones,42.73,3,0.28,128.62
+336,ORD-3456,2023-12-02,2023-12-03,Standard Class,CUST-653,Joseph Romero,Consumer,United States,Lukeville,Arizona,94648,Central,PROD-6717,Furniture,Appliances,696.26,17,0.05,370.47
+337,ORD-3136,2023-12-03,2023-12-04,Same Day,CUST-726,Ashley Brown,Corporate,United States,Port Sharonland,Oregon,90205,South,PROD-2054,Furniture,Binders,580.2,17,0.43,85.82
+338,ORD-2208,2023-12-04,2023-12-05,Standard Class,CUST-574,Zachary Whitehead,Home Office,United States,Allenland,Florida,65298,West,PROD-6443,Technology,Chairs,320.31,18,0.44,432.04
+339,ORD-6751,2023-12-05,2023-12-06,Standard Class,CUST-470,David Johnston,Home Office,United States,Floresberg,New Jersey,25609,South,PROD-6195,Technology,Tables,506.67,6,0.46,274.87
+340,ORD-9539,2023-12-06,2023-12-07,First Class,CUST-663,Tina Brennan,Consumer,United States,Port Jessica,Connecticut,24799,Central,PROD-2649,Office Supplies,Binders,251.28,13,0.34,484.7
+341,ORD-6089,2023-12-07,2023-12-08,Same Day,CUST-933,Holly Taylor,Corporate,United States,West Lindseyfurt,Massachusetts,48394,West,PROD-1778,Furniture,Accessories,742.0,14,0.22,460.03
+342,ORD-1864,2023-12-08,2023-12-09,Second Class,CUST-329,Richard Sharp MD,Consumer,United States,Lauraview,Mississippi,47315,Central,PROD-9781,Technology,Tables,155.59,12,0.35,235.22
+343,ORD-1090,2023-12-09,2023-12-10,Second Class,CUST-271,Carolyn Dominguez,Corporate,United States,Lake Bruceland,Georgia,92175,East,PROD-4905,Technology,Phones,708.95,4,0.2,113.86
+344,ORD-9681,2023-12-10,2023-12-11,Same Day,CUST-278,Janice Steele,Corporate,United States,North Todd,Alabama,15005,Central,PROD-6820,Office Supplies,Chairs,449.05,8,0.34,499.91
+345,ORD-9159,2023-12-11,2023-12-12,First Class,CUST-760,Jessica Ward,Consumer,United States,Normanport,Missouri,96117,Central,PROD-1951,Furniture,Phones,965.23,14,0.05,315.46
+346,ORD-4374,2023-12-12,2023-12-13,Standard Class,CUST-904,James Oconnor,Home Office,United States,New Pedromouth,Ohio,35011,East,PROD-2825,Office Supplies,Storage,740.89,7,0.19,377.27
+347,ORD-7042,2023-12-13,2023-12-14,Standard Class,CUST-190,Kimberly Lawrence,Home Office,United States,Pattonview,Colorado,49939,Central,PROD-5323,Technology,Tables,353.25,2,0.19,74.82
+348,ORD-5433,2023-12-14,2023-12-15,Same Day,CUST-705,Sara Reese PhD,Corporate,United States,Taylorland,Wyoming,37580,West,PROD-3163,Office Supplies,Chairs,541.69,6,0.38,107.97
+349,ORD-6545,2023-12-15,2023-12-16,Same Day,CUST-758,Nicholas Allen,Corporate,United States,Lake Jacqueline,Louisiana,28663,Central,PROD-8710,Office Supplies,Appliances,384.57,4,0.29,392.95
+350,ORD-2766,2023-12-16,2023-12-17,Same Day,CUST-740,Kari Ruiz,Consumer,United States,Russellland,Vermont,81613,West,PROD-7766,Furniture,Accessories,29.3,12,0.37,188.03
+351,ORD-2473,2023-12-17,2023-12-18,Second Class,CUST-114,Molly Neal,Home Office,United States,Hallmouth,Kansas,66275,South,PROD-1664,Technology,Chairs,278.92,11,0.19,-12.51
+352,ORD-7376,2023-12-18,2023-12-19,Second Class,CUST-659,Teresa Brown,Consumer,United States,West Amber,Utah,29255,South,PROD-2700,Technology,Tables,380.17,8,0.15,485.58
+353,ORD-8358,2023-12-19,2023-12-20,Standard Class,CUST-857,Brandy Guzman,Home Office,United States,South Kennethland,Alabama,82664,South,PROD-3307,Office Supplies,Accessories,976.85,9,0.48,394.31
+354,ORD-5749,2023-12-20,2023-12-21,First Class,CUST-225,John Jensen,Corporate,United States,Johnsonfurt,Nevada,54371,South,PROD-1091,Furniture,Chairs,319.16,1,0.12,329.53
+355,ORD-7684,2023-12-21,2023-12-22,Second Class,CUST-462,Michael Jenkins,Home Office,United States,North Christymouth,New Jersey,24712,East,PROD-5566,Office Supplies,Appliances,204.88,3,0.46,35.9
+356,ORD-3279,2023-12-22,2023-12-23,Same Day,CUST-192,Colin Terry,Corporate,United States,Robertshire,Oregon,21728,West,PROD-4456,Technology,Phones,633.72,11,0.09,384.16
+357,ORD-2195,2023-12-23,2023-12-24,Second Class,CUST-665,Christina Pierce,Corporate,United States,North Melissastad,Ohio,56741,East,PROD-1197,Technology,Phones,74.7,11,0.0,234.66
+358,ORD-8227,2023-12-24,2023-12-25,First Class,CUST-548,Isabella Howard,Consumer,United States,New Deanbury,Nevada,63562,Central,PROD-6156,Furniture,Phones,558.53,19,0.44,471.39
+359,ORD-7212,2023-12-25,2023-12-26,First Class,CUST-967,Sandra Fowler,Corporate,United States,East Heatherberg,North Dakota,42112,West,PROD-9005,Furniture,Accessories,23.82,8,0.35,279.09
+360,ORD-2459,2023-12-26,2023-12-27,Same Day,CUST-933,Deanna Ruiz,Home Office,United States,Walshville,Delaware,30547,West,PROD-1764,Furniture,Tables,601.25,18,0.32,268.52
+361,ORD-2600,2023-12-27,2023-12-28,First Class,CUST-722,Travis Cummings,Consumer,United States,East Steven,Delaware,21185,South,PROD-8275,Furniture,Binders,254.45,3,0.08,495.67
+362,ORD-1869,2023-12-28,2023-12-29,Standard Class,CUST-818,Melissa Thornton,Home Office,United States,New Joseph,Washington,38534,South,PROD-9710,Furniture,Accessories,607.76,6,0.11,426.59
+363,ORD-8667,2023-12-29,2023-12-30,First Class,CUST-753,Marc Scott,Home Office,United States,New Steventown,Nevada,80498,East,PROD-8863,Technology,Binders,175.4,19,0.02,26.3
+364,ORD-5014,2023-12-30,2023-12-31,Second Class,CUST-719,Jessica Mann,Consumer,United States,Allisonville,New Hampshire,47368,South,PROD-9255,Technology,Phones,678.76,8,0.37,300.31
+365,ORD-8250,2023-12-31,2024-01-01,Standard Class,CUST-396,Morgan Moses,Corporate,United States,North Antoniochester,Rhode Island,79499,West,PROD-4796,Technology,Chairs,857.95,12,0.28,-43.31
+366,ORD-3768,2024-01-01,2024-01-02,Same Day,CUST-719,Jeffrey Frederick,Home Office,United States,North William,Kansas,19567,West,PROD-9888,Office Supplies,Accessories,310.54,3,0.06,-48.73
+367,ORD-7868,2024-01-02,2024-01-03,Standard Class,CUST-429,Xavier Wong,Consumer,United States,Kimberlyshire,South Dakota,84200,West,PROD-4646,Office Supplies,Phones,967.33,20,0.08,174.53
+368,ORD-1831,2024-01-03,2024-01-04,Standard Class,CUST-197,Sarah Fowler,Home Office,United States,Ortizfort,Georgia,39363,Central,PROD-6241,Technology,Phones,813.82,17,0.19,341.35
+369,ORD-5317,2024-01-04,2024-01-05,First Class,CUST-737,Stephen Vasquez,Consumer,United States,Smithside,Kentucky,62502,East,PROD-8856,Furniture,Tables,432.15,19,0.3,233.05
+370,ORD-6957,2024-01-05,2024-01-06,Standard Class,CUST-910,Corey Brown,Corporate,United States,Bushville,Alabama,78118,South,PROD-7588,Furniture,Appliances,312.37,16,0.48,-48.53
+371,ORD-5555,2024-01-06,2024-01-07,Second Class,CUST-535,David Ellison,Consumer,United States,Hillborough,Idaho,74929,South,PROD-5003,Technology,Accessories,476.34,16,0.48,490.8
+372,ORD-6264,2024-01-07,2024-01-08,Same Day,CUST-488,Alexis Roberts,Consumer,United States,Samuelmouth,Alaska,93750,South,PROD-2370,Furniture,Binders,181.09,19,0.35,64.62
+373,ORD-2693,2024-01-08,2024-01-09,First Class,CUST-749,Ann Meza,Consumer,United States,East Lisafurt,New Jersey,92483,West,PROD-7975,Furniture,Storage,268.69,4,0.27,299.45
+374,ORD-8479,2024-01-09,2024-01-10,First Class,CUST-909,Angela Robbins,Corporate,United States,West Benjamin,New York,71870,East,PROD-6817,Office Supplies,Phones,407.39,11,0.25,106.71
+375,ORD-5467,2024-01-10,2024-01-11,First Class,CUST-742,Lisa Roth,Consumer,United States,Mackenzieland,Maryland,68300,West,PROD-9522,Furniture,Binders,546.2,12,0.38,443.1
+376,ORD-2486,2024-01-11,2024-01-12,First Class,CUST-810,George Vazquez,Home Office,United States,South Kelly,Maryland,63189,West,PROD-4852,Furniture,Appliances,407.17,13,0.05,450.21
+377,ORD-1722,2024-01-12,2024-01-13,Second Class,CUST-998,Marc Moore,Corporate,United States,North Michaelfort,Utah,23330,Central,PROD-9723,Furniture,Chairs,694.78,19,0.07,-1.03
+378,ORD-6258,2024-01-13,2024-01-14,Standard Class,CUST-318,Mrs. Lisa Costa,Home Office,United States,New Johnview,Idaho,60962,South,PROD-4247,Office Supplies,Accessories,553.05,4,0.08,28.72
+379,ORD-5124,2024-01-14,2024-01-15,Same Day,CUST-509,Kimberly Anderson,Corporate,United States,Tannerfort,Iowa,12437,East,PROD-4819,Furniture,Tables,668.37,6,0.25,159.06
+380,ORD-6208,2024-01-15,2024-01-16,Standard Class,CUST-668,Robert Kaiser,Corporate,United States,Ericfort,Vermont,67765,Central,PROD-7755,Office Supplies,Storage,783.36,17,0.46,273.29
+381,ORD-8021,2024-01-16,2024-01-17,Same Day,CUST-123,Ricardo Short,Corporate,United States,Richardchester,Tennessee,21777,West,PROD-3757,Office Supplies,Chairs,921.34,1,0.3,141.08
+382,ORD-2387,2024-01-17,2024-01-18,Second Class,CUST-927,Kimberly Grimes,Corporate,United States,North Christopherhaven,Florida,40110,Central,PROD-4163,Office Supplies,Tables,885.62,13,0.45,365.72
+383,ORD-7668,2024-01-18,2024-01-19,First Class,CUST-186,Monica Smith,Corporate,United States,Haroldfort,Georgia,28637,East,PROD-6345,Office Supplies,Storage,493.01,4,0.2,22.08
+384,ORD-5004,2024-01-19,2024-01-20,Second Class,CUST-734,Angela Sanchez,Consumer,United States,Jordanshire,Indiana,85053,South,PROD-3754,Furniture,Accessories,50.02,16,0.22,9.47
+385,ORD-3656,2024-01-20,2024-01-21,Second Class,CUST-778,Alexandria Kim,Corporate,United States,Port Joshuaburgh,Arizona,91956,East,PROD-6035,Furniture,Chairs,669.32,5,0.07,277.54
+386,ORD-1759,2024-01-21,2024-01-22,First Class,CUST-427,Teresa Williams,Consumer,United States,North Phillipburgh,Kentucky,98053,South,PROD-8200,Technology,Phones,288.84,1,0.06,128.11
+387,ORD-6684,2024-01-22,2024-01-23,Standard Class,CUST-184,Donald Martin,Corporate,United States,Raymondside,Montana,59289,Central,PROD-4718,Furniture,Tables,52.82,18,0.5,320.65
+388,ORD-2240,2024-01-23,2024-01-24,First Class,CUST-527,Jennifer Meyer PhD,Consumer,United States,Richardchester,Nevada,22661,Central,PROD-5384,Technology,Storage,604.42,9,0.28,156.39
+389,ORD-9969,2024-01-24,2024-01-25,Second Class,CUST-241,Robert Peters,Consumer,United States,Lake Richardhaven,Iowa,50237,Central,PROD-5035,Furniture,Binders,72.52,9,0.43,97.6
+390,ORD-5834,2024-01-25,2024-01-26,Same Day,CUST-554,Rhonda Miller,Consumer,United States,Robertborough,Minnesota,50382,West,PROD-4751,Furniture,Binders,629.09,5,0.35,-5.51
+391,ORD-1652,2024-01-26,2024-01-27,Same Day,CUST-760,Dorothy Miller,Home Office,United States,North Christyfort,Missouri,16133,South,PROD-8584,Technology,Accessories,742.24,13,0.28,267.04
+392,ORD-5595,2024-01-27,2024-01-28,Standard Class,CUST-445,Margaret Johnson,Consumer,United States,Parktown,South Carolina,19228,Central,PROD-5153,Technology,Storage,387.63,18,0.11,229.72
+393,ORD-8401,2024-01-28,2024-01-29,First Class,CUST-622,Anthony Lindsey,Corporate,United States,South Brittanyshire,West Virginia,67423,West,PROD-5768,Office Supplies,Binders,677.97,12,0.11,101.93
+394,ORD-3126,2024-01-29,2024-01-30,Standard Class,CUST-418,Cassandra Stewart,Home Office,United States,Emilyview,New York,12805,West,PROD-4578,Technology,Tables,846.24,20,0.02,152.23
+395,ORD-6116,2024-01-30,2024-01-31,First Class,CUST-618,Eric Wilson,Home Office,United States,Mendozaland,Rhode Island,98423,East,PROD-1321,Office Supplies,Binders,573.42,16,0.46,466.25
+396,ORD-3077,2024-01-31,2024-02-01,Same Day,CUST-690,Thomas Maldonado,Consumer,United States,North Darren,New Hampshire,68815,West,PROD-6255,Office Supplies,Phones,616.04,6,0.37,-8.54
+397,ORD-5202,2024-02-01,2024-02-02,First Class,CUST-189,Jerry Diaz,Home Office,United States,Patelhaven,Nevada,97579,West,PROD-6711,Furniture,Storage,568.61,16,0.29,71.39
+398,ORD-7176,2024-02-02,2024-02-03,Standard Class,CUST-459,Jonathan Collins,Consumer,United States,Port Kristy,Washington,76222,Central,PROD-1932,Office Supplies,Storage,923.97,5,0.02,278.95
+399,ORD-5691,2024-02-03,2024-02-04,First Class,CUST-724,Elizabeth Carroll,Home Office,United States,Lake Maria,Alaska,70336,West,PROD-6164,Office Supplies,Storage,477.53,3,0.01,200.03
+400,ORD-5522,2024-02-04,2024-02-05,Second Class,CUST-250,Ashley Clay,Home Office,United States,Lake Lisamouth,Washington,69229,West,PROD-8413,Technology,Chairs,571.99,20,0.28,71.81
+401,ORD-7115,2024-02-05,2024-02-06,First Class,CUST-985,Emily Ward,Corporate,United States,Lake Jesseland,Mississippi,79836,West,PROD-6533,Office Supplies,Phones,972.63,8,0.23,47.55
+402,ORD-3186,2024-02-06,2024-02-07,Same Day,CUST-834,Tiffany Martinez,Consumer,United States,Nathanstad,North Carolina,84505,Central,PROD-8954,Furniture,Accessories,362.21,9,0.25,410.74
+403,ORD-8973,2024-02-07,2024-02-08,Same Day,CUST-325,Richard Bradley,Home Office,United States,North Juanview,Arizona,46415,Central,PROD-6538,Furniture,Phones,926.46,14,0.5,331.04
+404,ORD-8954,2024-02-08,2024-02-09,Second Class,CUST-795,Jennifer Potter,Consumer,United States,South Elizabethport,North Carolina,77917,Central,PROD-3442,Furniture,Binders,235.52,17,0.38,68.69
+405,ORD-5887,2024-02-09,2024-02-10,Second Class,CUST-559,Daniel Young,Corporate,United States,East Terrence,Arizona,20215,West,PROD-5914,Technology,Storage,66.61,15,0.33,-48.46
+406,ORD-4850,2024-02-10,2024-02-11,Same Day,CUST-576,Darrell Quinn,Home Office,United States,Lake Ashley,South Dakota,18544,East,PROD-7458,Furniture,Binders,764.18,15,0.3,394.66
+407,ORD-7537,2024-02-11,2024-02-12,Second Class,CUST-311,Darren Smith,Home Office,United States,Port Crystaltown,Maryland,75069,Central,PROD-2916,Office Supplies,Phones,653.44,9,0.03,-42.83
+408,ORD-1881,2024-02-12,2024-02-13,Standard Class,CUST-950,Erica Larson,Home Office,United States,Lake Julie,Arkansas,52154,West,PROD-3052,Technology,Chairs,951.37,14,0.14,196.51
+409,ORD-7967,2024-02-13,2024-02-14,Second Class,CUST-351,Cindy Rodriguez,Consumer,United States,South Alexander,Colorado,46377,East,PROD-3620,Office Supplies,Tables,226.78,4,0.25,183.17
+410,ORD-1100,2024-02-14,2024-02-15,Same Day,CUST-435,Maria Robinson,Consumer,United States,Cervantesbury,Nevada,56274,West,PROD-7324,Office Supplies,Appliances,898.87,9,0.05,138.75
+411,ORD-3358,2024-02-15,2024-02-16,First Class,CUST-505,Jennifer Alvarez MD,Corporate,United States,East Michelle,Louisiana,64474,Central,PROD-2274,Technology,Tables,254.73,12,0.25,416.49
+412,ORD-7136,2024-02-16,2024-02-17,First Class,CUST-150,Jessica Craig,Consumer,United States,New Jillhaven,Michigan,25877,South,PROD-5976,Office Supplies,Tables,63.79,14,0.5,170.37
+413,ORD-8613,2024-02-17,2024-02-18,Standard Class,CUST-667,Jacqueline Gregory,Consumer,United States,Port Anna,Colorado,25215,West,PROD-1589,Office Supplies,Accessories,519.56,19,0.03,221.06
+414,ORD-8047,2024-02-18,2024-02-19,Second Class,CUST-154,Hector Hanson,Home Office,United States,North Ian,Delaware,81012,West,PROD-6574,Technology,Accessories,732.63,16,0.09,-23.37
+415,ORD-8894,2024-02-19,2024-02-20,Same Day,CUST-924,Janet Matthews,Home Office,United States,South Carolport,Rhode Island,41046,South,PROD-6645,Technology,Phones,414.75,20,0.15,476.0
+416,ORD-7430,2024-02-20,2024-02-21,Second Class,CUST-635,Sharon Hines,Corporate,United States,New Brian,Ohio,89831,East,PROD-2141,Technology,Phones,448.22,20,0.16,422.97
+417,ORD-4855,2024-02-21,2024-02-22,First Class,CUST-610,Stephen Nolan,Consumer,United States,Port Craig,North Dakota,36689,East,PROD-1587,Furniture,Phones,307.8,12,0.2,14.34
+418,ORD-7525,2024-02-22,2024-02-23,First Class,CUST-685,Latoya Moss,Home Office,United States,North Cynthiafurt,Montana,77655,West,PROD-9824,Office Supplies,Accessories,81.47,7,0.05,46.83
+419,ORD-9559,2024-02-23,2024-02-24,Same Day,CUST-669,John Tran,Consumer,United States,Jasonmouth,New York,92058,Central,PROD-9702,Furniture,Binders,766.03,15,0.48,103.63
+420,ORD-2172,2024-02-24,2024-02-25,Standard Class,CUST-252,Rachel Simmons,Corporate,United States,East Dawnside,Texas,61176,Central,PROD-2614,Office Supplies,Tables,919.31,20,0.14,-8.34
+421,ORD-4899,2024-02-25,2024-02-26,Standard Class,CUST-723,Cody Calhoun DDS,Corporate,United States,Collinsmouth,Missouri,20459,Central,PROD-9392,Office Supplies,Tables,875.48,20,0.37,444.52
+422,ORD-9581,2024-02-26,2024-02-27,Second Class,CUST-577,Susan Johnson,Home Office,United States,Lake Tinashire,Maine,60422,Central,PROD-5841,Technology,Accessories,121.06,19,0.41,377.61
+423,ORD-2106,2024-02-27,2024-02-28,Second Class,CUST-855,Laura Bernard,Corporate,United States,North Jennafurt,Wisconsin,20579,East,PROD-4750,Furniture,Tables,690.55,15,0.1,368.9
+424,ORD-6983,2024-02-28,2024-02-29,Standard Class,CUST-970,Ryan Leon,Corporate,United States,West Paul,Illinois,84873,Central,PROD-6565,Office Supplies,Phones,968.65,7,0.09,434.28
+425,ORD-9896,2024-02-29,2024-03-01,Standard Class,CUST-571,Benjamin West,Home Office,United States,North Leslietown,Georgia,26360,West,PROD-5626,Office Supplies,Appliances,94.89,2,0.11,255.88
+426,ORD-6702,2024-03-01,2024-03-02,Same Day,CUST-930,Natalie Meadows,Corporate,United States,Michaelport,Nebraska,42580,Central,PROD-5530,Technology,Phones,268.14,1,0.05,119.68
+427,ORD-4428,2024-03-02,2024-03-03,Second Class,CUST-347,Hannah Williams,Consumer,United States,Lake Tiffany,Virginia,15556,West,PROD-6395,Furniture,Chairs,804.1,12,0.2,67.71
+428,ORD-8220,2024-03-03,2024-03-04,First Class,CUST-856,James Gilbert,Corporate,United States,Jamesland,Connecticut,45018,South,PROD-9836,Technology,Storage,647.39,12,0.27,225.52
+429,ORD-3906,2024-03-04,2024-03-05,Same Day,CUST-507,Justin Love,Home Office,United States,Silvaberg,South Carolina,99355,East,PROD-2260,Furniture,Tables,827.06,5,0.31,487.83
+430,ORD-2194,2024-03-05,2024-03-06,First Class,CUST-250,Maria Glenn,Corporate,United States,Josephmouth,Indiana,42996,Central,PROD-8105,Technology,Accessories,370.72,15,0.01,85.16
+431,ORD-7032,2024-03-06,2024-03-07,First Class,CUST-539,James King,Consumer,United States,Williamsland,Nebraska,63494,Central,PROD-3553,Technology,Phones,42.32,6,0.33,117.95
+432,ORD-2560,2024-03-07,2024-03-08,First Class,CUST-770,Jennifer Medina,Consumer,United States,Lake Randymouth,Pennsylvania,23342,Central,PROD-8736,Furniture,Appliances,855.7,17,0.35,382.29
+433,ORD-3891,2024-03-08,2024-03-09,Same Day,CUST-990,Mr. Christian Atkinson MD,Corporate,United States,West Pamelachester,Oklahoma,99987,West,PROD-2291,Technology,Accessories,232.3,1,0.13,464.9
+434,ORD-4663,2024-03-09,2024-03-10,Same Day,CUST-497,Shawn Singleton,Consumer,United States,Williamsborough,Georgia,42125,West,PROD-6493,Technology,Accessories,79.56,13,0.27,389.93
+435,ORD-6623,2024-03-10,2024-03-11,Standard Class,CUST-954,Robert Williams,Home Office,United States,Wheelerhaven,Wisconsin,28596,West,PROD-2372,Office Supplies,Chairs,463.23,1,0.1,278.68
+436,ORD-7581,2024-03-11,2024-03-12,Same Day,CUST-248,Mr. Timothy Gordon,Corporate,United States,West Breannaport,South Carolina,48255,South,PROD-2144,Office Supplies,Storage,941.41,4,0.25,175.28
+437,ORD-7046,2024-03-12,2024-03-13,First Class,CUST-332,Eileen Duran,Consumer,United States,Scottside,Wisconsin,41974,East,PROD-2344,Office Supplies,Tables,463.76,10,0.19,106.56
+438,ORD-1451,2024-03-13,2024-03-14,First Class,CUST-114,William Rivas,Home Office,United States,Joshuaside,Hawaii,62535,East,PROD-2237,Office Supplies,Chairs,472.19,7,0.0,115.71
+439,ORD-4993,2024-03-14,2024-03-15,Second Class,CUST-430,Daniel Davis,Consumer,United States,North Kyle,Arkansas,47707,Central,PROD-2651,Technology,Storage,85.13,13,0.39,250.73
+440,ORD-2483,2024-03-15,2024-03-16,First Class,CUST-273,Joseph Reeves,Home Office,United States,Jonesberg,Montana,24476,South,PROD-2616,Technology,Binders,488.12,16,0.34,-17.14
+441,ORD-4370,2024-03-16,2024-03-17,Second Class,CUST-763,Mrs. Carrie Clark,Consumer,United States,Rachelland,New York,75555,West,PROD-9250,Technology,Storage,456.53,13,0.34,-46.29
+442,ORD-3009,2024-03-17,2024-03-18,Standard Class,CUST-541,Tracy Rogers,Corporate,United States,South Jaredmouth,Wisconsin,63034,Central,PROD-9084,Technology,Storage,489.59,18,0.08,66.89
+443,ORD-8025,2024-03-18,2024-03-19,First Class,CUST-301,Douglas Howe,Corporate,United States,North David,Indiana,71708,South,PROD-6535,Furniture,Accessories,742.4,5,0.11,176.42
+444,ORD-7326,2024-03-19,2024-03-20,Standard Class,CUST-992,Christopher Ramirez,Home Office,United States,Rebeccabury,Florida,30395,East,PROD-5418,Furniture,Chairs,508.85,18,0.35,327.81
+445,ORD-3999,2024-03-20,2024-03-21,Second Class,CUST-302,Eric Gonzales,Corporate,United States,Lake Carlyhaven,Vermont,18754,East,PROD-4337,Technology,Phones,735.66,1,0.1,-41.5
+446,ORD-8568,2024-03-21,2024-03-22,Same Day,CUST-642,Mr. Joshua Hunter,Home Office,United States,Scottstad,Wisconsin,68790,East,PROD-8080,Office Supplies,Storage,172.29,15,0.01,439.83
+447,ORD-7008,2024-03-22,2024-03-23,Standard Class,CUST-776,Nicholas Rodriguez,Consumer,United States,Harryland,California,81927,Central,PROD-8646,Technology,Chairs,540.99,15,0.15,239.4
+448,ORD-2697,2024-03-23,2024-03-24,First Class,CUST-175,Michael Vincent,Consumer,United States,East Shawnport,North Carolina,74991,South,PROD-1388,Office Supplies,Tables,571.35,17,0.11,69.94
+449,ORD-5795,2024-03-24,2024-03-25,Second Class,CUST-713,David Schwartz,Home Office,United States,New Elijahshire,New Mexico,48142,Central,PROD-7513,Technology,Appliances,170.24,14,0.27,15.78
+450,ORD-4637,2024-03-25,2024-03-26,Standard Class,CUST-108,Christopher House,Home Office,United States,New Anthony,Louisiana,78270,South,PROD-3221,Technology,Chairs,883.72,8,0.18,153.63
+451,ORD-6946,2024-03-26,2024-03-27,Same Day,CUST-202,Ashley Fernandez,Consumer,United States,New Heidimouth,Washington,96309,Central,PROD-9780,Technology,Binders,223.5,4,0.0,166.01
+452,ORD-8884,2024-03-27,2024-03-28,Standard Class,CUST-597,Yvonne Hill,Corporate,United States,New Jenna,Delaware,43009,West,PROD-7377,Furniture,Storage,168.65,3,0.31,-7.11
+453,ORD-8370,2024-03-28,2024-03-29,Standard Class,CUST-768,Angela Lewis,Corporate,United States,Adamchester,Delaware,77014,West,PROD-9615,Office Supplies,Phones,950.32,6,0.18,17.72
+454,ORD-6976,2024-03-29,2024-03-30,Same Day,CUST-262,Melissa Elliott,Home Office,United States,Jameston,New Jersey,86723,Central,PROD-3542,Technology,Tables,806.63,6,0.38,448.04
+455,ORD-7221,2024-03-30,2024-03-31,First Class,CUST-108,John Wade,Corporate,United States,Matthewfort,Nevada,39781,East,PROD-9543,Office Supplies,Storage,906.8,3,0.46,38.1
+456,ORD-4707,2024-03-31,2024-04-01,Standard Class,CUST-360,Sean Griffith,Home Office,United States,Paynebury,Arkansas,96841,West,PROD-1743,Technology,Chairs,543.11,16,0.07,36.6
+457,ORD-8623,2024-04-01,2024-04-02,Second Class,CUST-506,Dustin Salazar,Consumer,United States,Port Melissaton,North Dakota,12297,Central,PROD-3558,Office Supplies,Binders,506.79,3,0.13,222.21
+458,ORD-1029,2024-04-02,2024-04-03,Second Class,CUST-771,Kaitlyn Espinoza,Corporate,United States,Craigmouth,Indiana,99647,East,PROD-8615,Furniture,Binders,59.08,19,0.13,407.66
+459,ORD-5297,2024-04-03,2024-04-04,Second Class,CUST-869,Kathy Berry,Home Office,United States,Gordonbury,Oklahoma,54621,West,PROD-4911,Technology,Tables,738.51,10,0.23,463.33
+460,ORD-2347,2024-04-04,2024-04-05,Same Day,CUST-896,Kristen Reyes,Consumer,United States,Brandonport,Montana,69242,Central,PROD-8177,Technology,Chairs,346.24,20,0.41,-2.63
+461,ORD-7040,2024-04-05,2024-04-06,Same Day,CUST-568,Nicholas Blanchard,Home Office,United States,Brownshire,Indiana,29037,Central,PROD-3877,Office Supplies,Storage,757.14,19,0.05,287.21
+462,ORD-1139,2024-04-06,2024-04-07,Second Class,CUST-984,Jennifer Bautista,Consumer,United States,New Justin,North Carolina,43511,South,PROD-1404,Office Supplies,Tables,64.99,8,0.29,438.88
+463,ORD-7321,2024-04-07,2024-04-08,Same Day,CUST-839,David Lee,Corporate,United States,New Sheriberg,Montana,43598,Central,PROD-9752,Technology,Binders,834.86,19,0.28,239.96
+464,ORD-2378,2024-04-08,2024-04-09,Standard Class,CUST-119,Shelley Hudson,Home Office,United States,Smithburgh,New York,56566,West,PROD-6649,Technology,Accessories,379.59,12,0.25,388.86
+465,ORD-4366,2024-04-09,2024-04-10,First Class,CUST-588,Alexis Callahan,Consumer,United States,Lake Christopher,Vermont,41934,East,PROD-9341,Furniture,Appliances,361.76,1,0.38,-39.55
+466,ORD-3421,2024-04-10,2024-04-11,Same Day,CUST-974,James Mclean,Home Office,United States,Tammyside,Minnesota,60793,East,PROD-9719,Office Supplies,Chairs,827.94,2,0.46,234.85
+467,ORD-7696,2024-04-11,2024-04-12,Same Day,CUST-918,Joseph Gray,Consumer,United States,Hayneshaven,Texas,60592,East,PROD-8304,Furniture,Binders,452.68,2,0.43,412.63
+468,ORD-6848,2024-04-12,2024-04-13,Second Class,CUST-836,Vanessa Wise,Consumer,United States,Rasmussenfurt,Georgia,51399,East,PROD-9740,Office Supplies,Tables,834.88,6,0.33,9.73
+469,ORD-8421,2024-04-13,2024-04-14,First Class,CUST-235,Jonathan Ramirez,Consumer,United States,Michaelborough,Illinois,88523,West,PROD-2256,Technology,Appliances,57.13,6,0.21,64.91
+470,ORD-6601,2024-04-14,2024-04-15,First Class,CUST-734,Andrea Anderson,Corporate,United States,West Susan,Oklahoma,89818,South,PROD-7267,Office Supplies,Storage,589.96,16,0.12,404.11
+471,ORD-1826,2024-04-15,2024-04-16,Second Class,CUST-449,Joseph Martinez,Corporate,United States,Brandonville,Oklahoma,83908,South,PROD-3593,Furniture,Tables,262.99,8,0.22,78.44
+472,ORD-7678,2024-04-16,2024-04-17,Same Day,CUST-508,Nicholas Webb,Home Office,United States,Rebeccahaven,Nevada,55747,West,PROD-3491,Technology,Chairs,569.48,9,0.27,459.81
+473,ORD-9119,2024-04-17,2024-04-18,Same Day,CUST-751,Alyssa Mayer,Corporate,United States,New Dustinton,Massachusetts,74163,South,PROD-3543,Office Supplies,Appliances,629.81,14,0.23,64.19
+474,ORD-2839,2024-04-18,2024-04-19,Second Class,CUST-630,Stacy Combs,Corporate,United States,Angelashire,Vermont,38271,East,PROD-1030,Office Supplies,Binders,34.07,18,0.07,-29.24
+475,ORD-8636,2024-04-19,2024-04-20,Same Day,CUST-425,Alexis Payne,Consumer,United States,Gavinchester,Pennsylvania,95580,East,PROD-1012,Technology,Accessories,255.98,9,0.22,374.17
+476,ORD-8479,2024-04-20,2024-04-21,Second Class,CUST-799,Sharon Russell,Home Office,United States,Lake Aaronside,Pennsylvania,28906,South,PROD-3551,Technology,Tables,626.61,20,0.03,476.52
+477,ORD-2636,2024-04-21,2024-04-22,Second Class,CUST-381,Sierra Santana,Consumer,United States,New Tiffanyburgh,Indiana,27501,Central,PROD-9352,Technology,Tables,898.51,13,0.24,-22.35
+478,ORD-6493,2024-04-22,2024-04-23,Second Class,CUST-409,Adam Mckay,Consumer,United States,Hendersonchester,Arizona,21525,East,PROD-5609,Furniture,Chairs,882.11,18,0.22,6.5
+479,ORD-1580,2024-04-23,2024-04-24,First Class,CUST-909,Keith Ramsey,Consumer,United States,West Andrewbury,Delaware,24014,East,PROD-5586,Technology,Accessories,173.28,5,0.17,189.24
+480,ORD-6439,2024-04-24,2024-04-25,First Class,CUST-108,Aimee Cooper,Home Office,United States,Martinberg,Maine,46668,East,PROD-8020,Technology,Accessories,122.07,13,0.33,139.46
+481,ORD-2024,2024-04-25,2024-04-26,Standard Class,CUST-609,Brian Moore,Consumer,United States,Port Patricia,Idaho,41559,West,PROD-1323,Office Supplies,Storage,464.12,18,0.06,98.61
+482,ORD-8439,2024-04-26,2024-04-27,First Class,CUST-754,Christopher Ray,Consumer,United States,North Jeremiah,Kentucky,51743,West,PROD-6487,Furniture,Binders,472.24,2,0.16,484.29
+483,ORD-7187,2024-04-27,2024-04-28,Standard Class,CUST-762,Nichole Vargas,Consumer,United States,East Jessica,Pennsylvania,78826,East,PROD-1082,Office Supplies,Tables,829.57,19,0.49,84.57
+484,ORD-4797,2024-04-28,2024-04-29,Same Day,CUST-801,Nancy Martin,Corporate,United States,Paulfort,California,43351,Central,PROD-2591,Office Supplies,Accessories,764.16,19,0.21,481.81
+485,ORD-3314,2024-04-29,2024-04-30,Second Class,CUST-471,Jesse Nguyen,Home Office,United States,Maryhaven,Maryland,40286,West,PROD-7794,Furniture,Storage,541.93,4,0.09,247.8
+486,ORD-3356,2024-04-30,2024-05-01,First Class,CUST-127,Suzanne Moreno,Consumer,United States,West Daniel,Kansas,41518,West,PROD-7615,Office Supplies,Chairs,798.42,20,0.31,19.07
+487,ORD-4226,2024-05-01,2024-05-02,First Class,CUST-833,Stephen Turner,Corporate,United States,South Amanda,Connecticut,70354,Central,PROD-7395,Furniture,Accessories,668.71,10,0.23,454.25
+488,ORD-7303,2024-05-02,2024-05-03,Standard Class,CUST-884,James Harper,Consumer,United States,Robertfurt,Florida,99088,East,PROD-4573,Office Supplies,Binders,767.99,15,0.22,139.34
+489,ORD-3491,2024-05-03,2024-05-04,First Class,CUST-842,Jennifer Stewart,Home Office,United States,Kelleyfort,Utah,20487,East,PROD-6068,Technology,Phones,923.74,12,0.09,482.08
+490,ORD-1449,2024-05-04,2024-05-05,First Class,CUST-248,Kimberly Parker,Corporate,United States,West Mary,Missouri,41792,East,PROD-5671,Furniture,Tables,240.24,15,0.2,453.07
+491,ORD-7488,2024-05-05,2024-05-06,First Class,CUST-172,Dana Marsh,Corporate,United States,Melaniehaven,Arizona,34849,Central,PROD-2218,Furniture,Accessories,50.6,7,0.43,-23.61
+492,ORD-5362,2024-05-06,2024-05-07,Same Day,CUST-907,Robert Smith,Corporate,United States,New Kyleborough,Alabama,87185,South,PROD-4171,Furniture,Accessories,585.77,17,0.02,200.37
+493,ORD-9016,2024-05-07,2024-05-08,Standard Class,CUST-288,Lori Cohen,Corporate,United States,North Bryan,Massachusetts,78697,Central,PROD-1689,Technology,Storage,303.61,15,0.05,36.31
+494,ORD-8735,2024-05-08,2024-05-09,Same Day,CUST-743,Alan Boyer,Home Office,United States,Fullerfort,Indiana,57767,West,PROD-4530,Furniture,Binders,412.8,6,0.23,38.53
+495,ORD-6333,2024-05-09,2024-05-10,First Class,CUST-250,Christina Doyle,Home Office,United States,North Gene,Alaska,81521,West,PROD-6289,Office Supplies,Chairs,971.58,3,0.44,211.88
+496,ORD-4898,2024-05-10,2024-05-11,Same Day,CUST-376,Catherine Davis,Consumer,United States,Mckinneyhaven,Oregon,30473,West,PROD-5181,Office Supplies,Chairs,395.16,4,0.3,5.7
+497,ORD-7295,2024-05-11,2024-05-12,Standard Class,CUST-971,Mrs. Heidi Sloan,Corporate,United States,Port Michaelbury,Minnesota,82362,South,PROD-5450,Office Supplies,Appliances,787.72,13,0.05,59.44
+498,ORD-1090,2024-05-12,2024-05-13,Same Day,CUST-378,Alejandra Lewis,Corporate,United States,Christianberg,Louisiana,92506,South,PROD-2224,Furniture,Chairs,114.87,18,0.21,113.02
+499,ORD-1767,2024-05-13,2024-05-14,Standard Class,CUST-222,Ruben Frey,Consumer,United States,Nashside,Alabama,84713,South,PROD-7362,Furniture,Appliances,486.16,6,0.21,1.05
+500,ORD-1893,2024-05-14,2024-05-15,Standard Class,CUST-558,Roy Hale,Corporate,United States,Berrymouth,New Mexico,66546,South,PROD-6603,Office Supplies,Accessories,859.4,5,0.21,373.11
+501,ORD-6410,2024-05-15,2024-05-16,Second Class,CUST-748,Richard Price,Home Office,United States,Sarahside,Alabama,68831,South,PROD-1992,Office Supplies,Appliances,451.49,1,0.06,-0.22
+502,ORD-5628,2024-05-16,2024-05-17,Second Class,CUST-341,Christopher Williams,Consumer,United States,Turnerborough,Kentucky,70343,South,PROD-2595,Furniture,Accessories,782.73,14,0.26,309.87
+503,ORD-7945,2024-05-17,2024-05-18,Same Day,CUST-730,Bradley Powers,Home Office,United States,East Jeffreyborough,Ohio,67346,West,PROD-3549,Furniture,Appliances,212.13,14,0.24,402.76
+504,ORD-3807,2024-05-18,2024-05-19,First Class,CUST-124,Samuel Conway,Home Office,United States,Fordland,New Hampshire,41725,East,PROD-1508,Technology,Accessories,679.65,5,0.48,248.99
+505,ORD-6851,2024-05-19,2024-05-20,Standard Class,CUST-704,Alexandra Brown,Corporate,United States,Port Christyview,California,77399,West,PROD-5387,Furniture,Binders,702.31,18,0.27,350.08
+506,ORD-1016,2024-05-20,2024-05-21,First Class,CUST-975,Rodney Chan,Consumer,United States,Longshire,Utah,76316,East,PROD-8196,Furniture,Appliances,729.46,4,0.29,249.82
+507,ORD-6790,2024-05-21,2024-05-22,Standard Class,CUST-437,Amanda Johnson,Consumer,United States,Michaelland,Washington,65265,Central,PROD-5605,Office Supplies,Binders,665.8,11,0.38,216.11
+508,ORD-7949,2024-05-22,2024-05-23,Second Class,CUST-340,Chad Jackson,Home Office,United States,Christopherview,Pennsylvania,11204,East,PROD-8624,Office Supplies,Chairs,706.53,19,0.46,305.09
+509,ORD-4637,2024-05-23,2024-05-24,Standard Class,CUST-578,Christie Bryan,Consumer,United States,Langfort,Vermont,51839,Central,PROD-9512,Technology,Tables,632.64,5,0.35,194.14
+510,ORD-6752,2024-05-24,2024-05-25,Standard Class,CUST-745,Bryan Sullivan,Corporate,United States,Kristaberg,Arkansas,52698,South,PROD-8456,Office Supplies,Tables,562.71,11,0.44,1.78
+511,ORD-3088,2024-05-25,2024-05-26,Same Day,CUST-312,Rebecca Brown,Corporate,United States,Alexandertown,Idaho,66091,West,PROD-4439,Furniture,Tables,634.12,9,0.42,351.5
+512,ORD-9901,2024-05-26,2024-05-27,Second Class,CUST-600,Carolyn Carpenter,Corporate,United States,Kimberlytown,Delaware,87647,East,PROD-7319,Furniture,Storage,922.51,8,0.48,363.88
+513,ORD-2423,2024-05-27,2024-05-28,Second Class,CUST-605,Karen Peterson,Corporate,United States,East Lauraville,Maine,79534,East,PROD-7273,Office Supplies,Tables,496.18,1,0.16,322.41
+514,ORD-2592,2024-05-28,2024-05-29,Standard Class,CUST-259,Robert Guzman,Corporate,United States,New Mallory,South Dakota,43961,Central,PROD-6111,Technology,Appliances,129.53,19,0.03,356.79
+515,ORD-6066,2024-05-29,2024-05-30,First Class,CUST-892,Travis Pena,Home Office,United States,Philiphaven,Georgia,22741,Central,PROD-4671,Furniture,Tables,517.77,4,0.21,34.82
+516,ORD-6181,2024-05-30,2024-05-31,First Class,CUST-593,Patrick Rodriguez,Consumer,United States,Wintersville,California,18566,East,PROD-1136,Technology,Appliances,969.67,6,0.48,449.5
+517,ORD-5448,2024-05-31,2024-06-01,Same Day,CUST-338,Mary Ellis,Consumer,United States,Craighaven,Oregon,62972,East,PROD-3877,Office Supplies,Storage,561.11,1,0.34,19.09
+518,ORD-6937,2024-06-01,2024-06-02,Standard Class,CUST-862,Stacy Bradley,Home Office,United States,New Erin,New Mexico,88414,West,PROD-4960,Technology,Tables,596.7,8,0.3,383.66
+519,ORD-4458,2024-06-02,2024-06-03,Second Class,CUST-561,Tracie Conway,Corporate,United States,Port Jasmin,Georgia,24169,West,PROD-7255,Furniture,Storage,334.07,19,0.42,92.32
+520,ORD-8383,2024-06-03,2024-06-04,Second Class,CUST-614,James Anderson PhD,Corporate,United States,Thomaschester,Ohio,98569,Central,PROD-8506,Technology,Phones,456.8,15,0.37,489.04
+521,ORD-4109,2024-06-04,2024-06-05,Second Class,CUST-326,Brian Montgomery,Home Office,United States,Michaelshire,Tennessee,66182,Central,PROD-3167,Office Supplies,Tables,918.68,10,0.29,171.2
+522,ORD-3004,2024-06-05,2024-06-06,Same Day,CUST-672,Randy Vaughn,Home Office,United States,Jamiebury,South Carolina,66041,Central,PROD-6109,Office Supplies,Tables,60.11,10,0.23,312.99
+523,ORD-7051,2024-06-06,2024-06-07,Second Class,CUST-724,Collin Walter,Consumer,United States,Munozmouth,Massachusetts,87180,East,PROD-9384,Office Supplies,Binders,502.37,16,0.46,486.95
+524,ORD-2084,2024-06-07,2024-06-08,Standard Class,CUST-202,Tina Mercado,Home Office,United States,Port Johnchester,New Mexico,37068,West,PROD-7136,Furniture,Tables,993.13,18,0.16,54.21
+525,ORD-3536,2024-06-08,2024-06-09,Standard Class,CUST-103,Gregory Brown,Home Office,United States,South Chelseamouth,South Dakota,54506,West,PROD-9684,Furniture,Binders,844.69,8,0.28,10.94
+526,ORD-2248,2024-06-09,2024-06-10,First Class,CUST-979,Richard Peck,Home Office,United States,West Amberside,Illinois,59692,East,PROD-7819,Furniture,Storage,37.96,17,0.43,417.4
+527,ORD-8413,2024-06-10,2024-06-11,Second Class,CUST-470,Vanessa Butler,Consumer,United States,Harrisshire,Hawaii,31252,Central,PROD-5992,Technology,Accessories,330.42,8,0.02,28.85
+528,ORD-6250,2024-06-11,2024-06-12,Standard Class,CUST-698,Joseph Delgado,Corporate,United States,North Charles,Rhode Island,86220,West,PROD-2345,Office Supplies,Phones,343.64,19,0.39,318.41
+529,ORD-9025,2024-06-12,2024-06-13,Standard Class,CUST-312,Angela Moore,Corporate,United States,Laurenborough,Utah,92598,Central,PROD-7286,Office Supplies,Tables,700.07,13,0.36,144.27
+530,ORD-7288,2024-06-13,2024-06-14,First Class,CUST-488,Jennifer Heath,Corporate,United States,Samanthastad,Arizona,79533,Central,PROD-4436,Furniture,Phones,692.71,17,0.24,144.28
+531,ORD-8591,2024-06-14,2024-06-15,Same Day,CUST-644,Brian Roberts,Consumer,United States,Juliefurt,South Carolina,86938,South,PROD-4836,Furniture,Appliances,964.24,3,0.01,155.04
+532,ORD-6970,2024-06-15,2024-06-16,Same Day,CUST-761,Mary Richards,Home Office,United States,East Carlos,Missouri,41607,South,PROD-2266,Office Supplies,Phones,512.53,3,0.47,96.41
+533,ORD-7387,2024-06-16,2024-06-17,First Class,CUST-904,Shelby Watson,Corporate,United States,Port Denise,Tennessee,43986,West,PROD-1457,Furniture,Accessories,646.58,5,0.17,-43.06
+534,ORD-1677,2024-06-17,2024-06-18,Standard Class,CUST-146,Joel Moreno,Home Office,United States,North Jessica,North Carolina,90127,East,PROD-5916,Technology,Chairs,109.62,9,0.42,133.18
+535,ORD-4806,2024-06-18,2024-06-19,Standard Class,CUST-670,Danny Keller,Consumer,United States,Smithfurt,Arizona,27246,West,PROD-4008,Furniture,Binders,86.56,8,0.27,168.16
+536,ORD-8116,2024-06-19,2024-06-20,Second Class,CUST-396,Michael Jones,Consumer,United States,Ronaldstad,California,36186,Central,PROD-7950,Furniture,Storage,561.62,3,0.07,182.39
+537,ORD-5410,2024-06-20,2024-06-21,Second Class,CUST-637,James Buchanan,Corporate,United States,North Sandrahaven,New Jersey,83336,East,PROD-3543,Furniture,Appliances,501.05,16,0.3,269.66
+538,ORD-3825,2024-06-21,2024-06-22,First Class,CUST-605,James Davis,Consumer,United States,New Colleen,Vermont,15034,South,PROD-2168,Furniture,Accessories,452.51,1,0.38,268.9
+539,ORD-4613,2024-06-22,2024-06-23,Same Day,CUST-652,Karen Hebert,Home Office,United States,Port Johnfurt,Montana,84662,Central,PROD-7170,Technology,Appliances,937.68,14,0.31,323.64
+540,ORD-3231,2024-06-23,2024-06-24,Standard Class,CUST-837,Sue Martin,Corporate,United States,East Andreatown,Kentucky,45221,West,PROD-2275,Office Supplies,Storage,850.39,6,0.39,18.08
+541,ORD-3825,2024-06-24,2024-06-25,Standard Class,CUST-944,Robert Chavez,Corporate,United States,Nelsonburgh,Louisiana,63175,Central,PROD-3205,Technology,Storage,595.27,3,0.06,390.67
+542,ORD-3158,2024-06-25,2024-06-26,Same Day,CUST-205,Wesley Miller,Corporate,United States,North Pamelaside,North Carolina,96704,Central,PROD-7360,Furniture,Appliances,460.67,14,0.49,-15.02
+543,ORD-4372,2024-06-26,2024-06-27,Same Day,CUST-757,Patricia Gordon,Home Office,United States,New Tanyastad,Iowa,93119,South,PROD-4082,Furniture,Tables,509.43,20,0.31,222.6
+544,ORD-1399,2024-06-27,2024-06-28,Same Day,CUST-739,Shannon Reilly,Corporate,United States,New Charles,Oklahoma,29234,Central,PROD-1833,Technology,Storage,356.99,9,0.02,-30.32
+545,ORD-5043,2024-06-28,2024-06-29,Standard Class,CUST-606,Jacob Smith,Consumer,United States,North Thomas,Idaho,52063,Central,PROD-6363,Technology,Tables,779.27,15,0.1,310.85
+546,ORD-6321,2024-06-29,2024-06-30,Second Class,CUST-499,Thomas Lee,Home Office,United States,South Walter,Virginia,81393,West,PROD-8980,Furniture,Phones,559.51,1,0.08,306.49
+547,ORD-6696,2024-06-30,2024-07-01,Second Class,CUST-812,Kimberly Bowen,Home Office,United States,Christinaton,Kansas,87154,Central,PROD-4823,Furniture,Chairs,237.36,11,0.47,391.63
+548,ORD-5959,2024-07-01,2024-07-02,Same Day,CUST-998,Victor Gardner,Corporate,United States,Lindaport,Hawaii,12524,West,PROD-8870,Office Supplies,Tables,285.46,1,0.26,-21.05
+549,ORD-2430,2024-07-02,2024-07-03,Standard Class,CUST-322,Jason Brown,Home Office,United States,Jamesville,Florida,43281,East,PROD-6552,Furniture,Binders,142.28,20,0.37,25.0
+550,ORD-6396,2024-07-03,2024-07-04,Standard Class,CUST-213,Raymond Rodriguez Jr.,Corporate,United States,West Jose,New Jersey,49172,West,PROD-9748,Furniture,Tables,904.95,5,0.29,174.32
+551,ORD-5236,2024-07-04,2024-07-05,Second Class,CUST-782,Zachary Mcgrath,Corporate,United States,Jonathanbury,Indiana,19101,East,PROD-8040,Furniture,Accessories,834.48,12,0.44,79.4
+552,ORD-4170,2024-07-05,2024-07-06,First Class,CUST-790,Matthew Rose,Corporate,United States,Huntburgh,Iowa,12600,Central,PROD-1447,Furniture,Appliances,795.35,5,0.39,440.84
+553,ORD-5332,2024-07-06,2024-07-07,First Class,CUST-515,Melissa Miles,Home Office,United States,Port Johnathanbury,North Dakota,70870,South,PROD-5084,Office Supplies,Binders,790.49,5,0.31,469.57
+554,ORD-9426,2024-07-07,2024-07-08,First Class,CUST-408,Katrina Fernandez,Home Office,United States,North Tina,Kentucky,71183,East,PROD-6367,Office Supplies,Tables,632.02,17,0.0,347.94
+555,ORD-3179,2024-07-08,2024-07-09,Same Day,CUST-726,Gary Davis,Home Office,United States,Gaymouth,Connecticut,82246,Central,PROD-5497,Technology,Appliances,801.58,10,0.03,54.07
+556,ORD-9857,2024-07-09,2024-07-10,Second Class,CUST-444,Crystal Ayers,Home Office,United States,East Curtis,Nebraska,36512,South,PROD-5231,Office Supplies,Storage,627.72,6,0.28,108.3
+557,ORD-9929,2024-07-10,2024-07-11,Second Class,CUST-880,Wayne Peterson,Consumer,United States,Johntown,Nevada,71479,West,PROD-4545,Office Supplies,Tables,682.56,1,0.01,205.16
+558,ORD-8468,2024-07-11,2024-07-12,Standard Class,CUST-443,Sharon Warren,Home Office,United States,Jacobborough,North Dakota,80378,South,PROD-2473,Furniture,Tables,247.76,3,0.31,171.69
+559,ORD-1578,2024-07-12,2024-07-13,Standard Class,CUST-965,Nicholas Robbins,Consumer,United States,East Tamarabury,New York,29260,West,PROD-8576,Office Supplies,Phones,307.3,14,0.49,151.31
+560,ORD-6002,2024-07-13,2024-07-14,Same Day,CUST-193,Mr. Jerry Wheeler,Home Office,United States,Port Amandaside,Maryland,84863,East,PROD-6083,Technology,Chairs,671.96,3,0.17,409.71
+561,ORD-3526,2024-07-14,2024-07-15,Second Class,CUST-654,Michelle Price,Consumer,United States,New William,Georgia,51731,Central,PROD-2921,Furniture,Accessories,251.13,10,0.32,375.1
+562,ORD-4328,2024-07-15,2024-07-16,Same Day,CUST-401,Cathy Oconnor,Consumer,United States,Richardmouth,Louisiana,17075,Central,PROD-9519,Furniture,Accessories,137.91,10,0.03,73.77
+563,ORD-7875,2024-07-16,2024-07-17,Same Day,CUST-997,Daniel Gonzalez,Corporate,United States,Leburgh,Rhode Island,72714,South,PROD-5659,Technology,Binders,213.31,17,0.17,446.88
+564,ORD-1737,2024-07-17,2024-07-18,Same Day,CUST-862,Matthew Cantrell,Corporate,United States,Kaylafurt,Hawaii,73681,Central,PROD-8951,Office Supplies,Appliances,857.03,7,0.44,-18.17
+565,ORD-3017,2024-07-18,2024-07-19,Second Class,CUST-742,Christina Taylor,Corporate,United States,Lake Melanie,Illinois,77291,East,PROD-2597,Furniture,Tables,512.97,5,0.06,67.3
+566,ORD-3032,2024-07-19,2024-07-20,Second Class,CUST-574,Mrs. Erica Frost DVM,Consumer,United States,Maryland,Georgia,35426,East,PROD-7812,Office Supplies,Appliances,972.07,10,0.45,61.06
+567,ORD-7734,2024-07-20,2024-07-21,Second Class,CUST-665,Bryan Todd,Corporate,United States,Sullivanborough,Iowa,86688,East,PROD-9509,Furniture,Storage,59.01,19,0.35,88.53
+568,ORD-8890,2024-07-21,2024-07-22,Standard Class,CUST-765,Tiffany Sampson,Home Office,United States,West Denniston,Massachusetts,38913,Central,PROD-8397,Office Supplies,Chairs,715.88,20,0.21,417.13
+569,ORD-5067,2024-07-22,2024-07-23,First Class,CUST-363,Connie Cox,Corporate,United States,Kingstad,Colorado,65256,South,PROD-3106,Technology,Binders,699.16,13,0.34,-30.27
+570,ORD-1918,2024-07-23,2024-07-24,Second Class,CUST-343,Brandon Cooper,Consumer,United States,East Melissa,Virginia,68208,West,PROD-4400,Technology,Binders,951.32,18,0.16,173.95
+571,ORD-2852,2024-07-24,2024-07-25,First Class,CUST-126,Benjamin Huber,Home Office,United States,Cindyville,Tennessee,47342,East,PROD-4021,Technology,Chairs,381.68,17,0.12,302.99
+572,ORD-8294,2024-07-25,2024-07-26,Same Day,CUST-349,Karen Daniels,Corporate,United States,Port Nicole,Ohio,26342,South,PROD-3365,Technology,Chairs,982.7,17,0.0,345.26
+573,ORD-2226,2024-07-26,2024-07-27,Second Class,CUST-541,Jennifer Noble,Corporate,United States,Jameston,Texas,66733,Central,PROD-4749,Technology,Chairs,589.79,17,0.21,82.2
+574,ORD-8234,2024-07-27,2024-07-28,Same Day,CUST-161,Henry Jones,Home Office,United States,East Aprilshire,Minnesota,72626,West,PROD-4219,Furniture,Accessories,477.1,7,0.07,495.69
+575,ORD-8076,2024-07-28,2024-07-29,Same Day,CUST-351,Kimberly Wood,Home Office,United States,West Randystad,Louisiana,82152,Central,PROD-7757,Office Supplies,Phones,801.56,1,0.24,188.57
+576,ORD-3324,2024-07-29,2024-07-30,First Class,CUST-379,Amanda Wagner,Corporate,United States,West Tracyhaven,Michigan,18519,Central,PROD-8806,Office Supplies,Binders,840.85,16,0.46,410.36
+577,ORD-1227,2024-07-30,2024-07-31,First Class,CUST-110,Joshua Lawson,Home Office,United States,South Jimbury,New York,53832,West,PROD-9608,Technology,Phones,766.28,2,0.04,493.4
+578,ORD-2486,2024-07-31,2024-08-01,First Class,CUST-803,Karen Dean,Corporate,United States,Feliciaview,Rhode Island,83300,Central,PROD-5337,Technology,Binders,371.64,7,0.07,93.72
+579,ORD-6992,2024-08-01,2024-08-02,First Class,CUST-521,Christopher Sanders,Consumer,United States,Stephaniebury,Montana,83470,Central,PROD-1682,Furniture,Binders,934.44,2,0.11,344.52
+580,ORD-9188,2024-08-02,2024-08-03,Standard Class,CUST-305,Susan Williams,Consumer,United States,Valenzuelahaven,Ohio,19287,West,PROD-3636,Technology,Binders,456.36,15,0.33,473.65
+581,ORD-6615,2024-08-03,2024-08-04,Second Class,CUST-820,Kim Wright,Consumer,United States,Patrickland,Kentucky,22924,West,PROD-5389,Office Supplies,Phones,757.68,5,0.23,67.13
+582,ORD-2814,2024-08-04,2024-08-05,Second Class,CUST-773,Daniel Le,Consumer,United States,Marvinfort,Massachusetts,64983,East,PROD-5665,Technology,Tables,190.21,16,0.3,-34.35
+583,ORD-2517,2024-08-05,2024-08-06,First Class,CUST-100,Marissa Miller,Consumer,United States,South Michaelfurt,Maryland,63237,Central,PROD-2780,Furniture,Appliances,825.02,11,0.31,100.37
+584,ORD-7389,2024-08-06,2024-08-07,Same Day,CUST-780,Natalie Watson,Home Office,United States,Jenkinsland,Pennsylvania,60718,South,PROD-8603,Office Supplies,Accessories,929.82,3,0.36,117.02
+585,ORD-9626,2024-08-07,2024-08-08,Second Class,CUST-972,Maria Brown,Corporate,United States,South Jamesbury,Nebraska,22902,Central,PROD-4050,Technology,Appliances,299.07,13,0.36,359.33
+586,ORD-5409,2024-08-08,2024-08-09,Same Day,CUST-670,Dylan Hatfield,Consumer,United States,Davisland,Idaho,11182,Central,PROD-8603,Technology,Storage,34.16,17,0.32,0.16
+587,ORD-6979,2024-08-09,2024-08-10,Standard Class,CUST-679,Nicholas Weaver,Home Office,United States,Joeborough,Colorado,83489,Central,PROD-7182,Technology,Appliances,574.55,6,0.2,115.27
+588,ORD-1676,2024-08-10,2024-08-11,Same Day,CUST-156,Mr. Mark Mann MD,Corporate,United States,New Heatherchester,Utah,95996,Central,PROD-4420,Furniture,Chairs,61.39,16,0.23,398.38
+589,ORD-7888,2024-08-11,2024-08-12,Standard Class,CUST-293,Jennifer Brown,Home Office,United States,West Michael,Texas,29066,Central,PROD-4947,Furniture,Tables,54.42,4,0.16,-49.34
+590,ORD-1457,2024-08-12,2024-08-13,Same Day,CUST-772,Kayla Cox,Corporate,United States,Port Sharonmouth,Nebraska,33222,South,PROD-4231,Technology,Phones,570.4,4,0.18,346.7
+591,ORD-6738,2024-08-13,2024-08-14,Same Day,CUST-267,Lance Glover,Home Office,United States,New Daniel,Nebraska,94364,West,PROD-9439,Technology,Accessories,209.38,17,0.05,422.16
+592,ORD-5956,2024-08-14,2024-08-15,Second Class,CUST-324,Felicia Lang,Home Office,United States,North Juliestad,Wyoming,34187,East,PROD-9840,Furniture,Phones,392.16,10,0.45,213.1
+593,ORD-1518,2024-08-15,2024-08-16,Second Class,CUST-837,Paula Peters,Corporate,United States,South Sarah,Washington,49320,South,PROD-7768,Technology,Accessories,246.38,7,0.4,440.23
+594,ORD-8439,2024-08-16,2024-08-17,First Class,CUST-759,Kenneth White,Home Office,United States,Hannahaven,Arkansas,49414,South,PROD-9302,Furniture,Binders,859.8,7,0.16,20.47
+595,ORD-3067,2024-08-17,2024-08-18,Standard Class,CUST-298,Jeremy Cox,Corporate,United States,South Kimberly,New Hampshire,65561,South,PROD-5241,Furniture,Storage,311.5,19,0.24,31.44
+596,ORD-1383,2024-08-18,2024-08-19,Same Day,CUST-612,Aaron Jones,Home Office,United States,Saunderstown,Nebraska,51401,West,PROD-5959,Technology,Appliances,200.88,13,0.35,106.68
+597,ORD-9605,2024-08-19,2024-08-20,Same Day,CUST-228,Catherine Williams,Home Office,United States,South Waynehaven,New Hampshire,81890,South,PROD-2047,Technology,Accessories,277.97,15,0.07,253.97
+598,ORD-6066,2024-08-20,2024-08-21,Second Class,CUST-580,Emily Mcintosh,Consumer,United States,Port Wayne,Wyoming,77365,South,PROD-1565,Furniture,Chairs,201.31,3,0.27,274.77
+599,ORD-9799,2024-08-21,2024-08-22,Standard Class,CUST-473,John Horn,Corporate,United States,Monicashire,Arizona,96302,West,PROD-6938,Technology,Binders,860.88,20,0.41,25.36
+600,ORD-8614,2024-08-22,2024-08-23,Same Day,CUST-961,Heidi Steele,Consumer,United States,West Ianland,South Dakota,88954,South,PROD-2132,Office Supplies,Phones,38.29,7,0.42,272.57
+601,ORD-5819,2024-08-23,2024-08-24,Second Class,CUST-636,Patricia Johnson,Consumer,United States,Port Zacharyfort,New Jersey,74862,South,PROD-9696,Furniture,Tables,342.99,12,0.15,135.73
+602,ORD-8173,2024-08-24,2024-08-25,Standard Class,CUST-786,Derrick Frye,Home Office,United States,West Marychester,New York,87402,West,PROD-9858,Furniture,Tables,357.3,10,0.41,20.43
+603,ORD-8004,2024-08-25,2024-08-26,Standard Class,CUST-970,Linda Smith,Consumer,United States,Gutierrezton,Connecticut,42026,Central,PROD-7522,Office Supplies,Tables,440.63,19,0.41,202.15
+604,ORD-4314,2024-08-26,2024-08-27,Second Class,CUST-978,Daniel Chapman,Home Office,United States,West Aaronhaven,Kentucky,91428,South,PROD-1043,Technology,Appliances,172.15,4,0.23,166.42
+605,ORD-2217,2024-08-27,2024-08-28,Second Class,CUST-543,Heather Spencer,Consumer,United States,Calebside,Alaska,24857,West,PROD-2638,Office Supplies,Appliances,838.93,11,0.36,95.68
+606,ORD-7936,2024-08-28,2024-08-29,First Class,CUST-732,Carol Brown,Corporate,United States,East Paul,Michigan,65552,Central,PROD-8649,Office Supplies,Binders,408.0,14,0.11,279.98
+607,ORD-5590,2024-08-29,2024-08-30,Second Class,CUST-839,Denise Smith,Consumer,United States,Port Kelsey,Arizona,75251,South,PROD-9659,Furniture,Accessories,329.84,19,0.01,42.93
+608,ORD-3170,2024-08-30,2024-08-31,Second Class,CUST-501,Amy Hood,Corporate,United States,Kristinport,Ohio,74210,East,PROD-9028,Furniture,Accessories,962.92,6,0.27,343.76
+609,ORD-5286,2024-08-31,2024-09-01,First Class,CUST-651,Jimmy Watts,Corporate,United States,New Robinview,Maine,46882,South,PROD-7452,Office Supplies,Chairs,470.28,9,0.07,201.96
+610,ORD-9699,2024-09-01,2024-09-02,Standard Class,CUST-436,Joseph Oliver,Corporate,United States,South Christopherland,Indiana,94970,East,PROD-2069,Technology,Tables,149.55,2,0.47,4.25
+611,ORD-4218,2024-09-02,2024-09-03,First Class,CUST-187,Philip Bell,Corporate,United States,East Andrewshire,Georgia,18218,South,PROD-1759,Technology,Storage,172.01,7,0.15,-23.2
+612,ORD-6580,2024-09-03,2024-09-04,First Class,CUST-908,Charlene Huff,Consumer,United States,East Nicholasmouth,Tennessee,29759,South,PROD-4117,Technology,Accessories,724.99,1,0.15,433.53
+613,ORD-8891,2024-09-04,2024-09-05,Same Day,CUST-498,Steven Patel,Corporate,United States,Brownchester,Maryland,69159,South,PROD-9064,Office Supplies,Accessories,27.23,18,0.43,440.63
+614,ORD-7193,2024-09-05,2024-09-06,Same Day,CUST-771,Melissa Knight,Consumer,United States,Lake Michaelhaven,Nebraska,51232,Central,PROD-2360,Office Supplies,Chairs,95.05,16,0.06,317.84
+615,ORD-5156,2024-09-06,2024-09-07,First Class,CUST-235,Larry Roth,Consumer,United States,Darrenton,Rhode Island,14942,West,PROD-8994,Technology,Storage,968.69,17,0.26,31.24
+616,ORD-2744,2024-09-07,2024-09-08,First Class,CUST-859,Eric Johnson,Home Office,United States,Petersonchester,Washington,81004,East,PROD-9590,Furniture,Appliances,541.34,8,0.04,446.32
+617,ORD-3366,2024-09-08,2024-09-09,Standard Class,CUST-342,Kimberly Sullivan,Corporate,United States,Port Heather,Utah,95441,Central,PROD-9764,Office Supplies,Chairs,796.43,7,0.27,307.43
+618,ORD-4933,2024-09-09,2024-09-10,Second Class,CUST-500,Christine Reed,Consumer,United States,New Patriciabury,Louisiana,18399,West,PROD-4775,Furniture,Phones,583.82,9,0.29,283.31
+619,ORD-2070,2024-09-10,2024-09-11,First Class,CUST-155,Lance Arnold,Home Office,United States,Coreyfort,Michigan,44965,East,PROD-3585,Office Supplies,Chairs,811.82,4,0.2,481.74
+620,ORD-1239,2024-09-11,2024-09-12,Second Class,CUST-131,Nancy Logan,Corporate,United States,Lake Nicholasland,West Virginia,25998,East,PROD-8777,Office Supplies,Chairs,244.41,13,0.16,395.65
+621,ORD-5485,2024-09-12,2024-09-13,Second Class,CUST-687,Mary Douglas,Consumer,United States,New Steven,Ohio,89697,East,PROD-8166,Furniture,Chairs,379.18,12,0.34,275.63
+622,ORD-8288,2024-09-13,2024-09-14,First Class,CUST-435,Tara Lindsey,Consumer,United States,West Stanley,Colorado,43855,South,PROD-4308,Office Supplies,Binders,939.58,12,0.01,136.25
+623,ORD-6102,2024-09-14,2024-09-15,Second Class,CUST-161,Martin Clarke,Home Office,United States,New Michaelshire,Wisconsin,62525,Central,PROD-1633,Office Supplies,Tables,242.39,11,0.4,320.88
+624,ORD-4338,2024-09-15,2024-09-16,First Class,CUST-627,Melanie Wilson,Consumer,United States,East Johnathantown,Florida,12924,West,PROD-7955,Furniture,Appliances,903.11,6,0.16,260.85
+625,ORD-5096,2024-09-16,2024-09-17,Same Day,CUST-491,Kelly Martinez,Corporate,United States,Williamschester,Arizona,50033,South,PROD-9893,Furniture,Chairs,542.66,6,0.0,266.26
+626,ORD-5787,2024-09-17,2024-09-18,Same Day,CUST-901,Eric Turner,Consumer,United States,North Leslieberg,North Carolina,22522,Central,PROD-5675,Furniture,Phones,856.86,19,0.01,314.19
+627,ORD-7905,2024-09-18,2024-09-19,Second Class,CUST-294,Joshua Pitts,Home Office,United States,Dianeton,Colorado,18204,East,PROD-6061,Technology,Accessories,218.05,20,0.14,143.26
+628,ORD-7998,2024-09-19,2024-09-20,Standard Class,CUST-612,Charles Obrien,Corporate,United States,Micheleview,Nebraska,83404,West,PROD-3484,Furniture,Phones,243.75,6,0.07,471.94
+629,ORD-4764,2024-09-20,2024-09-21,Same Day,CUST-322,Mrs. Patricia Woods,Corporate,United States,Jessicaview,Maryland,53367,East,PROD-3735,Office Supplies,Chairs,895.01,20,0.45,488.69
+630,ORD-4945,2024-09-21,2024-09-22,First Class,CUST-101,Jennifer Cox,Consumer,United States,Chadside,California,85363,Central,PROD-1676,Technology,Binders,64.87,20,0.04,136.05
+631,ORD-9100,2024-09-22,2024-09-23,Second Class,CUST-574,Heather Smith,Corporate,United States,East Michaelberg,Idaho,42731,Central,PROD-7672,Technology,Phones,59.76,16,0.33,-19.99
+632,ORD-9676,2024-09-23,2024-09-24,First Class,CUST-930,Henry Green,Home Office,United States,Johnstonchester,New Jersey,43838,Central,PROD-8657,Office Supplies,Storage,719.72,11,0.13,-37.15
+633,ORD-6321,2024-09-24,2024-09-25,Second Class,CUST-561,Melissa Cook,Corporate,United States,East Brittany,Montana,36003,Central,PROD-6534,Furniture,Storage,739.66,17,0.14,90.97
+634,ORD-7294,2024-09-25,2024-09-26,First Class,CUST-838,Shawn Macias,Home Office,United States,Port Michaelton,Michigan,73328,South,PROD-3419,Technology,Storage,788.68,12,0.39,-27.44
+635,ORD-9084,2024-09-26,2024-09-27,Second Class,CUST-427,Hunter Mills,Corporate,United States,North Diana,Hawaii,40645,South,PROD-4419,Office Supplies,Storage,690.73,15,0.02,166.34
+636,ORD-8527,2024-09-27,2024-09-28,First Class,CUST-517,Steven Phillips,Home Office,United States,New Charlesshire,Texas,84891,East,PROD-5176,Office Supplies,Appliances,291.54,4,0.41,-17.53
+637,ORD-4630,2024-09-28,2024-09-29,Standard Class,CUST-138,Becky Wagner,Corporate,United States,Stephaniechester,Missouri,73017,West,PROD-5611,Technology,Binders,92.8,16,0.22,-21.72
+638,ORD-6115,2024-09-29,2024-09-30,Same Day,CUST-585,Jessica Escobar,Consumer,United States,Mackton,Delaware,78753,West,PROD-2012,Furniture,Chairs,49.07,5,0.37,131.85
+639,ORD-2995,2024-09-30,2024-10-01,Standard Class,CUST-514,Walter Washington,Consumer,United States,Allenview,North Carolina,16909,Central,PROD-7909,Furniture,Accessories,66.82,2,0.16,134.74
+640,ORD-6309,2024-10-01,2024-10-02,Same Day,CUST-525,Craig Lane,Consumer,United States,Karenmouth,Indiana,40701,West,PROD-4353,Technology,Binders,352.24,15,0.16,310.81
+641,ORD-6345,2024-10-02,2024-10-03,First Class,CUST-296,Jonathan Hoffman,Home Office,United States,West Troyfort,Louisiana,45669,Central,PROD-3949,Office Supplies,Accessories,790.44,13,0.14,16.21
+642,ORD-4499,2024-10-03,2024-10-04,Standard Class,CUST-590,Stephanie Kennedy,Corporate,United States,Thompsonland,Alaska,49315,South,PROD-6821,Technology,Storage,455.39,17,0.33,228.86
+643,ORD-2270,2024-10-04,2024-10-05,Second Class,CUST-642,Christopher Rodriguez,Home Office,United States,East Christinafort,New Mexico,11195,East,PROD-4522,Technology,Chairs,519.54,2,0.3,460.19
+644,ORD-5782,2024-10-05,2024-10-06,Same Day,CUST-984,Manuel French,Corporate,United States,Jonathanshire,New York,79271,West,PROD-9203,Office Supplies,Binders,15.56,17,0.22,474.63
+645,ORD-2441,2024-10-06,2024-10-07,Second Class,CUST-463,Zoe Parks,Corporate,United States,Jonathanland,Oregon,31395,East,PROD-7469,Furniture,Accessories,724.74,13,0.27,410.55
+646,ORD-4085,2024-10-07,2024-10-08,Same Day,CUST-788,Kenneth Wilson,Consumer,United States,Browningfort,California,88074,Central,PROD-3876,Technology,Appliances,805.99,13,0.27,113.05
+647,ORD-9977,2024-10-08,2024-10-09,First Class,CUST-288,Amanda Morris,Home Office,United States,South Seth,New Mexico,57993,East,PROD-4782,Technology,Tables,138.65,2,0.28,435.5
+648,ORD-8755,2024-10-09,2024-10-10,Second Class,CUST-431,Clifford Stevens,Corporate,United States,East Heidimouth,Vermont,15000,East,PROD-1293,Furniture,Tables,715.15,3,0.39,30.41
+649,ORD-8688,2024-10-10,2024-10-11,First Class,CUST-245,Amanda Murphy,Corporate,United States,North Anna,Wisconsin,34752,East,PROD-9907,Office Supplies,Chairs,94.91,2,0.13,152.57
+650,ORD-3867,2024-10-11,2024-10-12,Standard Class,CUST-594,Cynthia Mcconnell,Consumer,United States,Gabrielamouth,New Mexico,30854,West,PROD-5213,Technology,Chairs,318.03,14,0.49,274.88
+651,ORD-4788,2024-10-12,2024-10-13,Second Class,CUST-398,Elizabeth Kim,Corporate,United States,Lindsayberg,Colorado,65963,West,PROD-2238,Furniture,Tables,402.2,10,0.01,288.32
+652,ORD-8289,2024-10-13,2024-10-14,Standard Class,CUST-779,Allison Fischer,Corporate,United States,West Robert,South Carolina,49341,Central,PROD-7974,Furniture,Chairs,839.59,13,0.04,181.16
+653,ORD-2281,2024-10-14,2024-10-15,First Class,CUST-962,Marie Vasquez,Corporate,United States,Port Markburgh,Illinois,61014,East,PROD-5148,Office Supplies,Binders,726.76,3,0.18,466.08
+654,ORD-3498,2024-10-15,2024-10-16,Standard Class,CUST-981,Herbert Roman,Home Office,United States,Johnberg,Mississippi,53261,East,PROD-5265,Office Supplies,Tables,873.16,3,0.05,452.97
+655,ORD-6447,2024-10-16,2024-10-17,Standard Class,CUST-883,Julian Hunt,Corporate,United States,Brownchester,Nevada,10233,East,PROD-7602,Furniture,Chairs,992.73,13,0.12,-47.67
+656,ORD-2914,2024-10-17,2024-10-18,Same Day,CUST-530,Johnathan Decker,Home Office,United States,New Miguelbury,Arizona,48501,South,PROD-2969,Furniture,Binders,477.02,5,0.26,440.55
+657,ORD-4853,2024-10-18,2024-10-19,Second Class,CUST-970,Katherine Garcia,Consumer,United States,West Debramouth,Minnesota,91602,Central,PROD-2102,Technology,Accessories,780.45,18,0.26,469.46
+658,ORD-2181,2024-10-19,2024-10-20,First Class,CUST-117,Karen Woodard,Corporate,United States,Jamesmouth,North Carolina,66153,South,PROD-9941,Furniture,Chairs,112.24,15,0.08,324.71
+659,ORD-2332,2024-10-20,2024-10-21,Second Class,CUST-665,Maurice Bryant,Consumer,United States,Sabrinaport,Hawaii,37025,West,PROD-3679,Technology,Phones,641.68,18,0.1,-36.44
+660,ORD-7918,2024-10-21,2024-10-22,Second Class,CUST-360,Colleen Brown,Corporate,United States,East Jennifer,Georgia,86977,West,PROD-4827,Furniture,Tables,562.56,18,0.21,273.42
+661,ORD-7333,2024-10-22,2024-10-23,First Class,CUST-652,Francis Holloway,Consumer,United States,Lisaland,Minnesota,88473,South,PROD-2079,Technology,Chairs,881.83,14,0.33,9.01
+662,ORD-6604,2024-10-23,2024-10-24,Standard Class,CUST-546,Laura Lopez,Consumer,United States,Vaughnmouth,Oregon,91915,Central,PROD-5290,Technology,Appliances,553.67,16,0.17,399.45
+663,ORD-9547,2024-10-24,2024-10-25,First Class,CUST-950,Luis Hardy,Consumer,United States,Port Trevorstad,Oklahoma,25385,East,PROD-4072,Technology,Chairs,509.16,12,0.48,68.41
+664,ORD-6684,2024-10-25,2024-10-26,First Class,CUST-240,Alexandra Gill,Consumer,United States,West Mikeside,Missouri,97429,Central,PROD-8677,Furniture,Phones,973.12,6,0.22,222.17
+665,ORD-3432,2024-10-26,2024-10-27,Standard Class,CUST-185,Adrian Wallace,Corporate,United States,Lake Russell,Connecticut,11418,South,PROD-4775,Office Supplies,Tables,55.98,9,0.35,260.3
+666,ORD-3644,2024-10-27,2024-10-28,Standard Class,CUST-106,Ricardo Smith,Home Office,United States,Port Lisaville,Montana,56094,South,PROD-7210,Technology,Chairs,886.51,9,0.2,406.03
+667,ORD-6406,2024-10-28,2024-10-29,Second Class,CUST-893,Anthony Pace,Home Office,United States,New Robert,Texas,93926,West,PROD-5953,Furniture,Chairs,52.05,13,0.44,238.96
+668,ORD-4410,2024-10-29,2024-10-30,Standard Class,CUST-874,Daniel Walker,Corporate,United States,South Andrew,Texas,91073,South,PROD-4638,Technology,Accessories,361.01,8,0.43,196.03
+669,ORD-7866,2024-10-30,2024-10-31,Second Class,CUST-384,Mr. Darren Hill,Corporate,United States,Smallfort,West Virginia,84990,South,PROD-9283,Office Supplies,Phones,54.36,14,0.13,498.92
+670,ORD-1447,2024-10-31,2024-11-01,Second Class,CUST-788,James Phillips,Corporate,United States,Hawkinshaven,North Carolina,27620,South,PROD-8002,Office Supplies,Phones,555.75,13,0.2,193.02
+671,ORD-2194,2024-11-01,2024-11-02,Second Class,CUST-904,Nicole Elliott,Home Office,United States,East Gwendolyn,Hawaii,47628,East,PROD-3331,Technology,Chairs,169.65,2,0.5,287.78
+672,ORD-8437,2024-11-02,2024-11-03,Same Day,CUST-769,Joseph Sanchez,Corporate,United States,West Jimmy,Arizona,78227,West,PROD-5573,Furniture,Phones,761.69,2,0.21,60.01
+673,ORD-9302,2024-11-03,2024-11-04,Standard Class,CUST-443,Miguel Bender,Corporate,United States,Josephton,Kansas,47608,East,PROD-7314,Furniture,Appliances,625.43,1,0.41,32.28
+674,ORD-1514,2024-11-04,2024-11-05,Same Day,CUST-234,Donald Stone,Consumer,United States,Cortezville,Minnesota,99078,South,PROD-2504,Office Supplies,Chairs,708.27,3,0.47,488.18
+675,ORD-4733,2024-11-05,2024-11-06,Second Class,CUST-939,Lucas Branch,Corporate,United States,South Susanside,Idaho,26752,East,PROD-8639,Furniture,Accessories,634.66,1,0.28,270.6
+676,ORD-9390,2024-11-06,2024-11-07,Same Day,CUST-791,Joshua Norman,Corporate,United States,New Michael,Oregon,98208,Central,PROD-3890,Office Supplies,Chairs,857.35,8,0.32,491.36
+677,ORD-1597,2024-11-07,2024-11-08,Standard Class,CUST-512,Hannah Cook,Consumer,United States,New Kelly,Alaska,71982,West,PROD-3345,Technology,Tables,67.84,10,0.29,123.65
+678,ORD-1373,2024-11-08,2024-11-09,Standard Class,CUST-941,Danielle Rodriguez,Corporate,United States,Smithland,Arkansas,79699,South,PROD-9075,Office Supplies,Tables,933.02,4,0.02,362.53
+679,ORD-4513,2024-11-09,2024-11-10,Same Day,CUST-776,Rebecca Sanders,Consumer,United States,North Richard,North Dakota,22217,South,PROD-3910,Furniture,Storage,833.97,12,0.07,453.68
+680,ORD-9057,2024-11-10,2024-11-11,Same Day,CUST-609,Sarah Ayala,Corporate,United States,East Dennismouth,New York,60025,East,PROD-4460,Furniture,Storage,693.31,15,0.34,49.69
+681,ORD-8867,2024-11-11,2024-11-12,Same Day,CUST-827,Shirley Reynolds DDS,Home Office,United States,South Elizabeth,New Mexico,81754,Central,PROD-1507,Technology,Tables,417.67,4,0.47,440.55
+682,ORD-4847,2024-11-12,2024-11-13,Same Day,CUST-850,Lisa Jackson,Home Office,United States,Fisherstad,Hawaii,95969,South,PROD-9134,Office Supplies,Accessories,184.01,18,0.05,10.42
+683,ORD-9658,2024-11-13,2024-11-14,Standard Class,CUST-167,Alicia Johnson,Home Office,United States,Kevinfurt,New York,84991,Central,PROD-4329,Technology,Tables,332.32,16,0.18,255.17
+684,ORD-7255,2024-11-14,2024-11-15,Second Class,CUST-715,Jennifer Thomas,Home Office,United States,Eugenetown,Rhode Island,95301,Central,PROD-2336,Technology,Appliances,336.22,10,0.23,372.45
+685,ORD-1330,2024-11-15,2024-11-16,Second Class,CUST-988,David Brown,Consumer,United States,North Fredfort,Iowa,35136,South,PROD-5095,Furniture,Tables,833.47,20,0.36,346.05
+686,ORD-8350,2024-11-16,2024-11-17,Standard Class,CUST-174,Jennifer Hawkins,Corporate,United States,South Lindsey,Connecticut,65746,West,PROD-9620,Office Supplies,Chairs,178.89,6,0.4,300.52
+687,ORD-2988,2024-11-17,2024-11-18,Same Day,CUST-348,Matthew Williamson,Consumer,United States,Colemouth,Alaska,17029,West,PROD-7980,Technology,Chairs,59.7,13,0.19,300.23
+688,ORD-7019,2024-11-18,2024-11-19,Standard Class,CUST-163,Jacob Jones,Home Office,United States,Robinsonshire,New Hampshire,29567,Central,PROD-4863,Furniture,Storage,293.23,16,0.41,362.42
+689,ORD-4942,2024-11-19,2024-11-20,Standard Class,CUST-548,Jeffrey Williamson,Home Office,United States,West Stevenport,Minnesota,93268,East,PROD-8387,Technology,Storage,967.71,8,0.35,368.37
+690,ORD-7353,2024-11-20,2024-11-21,Second Class,CUST-973,Denise Vaughn,Home Office,United States,East Amandaville,West Virginia,45497,Central,PROD-4906,Office Supplies,Storage,563.5,19,0.19,-35.29
+691,ORD-1450,2024-11-21,2024-11-22,Second Class,CUST-883,Jeffrey Bailey,Consumer,United States,Smithview,South Carolina,17341,South,PROD-8639,Technology,Phones,759.18,5,0.3,236.09
+692,ORD-9997,2024-11-22,2024-11-23,Same Day,CUST-626,Shannon Brown,Corporate,United States,East Faithchester,Nebraska,58468,West,PROD-9415,Furniture,Storage,59.41,5,0.19,313.23
+693,ORD-6834,2024-11-23,2024-11-24,Same Day,CUST-777,Brandon Gregory,Consumer,United States,Port Regina,Iowa,77357,Central,PROD-5375,Technology,Appliances,860.13,11,0.26,436.73
+694,ORD-1189,2024-11-24,2024-11-25,First Class,CUST-692,Stephanie Martin,Home Office,United States,Melissaville,Indiana,99862,West,PROD-4112,Office Supplies,Appliances,65.91,10,0.02,335.14
+695,ORD-4186,2024-11-25,2024-11-26,Same Day,CUST-428,Scott Garcia,Home Office,United States,Underwoodhaven,Maine,97610,East,PROD-7198,Office Supplies,Binders,611.02,11,0.36,247.9
+696,ORD-9427,2024-11-26,2024-11-27,Same Day,CUST-647,Ian Diaz,Corporate,United States,Thomasbury,California,53221,South,PROD-8578,Office Supplies,Appliances,840.96,9,0.08,293.02
+697,ORD-2635,2024-11-27,2024-11-28,Standard Class,CUST-910,Amy Russell,Corporate,United States,Dianaside,Delaware,26975,West,PROD-1900,Furniture,Tables,877.06,9,0.48,349.23
+698,ORD-4638,2024-11-28,2024-11-29,Same Day,CUST-465,Rodney Moreno,Corporate,United States,Lake Gavin,Maryland,50318,Central,PROD-1440,Office Supplies,Storage,831.76,4,0.19,166.47
+699,ORD-3264,2024-11-29,2024-11-30,Same Day,CUST-774,Mary Bruce,Consumer,United States,Leonardtown,Tennessee,73194,East,PROD-4155,Office Supplies,Binders,12.54,11,0.2,464.48
+700,ORD-3705,2024-11-30,2024-12-01,Same Day,CUST-294,Kathleen Calderon,Home Office,United States,Rileyview,New Jersey,87246,West,PROD-2986,Technology,Storage,556.02,19,0.12,-6.29
+701,ORD-4465,2024-12-01,2024-12-02,First Class,CUST-687,Zachary Turner,Corporate,United States,North Erinview,West Virginia,25409,Central,PROD-3371,Technology,Chairs,415.02,8,0.32,-3.73
+702,ORD-7677,2024-12-02,2024-12-03,Same Day,CUST-291,Christopher Brown,Home Office,United States,South Brittanyshire,Indiana,22220,East,PROD-1152,Office Supplies,Storage,897.26,7,0.49,358.98
+703,ORD-1379,2024-12-03,2024-12-04,Standard Class,CUST-851,Loretta Zavala,Corporate,United States,Ethantown,Georgia,88884,South,PROD-4499,Technology,Chairs,111.17,3,0.08,231.07
+704,ORD-5747,2024-12-04,2024-12-05,Same Day,CUST-380,Cheryl Gonzalez,Home Office,United States,East Lori,Oklahoma,98471,Central,PROD-2446,Technology,Accessories,857.9,13,0.21,342.31
+705,ORD-1892,2024-12-05,2024-12-06,Same Day,CUST-614,Yvonne Dickerson,Consumer,United States,Samanthafort,Kentucky,97884,West,PROD-8740,Technology,Binders,235.09,16,0.36,46.16
+706,ORD-5281,2024-12-06,2024-12-07,First Class,CUST-396,Heather Wallace,Corporate,United States,New Selena,Missouri,15759,West,PROD-1595,Office Supplies,Binders,992.63,16,0.4,183.02
+707,ORD-8276,2024-12-07,2024-12-08,Second Class,CUST-393,Alexander Cain,Home Office,United States,Lake Jessica,Idaho,97101,West,PROD-6083,Technology,Tables,975.87,19,0.34,404.81
+708,ORD-9770,2024-12-08,2024-12-09,Same Day,CUST-146,Kimberly Kim,Corporate,United States,Meyerton,Maryland,19540,East,PROD-8059,Technology,Phones,356.0,6,0.15,118.87
+709,ORD-4167,2024-12-09,2024-12-10,First Class,CUST-330,Victor Cunningham,Corporate,United States,Christopherstad,West Virginia,49391,South,PROD-5587,Office Supplies,Accessories,996.64,8,0.16,377.24
+710,ORD-5299,2024-12-10,2024-12-11,First Class,CUST-913,Alyssa French,Home Office,United States,Lake Johntown,South Dakota,93148,East,PROD-3841,Technology,Storage,188.19,6,0.08,297.36
+711,ORD-1117,2024-12-11,2024-12-12,Standard Class,CUST-159,David Jones,Consumer,United States,Lake Thomasmouth,Washington,15505,East,PROD-4568,Furniture,Phones,68.39,7,0.14,212.63
+712,ORD-6752,2024-12-12,2024-12-13,First Class,CUST-887,Terry George,Consumer,United States,New Melodyburgh,Delaware,92740,West,PROD-9608,Office Supplies,Tables,228.44,9,0.09,95.81
+713,ORD-6474,2024-12-13,2024-12-14,Second Class,CUST-507,Jessica Bryant,Home Office,United States,New Amberbury,Wyoming,47485,Central,PROD-3358,Furniture,Appliances,929.38,1,0.25,230.04
+714,ORD-3522,2024-12-14,2024-12-15,Same Day,CUST-868,Christopher Kirby,Home Office,United States,Bartonmouth,Virginia,66704,West,PROD-3060,Office Supplies,Tables,261.33,19,0.05,70.56
+715,ORD-9188,2024-12-15,2024-12-16,Same Day,CUST-679,Dr. Joseph Day MD,Home Office,United States,East Erik,Colorado,20007,East,PROD-9944,Furniture,Appliances,483.38,3,0.02,170.54
+716,ORD-1288,2024-12-16,2024-12-17,Same Day,CUST-444,William Faulkner,Corporate,United States,East Jamesfurt,California,79208,West,PROD-1617,Technology,Phones,983.43,14,0.14,268.41
+717,ORD-1127,2024-12-17,2024-12-18,Same Day,CUST-244,Gregory Mcgrath,Consumer,United States,Rosalesmouth,Washington,48772,East,PROD-1059,Technology,Accessories,140.46,3,0.23,138.02
+718,ORD-4403,2024-12-18,2024-12-19,Same Day,CUST-777,Tammy Johnson,Corporate,United States,East Marissa,Connecticut,98763,South,PROD-5396,Technology,Chairs,854.95,15,0.3,498.59
+719,ORD-5590,2024-12-19,2024-12-20,Same Day,CUST-473,Mathew Nguyen,Consumer,United States,North Cassandraton,Michigan,24881,West,PROD-1604,Office Supplies,Storage,107.88,3,0.48,360.5
+720,ORD-8266,2024-12-20,2024-12-21,Same Day,CUST-190,Whitney Waters,Home Office,United States,East Colinport,Colorado,98727,South,PROD-6986,Technology,Binders,815.27,13,0.17,81.21
+721,ORD-7775,2024-12-21,2024-12-22,Second Class,CUST-112,Natalie Ashley,Home Office,United States,Andersonborough,New Mexico,54012,East,PROD-6384,Furniture,Storage,134.35,2,0.03,307.09
+722,ORD-8482,2024-12-22,2024-12-23,First Class,CUST-952,Stacey Perry,Home Office,United States,South Kellychester,Ohio,95513,Central,PROD-6101,Furniture,Chairs,101.34,11,0.14,81.4
+723,ORD-5686,2024-12-23,2024-12-24,First Class,CUST-512,Elizabeth Baker,Home Office,United States,Sarahborough,Oklahoma,25259,East,PROD-5913,Office Supplies,Binders,508.69,16,0.2,280.56
+724,ORD-1787,2024-12-24,2024-12-25,Same Day,CUST-204,Paul Jenkins,Home Office,United States,West Glendachester,Pennsylvania,57768,Central,PROD-1472,Furniture,Chairs,312.73,9,0.27,462.11
+725,ORD-2577,2024-12-25,2024-12-26,Second Class,CUST-187,Nathan Greene,Consumer,United States,Ryantown,Mississippi,80304,South,PROD-3832,Office Supplies,Phones,244.28,20,0.39,64.59
+726,ORD-3407,2024-12-26,2024-12-27,Same Day,CUST-505,Donna Franklin,Corporate,United States,New Steven,New Mexico,31826,East,PROD-6245,Office Supplies,Tables,131.99,18,0.07,96.58
+727,ORD-7033,2024-12-27,2024-12-28,Same Day,CUST-158,Vickie Davis,Home Office,United States,Cooperhaven,Texas,89670,East,PROD-6284,Office Supplies,Storage,840.65,6,0.06,92.16
+728,ORD-5940,2024-12-28,2024-12-29,First Class,CUST-158,Leslie Rodriguez,Consumer,United States,Mcguireborough,Iowa,12602,South,PROD-5512,Furniture,Appliances,592.39,13,0.42,270.2
+729,ORD-2656,2024-12-29,2024-12-30,Standard Class,CUST-668,Devin Evans,Consumer,United States,Rickyberg,Maine,62706,West,PROD-3106,Furniture,Binders,954.92,11,0.5,78.74
+730,ORD-9853,2024-12-30,2024-12-31,Second Class,CUST-268,Jacob Mann,Consumer,United States,Port Jennifer,Texas,70066,Central,PROD-6630,Office Supplies,Appliances,965.94,6,0.01,104.6
+731,ORD-5020,2024-12-31,2025-01-01,Standard Class,CUST-724,Brent Dean,Corporate,United States,Lake Denise,Hawaii,84220,Central,PROD-3472,Office Supplies,Tables,620.87,13,0.03,106.42
+732,ORD-3805,2025-01-01,2025-01-02,Second Class,CUST-344,Sara Anderson,Consumer,United States,Jessicaland,Montana,29848,East,PROD-1461,Furniture,Phones,319.35,20,0.11,-36.43
+733,ORD-3844,2025-01-02,2025-01-03,Same Day,CUST-392,Tracy Chang,Home Office,United States,Lesliefort,Missouri,19961,West,PROD-3720,Furniture,Storage,135.06,8,0.1,-5.07
+734,ORD-4190,2025-01-03,2025-01-04,Same Day,CUST-526,Daniel Nicholson,Corporate,United States,Martinezmouth,Nevada,90144,South,PROD-8399,Furniture,Phones,975.84,11,0.33,270.82
+735,ORD-2122,2025-01-04,2025-01-05,First Class,CUST-775,John Spencer,Consumer,United States,New Mollytown,North Carolina,62137,South,PROD-6620,Technology,Phones,58.51,15,0.26,308.88
+736,ORD-6299,2025-01-05,2025-01-06,Standard Class,CUST-261,Alexander Adams,Home Office,United States,Jerryfurt,New Jersey,12078,East,PROD-7692,Furniture,Appliances,650.02,16,0.04,484.27
+737,ORD-8503,2025-01-06,2025-01-07,First Class,CUST-209,Amanda Smith,Corporate,United States,Jeanfort,Hawaii,85816,East,PROD-1078,Furniture,Tables,264.96,13,0.09,277.86
+738,ORD-4620,2025-01-07,2025-01-08,First Class,CUST-375,Krista Glenn,Home Office,United States,North Cody,California,70627,East,PROD-8714,Technology,Phones,641.6,12,0.49,153.37
+739,ORD-8449,2025-01-08,2025-01-09,Same Day,CUST-372,Brenda Russell,Corporate,United States,Kimberlyside,North Carolina,67704,Central,PROD-7624,Office Supplies,Accessories,201.52,4,0.14,358.56
+740,ORD-1970,2025-01-09,2025-01-10,First Class,CUST-295,Emily Wilson,Consumer,United States,Douglasbury,Colorado,82349,West,PROD-9493,Technology,Storage,235.16,12,0.07,25.62
+741,ORD-4747,2025-01-10,2025-01-11,Second Class,CUST-305,Emily Johnson,Home Office,United States,Alyssafurt,Delaware,67968,Central,PROD-3818,Furniture,Storage,498.02,6,0.04,115.12
+742,ORD-6769,2025-01-11,2025-01-12,Standard Class,CUST-782,Carla Cummings,Corporate,United States,New Zacharyhaven,Arkansas,16269,West,PROD-8447,Technology,Appliances,66.59,14,0.39,284.32
+743,ORD-9985,2025-01-12,2025-01-13,Second Class,CUST-616,Heather Davis,Home Office,United States,Davidberg,South Carolina,71644,West,PROD-1552,Furniture,Appliances,537.15,12,0.0,468.37
+744,ORD-2331,2025-01-13,2025-01-14,First Class,CUST-138,Rhonda Martinez,Home Office,United States,Port Coreybury,Utah,47804,South,PROD-8897,Office Supplies,Phones,494.56,12,0.26,76.18
+745,ORD-2838,2025-01-14,2025-01-15,Second Class,CUST-158,Emily Novak,Consumer,United States,North Taylorburgh,Montana,59049,South,PROD-3246,Technology,Phones,795.14,14,0.19,-37.91
+746,ORD-9335,2025-01-15,2025-01-16,Second Class,CUST-919,Marcus Wells,Consumer,United States,Davidfurt,New Jersey,75298,South,PROD-5560,Office Supplies,Tables,421.35,14,0.25,148.61
+747,ORD-9665,2025-01-16,2025-01-17,First Class,CUST-586,Stephen Chandler,Home Office,United States,South Mary,New Jersey,79453,East,PROD-7465,Furniture,Accessories,938.54,7,0.28,3.13
+748,ORD-9553,2025-01-17,2025-01-18,Standard Class,CUST-734,Lori Clements,Consumer,United States,Kaufmanborough,Georgia,34216,West,PROD-7495,Office Supplies,Appliances,234.05,6,0.33,474.87
+749,ORD-1998,2025-01-18,2025-01-19,Second Class,CUST-713,Tiffany Black,Consumer,United States,Port Olivia,Arizona,17543,East,PROD-3006,Furniture,Binders,489.87,4,0.49,11.09
+750,ORD-4056,2025-01-19,2025-01-20,First Class,CUST-546,Oscar Acevedo,Corporate,United States,North Jenniferfort,Pennsylvania,49172,Central,PROD-7989,Technology,Phones,695.55,19,0.03,66.95
+751,ORD-6029,2025-01-20,2025-01-21,First Class,CUST-545,Yolanda Durham,Consumer,United States,Jimeneztown,Alabama,19152,West,PROD-9588,Office Supplies,Accessories,347.79,7,0.39,272.73
+752,ORD-6738,2025-01-21,2025-01-22,Same Day,CUST-598,Daniel Lin,Home Office,United States,Gloverfurt,Alaska,16328,East,PROD-2314,Technology,Binders,316.72,19,0.02,22.09
+753,ORD-5392,2025-01-22,2025-01-23,First Class,CUST-379,James White,Home Office,United States,Luisshire,Texas,71538,West,PROD-2979,Furniture,Accessories,460.09,18,0.29,490.13
+754,ORD-7145,2025-01-23,2025-01-24,Second Class,CUST-903,Morgan Ramirez,Home Office,United States,South Debra,West Virginia,75263,South,PROD-2937,Furniture,Accessories,979.65,6,0.25,386.66
+755,ORD-1518,2025-01-24,2025-01-25,Standard Class,CUST-187,Robert Jackson,Corporate,United States,Port Bradley,Mississippi,61646,East,PROD-1374,Furniture,Accessories,721.41,18,0.39,24.79
+756,ORD-2834,2025-01-25,2025-01-26,First Class,CUST-855,Erika Sanders,Corporate,United States,Pageport,North Carolina,54116,East,PROD-6940,Technology,Phones,589.39,9,0.39,177.09
+757,ORD-4567,2025-01-26,2025-01-27,First Class,CUST-567,Amy Wright,Consumer,United States,Michaeltown,Alabama,58258,Central,PROD-7180,Technology,Storage,993.92,2,0.09,475.37
+758,ORD-3785,2025-01-27,2025-01-28,First Class,CUST-279,Melanie May,Corporate,United States,Kyleville,Maryland,93981,South,PROD-6122,Technology,Binders,356.89,16,0.43,182.3
+759,ORD-1935,2025-01-28,2025-01-29,Same Day,CUST-804,Jeffery Johnson,Consumer,United States,East Ryan,Florida,44545,West,PROD-6950,Office Supplies,Phones,849.11,14,0.25,5.97
+760,ORD-9918,2025-01-29,2025-01-30,Same Day,CUST-384,Jacob Pearson,Corporate,United States,West Kevin,Louisiana,28627,East,PROD-5845,Office Supplies,Chairs,716.39,8,0.33,417.88
+761,ORD-6695,2025-01-30,2025-01-31,Same Day,CUST-576,Stephen Ross,Corporate,United States,Shawnatown,Colorado,18905,West,PROD-8766,Technology,Phones,24.0,18,0.2,212.69
+762,ORD-9846,2025-01-31,2025-02-01,Second Class,CUST-752,Richard Simpson,Consumer,United States,New Kathleen,Ohio,94635,Central,PROD-2460,Furniture,Storage,889.5,17,0.47,-1.99
+763,ORD-5833,2025-02-01,2025-02-02,Standard Class,CUST-446,Nicholas Williams,Corporate,United States,Katrinastad,Utah,68624,East,PROD-5154,Furniture,Storage,263.22,16,0.12,294.58
+764,ORD-8742,2025-02-02,2025-02-03,Second Class,CUST-512,Christina Barber,Home Office,United States,Brownborough,Iowa,82995,West,PROD-9281,Technology,Phones,534.66,2,0.25,203.94
+765,ORD-3174,2025-02-03,2025-02-04,Second Class,CUST-608,Debra Schmidt,Consumer,United States,Conniechester,North Carolina,65043,South,PROD-3211,Furniture,Chairs,53.47,1,0.28,394.87
+766,ORD-8802,2025-02-04,2025-02-05,First Class,CUST-352,Sara Chaney,Corporate,United States,East Henry,Nebraska,21866,South,PROD-5251,Technology,Accessories,650.51,16,0.21,309.07
+767,ORD-6577,2025-02-05,2025-02-06,Same Day,CUST-297,Mark Miller,Corporate,United States,West Jennifer,New Mexico,15288,Central,PROD-6671,Office Supplies,Chairs,807.27,6,0.15,367.48
+768,ORD-5950,2025-02-06,2025-02-07,Standard Class,CUST-922,Susan Kennedy,Consumer,United States,Rosetown,New York,12441,East,PROD-2222,Office Supplies,Tables,984.44,15,0.43,27.02
+769,ORD-1324,2025-02-07,2025-02-08,Second Class,CUST-514,Nicholas Bennett,Corporate,United States,Port Davidside,South Dakota,95223,Central,PROD-6264,Technology,Accessories,369.91,5,0.39,204.5
+770,ORD-4076,2025-02-08,2025-02-09,Same Day,CUST-357,Krista Jordan,Home Office,United States,Hernandezborough,New Hampshire,37045,West,PROD-2571,Office Supplies,Storage,153.56,20,0.11,156.21
+771,ORD-4983,2025-02-09,2025-02-10,Same Day,CUST-291,Tammie Mccoy MD,Consumer,United States,Evansmouth,Nebraska,77446,East,PROD-5603,Furniture,Binders,643.58,5,0.21,49.68
+772,ORD-1213,2025-02-10,2025-02-11,Second Class,CUST-657,Charles Vang,Home Office,United States,Natalieville,Indiana,54013,East,PROD-6562,Furniture,Tables,421.92,9,0.38,422.01
+773,ORD-7221,2025-02-11,2025-02-12,First Class,CUST-752,Michael Browning,Consumer,United States,Lynchchester,Pennsylvania,14506,West,PROD-5462,Furniture,Accessories,343.84,2,0.11,190.67
+774,ORD-6365,2025-02-12,2025-02-13,Second Class,CUST-821,Brian Graham,Corporate,United States,Port Katherine,Indiana,15271,West,PROD-3651,Technology,Binders,723.79,8,0.14,367.2
+775,ORD-2306,2025-02-13,2025-02-14,Second Class,CUST-171,David Fitzgerald,Home Office,United States,North Davidville,Wisconsin,57612,East,PROD-9936,Technology,Appliances,673.96,18,0.28,264.79
+776,ORD-8171,2025-02-14,2025-02-15,Standard Class,CUST-269,Rebecca Gonzalez,Home Office,United States,Stephenbury,New Hampshire,15368,West,PROD-4739,Furniture,Tables,834.4,18,0.23,156.45
+777,ORD-1507,2025-02-15,2025-02-16,Second Class,CUST-661,Robert Stevens,Home Office,United States,Shawnside,Montana,32674,West,PROD-8056,Technology,Chairs,649.21,11,0.43,-4.74
+778,ORD-7106,2025-02-16,2025-02-17,First Class,CUST-670,William Smith,Corporate,United States,New Ana,New Jersey,60832,South,PROD-5727,Furniture,Phones,716.22,2,0.26,206.7
+779,ORD-6147,2025-02-17,2025-02-18,Same Day,CUST-597,Ryan Mckinney,Home Office,United States,Smithville,California,55535,South,PROD-9447,Technology,Phones,317.86,11,0.28,260.75
+780,ORD-4669,2025-02-18,2025-02-19,Second Class,CUST-730,Brian Duran,Corporate,United States,South Gabrielport,Washington,60796,West,PROD-5815,Technology,Accessories,291.81,18,0.06,82.38
+781,ORD-8945,2025-02-19,2025-02-20,Second Class,CUST-904,Yolanda Gentry,Consumer,United States,Yvonneberg,Oklahoma,10172,Central,PROD-6504,Technology,Accessories,711.43,17,0.05,91.92
+782,ORD-5414,2025-02-20,2025-02-21,Second Class,CUST-392,Renee King,Home Office,United States,North Eric,Maryland,48299,East,PROD-3007,Furniture,Accessories,664.06,20,0.04,162.83
+783,ORD-7949,2025-02-21,2025-02-22,First Class,CUST-121,Denise Jennings,Consumer,United States,South Adriana,Montana,16588,Central,PROD-9248,Office Supplies,Accessories,62.93,19,0.29,414.07
+784,ORD-7878,2025-02-22,2025-02-23,Second Class,CUST-225,Ronald Roberts,Consumer,United States,East Angela,Oregon,77884,Central,PROD-7536,Technology,Tables,702.7,9,0.09,212.55
+785,ORD-4014,2025-02-23,2025-02-24,Standard Class,CUST-502,Daniel Barnes,Home Office,United States,Cervantesburgh,Arkansas,14837,East,PROD-7942,Office Supplies,Appliances,245.62,8,0.28,124.71
+786,ORD-5212,2025-02-24,2025-02-25,Same Day,CUST-996,Samantha Griffith,Corporate,United States,Lake Kimberlytown,Michigan,50923,South,PROD-2076,Furniture,Accessories,678.01,8,0.27,444.7
+787,ORD-6643,2025-02-25,2025-02-26,Standard Class,CUST-736,Tyler Tucker,Home Office,United States,Melissaburgh,Hawaii,81715,South,PROD-7263,Furniture,Accessories,224.39,4,0.28,282.84
+788,ORD-2442,2025-02-26,2025-02-27,Standard Class,CUST-875,Scott Smith,Corporate,United States,West Tamara,Tennessee,58701,Central,PROD-8896,Technology,Appliances,89.16,14,0.05,108.38
+789,ORD-2287,2025-02-27,2025-02-28,Standard Class,CUST-998,Jason Werner,Home Office,United States,West Craigside,North Carolina,29432,South,PROD-4080,Technology,Phones,876.41,10,0.34,473.55
+790,ORD-1833,2025-02-28,2025-03-01,Same Day,CUST-104,Carla Walker,Corporate,United States,Davishaven,Arizona,51401,West,PROD-9080,Office Supplies,Binders,138.69,6,0.21,105.18
+791,ORD-6883,2025-03-01,2025-03-02,Same Day,CUST-533,Gregory Ramirez,Home Office,United States,East Earl,Massachusetts,14125,East,PROD-5848,Technology,Accessories,795.08,13,0.25,230.33
+792,ORD-1545,2025-03-02,2025-03-03,Second Class,CUST-897,Michelle Hernandez,Corporate,United States,West Robertfort,Minnesota,77336,East,PROD-9255,Office Supplies,Phones,551.72,4,0.38,120.65
+793,ORD-5442,2025-03-03,2025-03-04,First Class,CUST-595,Paul Hernandez,Corporate,United States,East Karen,Mississippi,33980,East,PROD-7886,Furniture,Accessories,314.43,2,0.05,422.91
+794,ORD-6748,2025-03-04,2025-03-05,First Class,CUST-326,Sandra Myers,Home Office,United States,Hughesview,Hawaii,36149,West,PROD-6101,Office Supplies,Accessories,461.22,10,0.32,493.14
+795,ORD-7923,2025-03-05,2025-03-06,Same Day,CUST-856,Rachel Moore,Home Office,United States,Hollandton,Virginia,23759,South,PROD-2616,Technology,Tables,922.51,20,0.29,220.71
+796,ORD-5997,2025-03-06,2025-03-07,Same Day,CUST-308,Daniel Wilson,Consumer,United States,New Kristy,Nebraska,77273,South,PROD-4472,Technology,Tables,742.07,17,0.01,124.66
+797,ORD-1061,2025-03-07,2025-03-08,Standard Class,CUST-143,Stacy Johnson,Home Office,United States,East Cynthia,Michigan,64395,West,PROD-2174,Office Supplies,Chairs,318.68,2,0.01,382.49
+798,ORD-3552,2025-03-08,2025-03-09,Same Day,CUST-735,Brian Ward,Home Office,United States,Lake William,Iowa,52385,East,PROD-6793,Technology,Phones,264.18,10,0.36,-13.81
+799,ORD-5792,2025-03-09,2025-03-10,Same Day,CUST-857,John Lin,Consumer,United States,Hannahstad,South Dakota,10101,East,PROD-9100,Office Supplies,Binders,45.57,8,0.02,46.67
+800,ORD-6513,2025-03-10,2025-03-11,Standard Class,CUST-360,Mary Ramirez MD,Home Office,United States,West Melissaland,Massachusetts,72021,Central,PROD-1750,Furniture,Tables,239.74,20,0.35,28.04
+801,ORD-4640,2025-03-11,2025-03-12,Second Class,CUST-773,Jeremy Pham,Home Office,United States,Mossbury,Arkansas,79632,East,PROD-7526,Furniture,Phones,322.69,6,0.1,441.91
+802,ORD-1258,2025-03-12,2025-03-13,Standard Class,CUST-485,Darren Taylor,Consumer,United States,North Morgan,Florida,75034,West,PROD-7471,Furniture,Chairs,871.34,7,0.01,310.9
+803,ORD-6156,2025-03-13,2025-03-14,First Class,CUST-528,Thomas Lopez,Corporate,United States,Dianaland,South Carolina,21652,Central,PROD-9875,Office Supplies,Tables,821.97,7,0.27,393.84
+804,ORD-7430,2025-03-14,2025-03-15,Second Class,CUST-553,Darlene Curtis,Home Office,United States,North David,Iowa,56211,South,PROD-2378,Furniture,Phones,674.98,12,0.15,450.61
+805,ORD-1138,2025-03-15,2025-03-16,Standard Class,CUST-390,Sharon Ray,Home Office,United States,Daniellemouth,Idaho,83622,South,PROD-3588,Office Supplies,Accessories,229.92,10,0.46,99.63
+806,ORD-1165,2025-03-16,2025-03-17,Second Class,CUST-160,Chelsea Brown,Consumer,United States,Pattersonview,Indiana,59225,South,PROD-6312,Office Supplies,Phones,464.65,2,0.03,415.84
+807,ORD-9887,2025-03-17,2025-03-18,First Class,CUST-130,Eric Mckee,Home Office,United States,West Nicole,Delaware,43393,East,PROD-8369,Office Supplies,Tables,847.89,12,0.38,310.36
+808,ORD-2760,2025-03-18,2025-03-19,Standard Class,CUST-689,Jason Wilcox DDS,Consumer,United States,North Dustinport,Alabama,45064,Central,PROD-9056,Office Supplies,Phones,643.46,15,0.37,292.33
+809,ORD-2213,2025-03-19,2025-03-20,Second Class,CUST-181,Tammy Hensley DDS,Consumer,United States,North Emmatown,Alabama,53000,East,PROD-9844,Furniture,Binders,768.71,6,0.19,360.73
+810,ORD-9955,2025-03-20,2025-03-21,First Class,CUST-902,Tara Kelly,Home Office,United States,Sanchezport,New Hampshire,79983,West,PROD-6625,Technology,Binders,295.07,5,0.15,141.55
+811,ORD-4773,2025-03-21,2025-03-22,Same Day,CUST-673,Matthew Sherman,Home Office,United States,Zunigaside,North Carolina,96579,West,PROD-3319,Furniture,Binders,727.45,20,0.05,480.69
+812,ORD-8863,2025-03-22,2025-03-23,Second Class,CUST-238,Gary Welch,Consumer,United States,Cynthiaville,Oregon,88365,East,PROD-6722,Office Supplies,Appliances,919.25,19,0.45,366.03
+813,ORD-6518,2025-03-23,2025-03-24,First Class,CUST-369,Andrea Robinson,Corporate,United States,Rushtown,Nevada,92751,West,PROD-4189,Furniture,Chairs,817.38,12,0.06,398.95
+814,ORD-5686,2025-03-24,2025-03-25,First Class,CUST-410,Travis Carroll,Consumer,United States,Chaseview,Missouri,44868,West,PROD-7561,Furniture,Chairs,235.31,3,0.24,-21.66
+815,ORD-6575,2025-03-25,2025-03-26,Standard Class,CUST-488,Natalie Davis MD,Corporate,United States,Port Kevin,North Carolina,36160,Central,PROD-3187,Technology,Binders,191.94,7,0.28,-6.28
+816,ORD-8017,2025-03-26,2025-03-27,Same Day,CUST-373,Sandra Anderson,Corporate,United States,West Samanthaburgh,Washington,32769,South,PROD-7144,Technology,Binders,713.0,19,0.23,198.3
+817,ORD-1119,2025-03-27,2025-03-28,Same Day,CUST-445,William Mendez,Corporate,United States,Sherylview,Connecticut,67930,Central,PROD-3011,Furniture,Appliances,30.43,13,0.37,-38.52
+818,ORD-7487,2025-03-28,2025-03-29,Same Day,CUST-574,Natalie Higgins,Consumer,United States,West Michaelstad,Massachusetts,67574,East,PROD-5238,Office Supplies,Storage,306.99,18,0.47,304.8
+819,ORD-2445,2025-03-29,2025-03-30,Same Day,CUST-613,Jeremy Randall,Corporate,United States,Lake Antonioside,Maryland,21802,South,PROD-4465,Furniture,Binders,568.43,5,0.37,475.39
+820,ORD-8826,2025-03-30,2025-03-31,Standard Class,CUST-112,Catherine Rice MD,Corporate,United States,Kimshire,New Hampshire,50372,East,PROD-2269,Office Supplies,Appliances,902.88,11,0.4,136.23
+821,ORD-3205,2025-03-31,2025-04-01,Standard Class,CUST-389,Kristina Walsh,Consumer,United States,Coreyside,Georgia,57922,East,PROD-2175,Furniture,Tables,678.48,5,0.34,154.64
+822,ORD-9683,2025-04-01,2025-04-02,Second Class,CUST-623,Trevor Garcia,Corporate,United States,Ashleyshire,Wyoming,50964,West,PROD-7578,Technology,Accessories,105.48,14,0.04,339.55
+823,ORD-9788,2025-04-02,2025-04-03,First Class,CUST-763,Sandra Griffin,Corporate,United States,Port Kristinton,Minnesota,19160,West,PROD-4919,Office Supplies,Binders,442.65,17,0.0,157.65
+824,ORD-5529,2025-04-03,2025-04-04,Same Day,CUST-106,Michele Howard,Home Office,United States,Darlenefort,Oklahoma,77480,South,PROD-9772,Technology,Tables,119.97,17,0.04,313.36
+825,ORD-2392,2025-04-04,2025-04-05,Standard Class,CUST-389,Gerald Henry,Home Office,United States,Wendyport,Kentucky,47018,West,PROD-4817,Office Supplies,Chairs,720.8,13,0.11,53.17
+826,ORD-9898,2025-04-05,2025-04-06,Standard Class,CUST-452,Janet Fleming,Consumer,United States,East Angel,New Jersey,94917,Central,PROD-6482,Office Supplies,Chairs,20.24,3,0.04,-35.03
+827,ORD-8720,2025-04-06,2025-04-07,Same Day,CUST-180,Dr. George Richmond,Home Office,United States,North Kevin,Montana,76384,Central,PROD-4662,Office Supplies,Binders,424.52,1,0.27,130.31
+828,ORD-3317,2025-04-07,2025-04-08,Standard Class,CUST-611,Anne Johnston,Corporate,United States,Rhondaborough,Delaware,55416,Central,PROD-6767,Furniture,Storage,581.54,10,0.4,499.23
+829,ORD-8845,2025-04-08,2025-04-09,Standard Class,CUST-553,Ashley Hartman,Corporate,United States,Lake Davidbury,Oklahoma,11993,East,PROD-2591,Office Supplies,Storage,737.34,18,0.35,185.87
+830,ORD-7604,2025-04-09,2025-04-10,First Class,CUST-559,Tina Figueroa,Consumer,United States,South Michael,Arkansas,19963,East,PROD-3568,Technology,Binders,799.5,4,0.4,56.85
+831,ORD-5005,2025-04-10,2025-04-11,First Class,CUST-352,Micheal Gutierrez,Home Office,United States,Harrisstad,North Dakota,31106,South,PROD-4138,Furniture,Tables,485.54,4,0.16,289.02
+832,ORD-3766,2025-04-11,2025-04-12,First Class,CUST-116,Meagan Rodriguez,Home Office,United States,Heatherchester,Oregon,83783,East,PROD-5891,Office Supplies,Accessories,645.06,12,0.32,487.6
+833,ORD-7049,2025-04-12,2025-04-13,Second Class,CUST-984,Dana Smith,Home Office,United States,Mendozamouth,Colorado,56690,East,PROD-2550,Technology,Accessories,628.77,17,0.36,198.19
+834,ORD-2564,2025-04-13,2025-04-14,Second Class,CUST-218,Kristine Rios,Consumer,United States,South Sarahton,Maryland,72676,West,PROD-2471,Office Supplies,Accessories,597.01,3,0.16,44.44
+835,ORD-1701,2025-04-14,2025-04-15,Second Class,CUST-570,Scott Wright,Consumer,United States,Jasminemouth,Oklahoma,55822,West,PROD-1349,Technology,Accessories,871.08,15,0.06,360.47
+836,ORD-5860,2025-04-15,2025-04-16,First Class,CUST-346,Randy Owens,Consumer,United States,North Christopherhaven,Mississippi,74931,South,PROD-5855,Technology,Tables,207.88,8,0.32,452.26
+837,ORD-5057,2025-04-16,2025-04-17,Standard Class,CUST-398,Jeanette Allen,Corporate,United States,Wrightmouth,Hawaii,44478,South,PROD-7347,Office Supplies,Chairs,923.54,10,0.28,250.62
+838,ORD-8854,2025-04-17,2025-04-18,First Class,CUST-225,Matthew Armstrong MD,Home Office,United States,Port William,Arkansas,33287,Central,PROD-5332,Office Supplies,Appliances,110.99,3,0.44,42.85
+839,ORD-8395,2025-04-18,2025-04-19,Standard Class,CUST-882,Micheal Byrd,Home Office,United States,Port Patrick,Wyoming,16401,West,PROD-9895,Office Supplies,Phones,764.64,20,0.07,243.41
+840,ORD-6133,2025-04-19,2025-04-20,Same Day,CUST-647,Maria Park,Consumer,United States,Lake Jesse,Ohio,13762,East,PROD-2333,Office Supplies,Binders,940.14,5,0.3,67.34
+841,ORD-9772,2025-04-20,2025-04-21,Second Class,CUST-544,John Chandler,Consumer,United States,Sarahchester,Alaska,70217,East,PROD-6379,Technology,Tables,123.78,15,0.45,462.55
+842,ORD-7618,2025-04-21,2025-04-22,Standard Class,CUST-658,Ronald Mitchell,Home Office,United States,Howardfurt,Pennsylvania,98717,South,PROD-6132,Furniture,Phones,50.94,13,0.25,91.25
+843,ORD-8694,2025-04-22,2025-04-23,Same Day,CUST-444,Nichole Silva,Home Office,United States,North Crystalland,Mississippi,80585,South,PROD-4181,Technology,Tables,126.87,3,0.15,125.58
+844,ORD-8109,2025-04-23,2025-04-24,Second Class,CUST-470,Elizabeth Andrade,Corporate,United States,East Mollyview,North Carolina,57409,East,PROD-1329,Furniture,Storage,791.71,11,0.07,314.45
+845,ORD-6283,2025-04-24,2025-04-25,Second Class,CUST-918,Stacy Ramos,Home Office,United States,Thomasmouth,Washington,33706,West,PROD-1751,Technology,Tables,372.31,17,0.16,351.27
+846,ORD-9855,2025-04-25,2025-04-26,Same Day,CUST-123,Charles Davis,Consumer,United States,Stephenfurt,South Carolina,52335,Central,PROD-8206,Furniture,Tables,773.88,2,0.24,158.96
+847,ORD-9782,2025-04-26,2025-04-27,First Class,CUST-397,John Walker,Home Office,United States,North Darrylton,Minnesota,17027,West,PROD-5655,Furniture,Tables,850.77,3,0.25,341.41
+848,ORD-5472,2025-04-27,2025-04-28,Same Day,CUST-575,Nicole Rhodes,Corporate,United States,Port Cassandrabury,Arkansas,29885,South,PROD-1956,Technology,Storage,805.29,18,0.21,263.07
+849,ORD-9270,2025-04-28,2025-04-29,Same Day,CUST-953,Jessica Kaiser,Consumer,United States,Robertburgh,South Carolina,20209,West,PROD-2208,Technology,Chairs,664.31,3,0.03,119.26
+850,ORD-2781,2025-04-29,2025-04-30,First Class,CUST-305,Donna Brown,Consumer,United States,South Ashleyville,Wisconsin,66013,West,PROD-3872,Technology,Appliances,157.93,5,0.06,268.21
+851,ORD-5593,2025-04-30,2025-05-01,Second Class,CUST-908,Ryan Smith,Corporate,United States,Lake Laura,Utah,94244,East,PROD-4939,Furniture,Storage,477.16,17,0.36,425.72
+852,ORD-1159,2025-05-01,2025-05-02,Standard Class,CUST-345,Todd Hoffman,Corporate,United States,Stevensonview,Texas,73877,East,PROD-8782,Furniture,Phones,168.18,15,0.49,93.03
+853,ORD-6169,2025-05-02,2025-05-03,Standard Class,CUST-345,Taylor Dodson,Home Office,United States,Port Samantha,Alabama,22912,East,PROD-3601,Furniture,Tables,923.37,18,0.44,-35.69
+854,ORD-9483,2025-05-03,2025-05-04,Standard Class,CUST-252,Angel Mcgrath IV,Consumer,United States,Port Harold,Nebraska,11934,Central,PROD-8382,Furniture,Appliances,432.31,8,0.09,409.52
+855,ORD-1398,2025-05-04,2025-05-05,Same Day,CUST-325,Gabrielle Brewer,Consumer,United States,Lake Nicholaston,Iowa,69359,South,PROD-3632,Office Supplies,Binders,431.71,20,0.46,402.96
+856,ORD-6036,2025-05-05,2025-05-06,Same Day,CUST-788,John Garrison,Corporate,United States,Port Melissaland,Arkansas,11620,West,PROD-5531,Office Supplies,Phones,847.65,19,0.38,376.81
+857,ORD-4430,2025-05-06,2025-05-07,Same Day,CUST-845,Taylor Jones,Corporate,United States,Darrylchester,Idaho,34893,Central,PROD-8696,Office Supplies,Chairs,153.32,13,0.31,380.39
+858,ORD-3481,2025-05-07,2025-05-08,Same Day,CUST-760,Susan Mcfarland,Corporate,United States,Moorefurt,North Carolina,87943,East,PROD-7854,Office Supplies,Storage,844.99,12,0.46,341.31
+859,ORD-4352,2025-05-08,2025-05-09,Second Class,CUST-456,Rose Hoffman,Corporate,United States,Fowlerview,California,83548,East,PROD-5311,Office Supplies,Phones,887.55,1,0.23,313.0
+860,ORD-5380,2025-05-09,2025-05-10,Second Class,CUST-713,Spencer Watkins,Home Office,United States,North Mark,New Mexico,83938,South,PROD-5089,Furniture,Phones,990.29,20,0.17,3.97
+861,ORD-1061,2025-05-10,2025-05-11,Standard Class,CUST-230,Melissa Rich,Consumer,United States,Ericksonfort,Utah,31972,Central,PROD-5215,Furniture,Tables,835.75,14,0.31,241.9
+862,ORD-8964,2025-05-11,2025-05-12,Second Class,CUST-859,Tracy Brown,Consumer,United States,North Brittanyshire,Maryland,59349,East,PROD-6360,Office Supplies,Phones,493.97,7,0.13,353.46
+863,ORD-2435,2025-05-12,2025-05-13,First Class,CUST-726,Kyle Prince,Corporate,United States,Harperbury,Hawaii,63354,East,PROD-1772,Furniture,Binders,65.79,9,0.22,-27.34
+864,ORD-3334,2025-05-13,2025-05-14,Same Day,CUST-936,Maria Diaz DDS,Home Office,United States,Michaelchester,Rhode Island,30861,West,PROD-9586,Technology,Appliances,625.46,9,0.3,426.34
+865,ORD-8615,2025-05-14,2025-05-15,Same Day,CUST-985,Debbie Ramirez,Consumer,United States,Timothychester,Ohio,88609,West,PROD-7973,Furniture,Appliances,81.76,4,0.39,37.22
+866,ORD-8394,2025-05-15,2025-05-16,Standard Class,CUST-881,Charles Reed,Consumer,United States,Port Emilystad,New Mexico,16431,West,PROD-1368,Furniture,Phones,321.28,18,0.28,493.13
+867,ORD-1766,2025-05-16,2025-05-17,First Class,CUST-624,Melanie Flores PhD,Corporate,United States,South Stevefurt,Tennessee,26275,East,PROD-7207,Furniture,Appliances,476.11,5,0.19,-30.94
+868,ORD-1031,2025-05-17,2025-05-18,First Class,CUST-614,Caleb Thomas,Consumer,United States,Jasonville,Alabama,71288,South,PROD-2027,Technology,Binders,12.95,6,0.36,261.08
+869,ORD-3009,2025-05-18,2025-05-19,First Class,CUST-328,Corey Ray,Home Office,United States,West Mary,Washington,23857,East,PROD-2324,Office Supplies,Binders,524.92,13,0.36,431.98
+870,ORD-8169,2025-05-19,2025-05-20,Standard Class,CUST-569,Mary Williams,Consumer,United States,Barnesshire,Illinois,26027,West,PROD-7628,Furniture,Chairs,252.95,1,0.35,295.05
+871,ORD-1148,2025-05-20,2025-05-21,Second Class,CUST-401,Robert Medina,Corporate,United States,Lake Stephenbury,Massachusetts,70481,East,PROD-1035,Technology,Tables,368.08,3,0.05,197.8
+872,ORD-8982,2025-05-21,2025-05-22,Second Class,CUST-205,Michael Gomez,Home Office,United States,Nancyfort,Arizona,61278,South,PROD-3416,Technology,Accessories,422.46,13,0.43,71.84
+873,ORD-9786,2025-05-22,2025-05-23,First Class,CUST-689,Teresa Bird,Home Office,United States,Phillipsmouth,Iowa,35006,West,PROD-3649,Furniture,Accessories,714.35,3,0.38,-22.18
+874,ORD-8531,2025-05-23,2025-05-24,Same Day,CUST-384,Derrick Lucas,Home Office,United States,Lake Jeffreyview,Oregon,12919,West,PROD-3525,Office Supplies,Phones,754.26,7,0.36,402.37
+875,ORD-5260,2025-05-24,2025-05-25,Same Day,CUST-687,Kevin Martinez,Home Office,United States,Mitchellfort,Indiana,30929,South,PROD-4166,Furniture,Accessories,779.48,7,0.41,-8.41
+876,ORD-1367,2025-05-25,2025-05-26,Standard Class,CUST-637,April Luna,Corporate,United States,East Wandafurt,Nevada,33038,East,PROD-2337,Furniture,Chairs,179.01,8,0.2,-41.06
+877,ORD-7343,2025-05-26,2025-05-27,First Class,CUST-410,Stephanie Contreras,Corporate,United States,Clintonshire,Indiana,39098,West,PROD-6126,Technology,Accessories,376.73,3,0.18,441.8
+878,ORD-9317,2025-05-27,2025-05-28,First Class,CUST-257,Ariel Bray PhD,Consumer,United States,West Melinda,South Carolina,69100,East,PROD-1918,Technology,Appliances,991.16,7,0.41,221.11
+879,ORD-5055,2025-05-28,2025-05-29,Second Class,CUST-161,Kayla Garcia,Home Office,United States,Thorntonland,Massachusetts,18124,West,PROD-2354,Furniture,Binders,522.44,13,0.07,232.27
+880,ORD-3153,2025-05-29,2025-05-30,Second Class,CUST-763,Amber Hale,Consumer,United States,Calebfort,Delaware,96026,East,PROD-4482,Office Supplies,Binders,437.69,4,0.3,326.42
+881,ORD-8296,2025-05-30,2025-05-31,Second Class,CUST-589,Melissa Marks,Consumer,United States,Donaldton,Oregon,53298,South,PROD-1145,Furniture,Chairs,191.22,8,0.45,247.52
+882,ORD-1818,2025-05-31,2025-06-01,Same Day,CUST-215,Kevin Fischer,Home Office,United States,East Josephland,New Jersey,69906,Central,PROD-1905,Technology,Appliances,215.4,14,0.41,-22.27
+883,ORD-7791,2025-06-01,2025-06-02,Same Day,CUST-355,Yolanda Harrison,Home Office,United States,Catherineside,Wyoming,67246,East,PROD-9436,Technology,Binders,236.56,12,0.16,151.17
+884,ORD-3800,2025-06-02,2025-06-03,Standard Class,CUST-461,David Carson,Home Office,United States,East Christinaville,Virginia,44236,East,PROD-7612,Furniture,Appliances,911.44,13,0.19,113.65
+885,ORD-9111,2025-06-03,2025-06-04,Standard Class,CUST-428,Karen Young,Consumer,United States,Lisashire,Kentucky,28199,South,PROD-1987,Technology,Accessories,954.58,4,0.35,72.97
+886,ORD-5774,2025-06-04,2025-06-05,Same Day,CUST-844,Erin Palmer,Corporate,United States,Hendrixton,New Mexico,86946,West,PROD-4689,Furniture,Storage,555.35,8,0.39,430.52
+887,ORD-2674,2025-06-05,2025-06-06,First Class,CUST-304,Daniel Ibarra,Consumer,United States,Rebekahside,South Dakota,77555,East,PROD-8532,Technology,Phones,952.77,4,0.15,348.89
+888,ORD-2630,2025-06-06,2025-06-07,First Class,CUST-681,Diane Nguyen,Consumer,United States,Christopherside,California,78191,East,PROD-9008,Office Supplies,Accessories,647.81,11,0.19,280.46
+889,ORD-3705,2025-06-07,2025-06-08,First Class,CUST-484,Troy Patel,Consumer,United States,Carolton,Nevada,23740,West,PROD-8025,Furniture,Storage,497.58,9,0.13,37.61
+890,ORD-3369,2025-06-08,2025-06-09,First Class,CUST-260,Jonathan Peterson,Corporate,United States,West Williamport,North Carolina,37005,East,PROD-7923,Furniture,Tables,556.2,13,0.1,485.16
+891,ORD-4908,2025-06-09,2025-06-10,First Class,CUST-643,Jason Floyd,Corporate,United States,Pearsonchester,Utah,98911,East,PROD-2660,Office Supplies,Accessories,357.11,14,0.3,426.25
+892,ORD-8530,2025-06-10,2025-06-11,Same Day,CUST-399,David Hayes,Consumer,United States,Port Ryanport,New York,38687,Central,PROD-3778,Office Supplies,Appliances,29.69,7,0.18,172.39
+893,ORD-8587,2025-06-11,2025-06-12,Same Day,CUST-866,Elizabeth Henson,Corporate,United States,Toddstad,Kentucky,65900,Central,PROD-7312,Office Supplies,Phones,334.93,3,0.02,279.55
+894,ORD-7564,2025-06-12,2025-06-13,First Class,CUST-421,Nicole Fisher,Corporate,United States,South Kathy,Nevada,79319,Central,PROD-1289,Technology,Tables,233.64,17,0.02,408.2
+895,ORD-1058,2025-06-13,2025-06-14,Same Day,CUST-542,Connie Brown,Consumer,United States,West Paul,Washington,28227,West,PROD-3582,Technology,Accessories,572.91,2,0.12,6.65
+896,ORD-9350,2025-06-14,2025-06-15,Standard Class,CUST-933,Patrick Bullock,Home Office,United States,Port Joseph,South Carolina,50677,West,PROD-3101,Office Supplies,Chairs,41.64,7,0.03,12.75
+897,ORD-5830,2025-06-15,2025-06-16,Same Day,CUST-145,Wendy Nielsen,Consumer,United States,Lisaport,Minnesota,11845,West,PROD-5543,Office Supplies,Accessories,685.19,12,0.23,250.98
+898,ORD-5337,2025-06-16,2025-06-17,First Class,CUST-914,James Wise,Corporate,United States,Jonesshire,Kentucky,80697,East,PROD-2568,Office Supplies,Tables,132.76,20,0.43,439.69
+899,ORD-1280,2025-06-17,2025-06-18,First Class,CUST-680,Paula Jackson,Corporate,United States,Johnsonfurt,Kansas,26361,Central,PROD-4822,Office Supplies,Chairs,675.31,12,0.16,-29.53
+900,ORD-4799,2025-06-18,2025-06-19,Same Day,CUST-864,Lisa Gomez,Home Office,United States,Gilesland,Arkansas,36862,Central,PROD-9165,Technology,Tables,706.04,12,0.03,60.14
+901,ORD-2864,2025-06-19,2025-06-20,Second Class,CUST-180,Cynthia Hernandez,Consumer,United States,Lake Ashley,Illinois,28312,West,PROD-9958,Office Supplies,Accessories,560.27,12,0.18,363.98
+902,ORD-5744,2025-06-20,2025-06-21,Second Class,CUST-379,Jessica Nichols,Home Office,United States,Oconnortown,North Dakota,19628,West,PROD-6477,Furniture,Storage,51.52,10,0.33,374.07
+903,ORD-6798,2025-06-21,2025-06-22,Same Day,CUST-268,Tammy Holmes,Corporate,United States,New Elizabeth,New Mexico,88796,East,PROD-7526,Furniture,Tables,333.58,6,0.19,496.87
+904,ORD-3011,2025-06-22,2025-06-23,Standard Class,CUST-669,William Escobar,Consumer,United States,Jamesside,Oregon,52751,East,PROD-8311,Office Supplies,Appliances,223.1,17,0.08,149.62
+905,ORD-3605,2025-06-23,2025-06-24,First Class,CUST-675,Wyatt Sparks,Home Office,United States,West Timothyshire,Oregon,53802,West,PROD-5803,Technology,Chairs,392.87,16,0.41,108.55
+906,ORD-8783,2025-06-24,2025-06-25,Standard Class,CUST-328,Matthew Miles,Home Office,United States,Travistown,Pennsylvania,14376,Central,PROD-6273,Office Supplies,Storage,470.27,12,0.13,65.3
+907,ORD-8930,2025-06-25,2025-06-26,Standard Class,CUST-422,Colleen Bell,Corporate,United States,South Teresa,South Dakota,88148,West,PROD-8621,Technology,Phones,725.42,9,0.04,101.2
+908,ORD-1894,2025-06-26,2025-06-27,First Class,CUST-885,Juan Gilbert,Corporate,United States,Christopherbury,Arkansas,51221,East,PROD-2681,Technology,Phones,586.74,4,0.22,137.46
+909,ORD-7364,2025-06-27,2025-06-28,Standard Class,CUST-361,Travis Hicks,Consumer,United States,Lake Aaron,Minnesota,94585,West,PROD-4326,Technology,Tables,811.54,15,0.3,45.65
+910,ORD-2788,2025-06-28,2025-06-29,Second Class,CUST-911,Steven Roberts,Consumer,United States,Johnsonhaven,Ohio,85562,Central,PROD-4021,Office Supplies,Storage,489.31,18,0.22,438.91
+911,ORD-9966,2025-06-29,2025-06-30,Standard Class,CUST-709,Alex Silva,Home Office,United States,Kingstad,Colorado,57520,West,PROD-5329,Furniture,Accessories,630.52,18,0.26,484.27
+912,ORD-8465,2025-06-30,2025-07-01,Second Class,CUST-554,Curtis Sullivan,Consumer,United States,Carlshire,Massachusetts,96097,East,PROD-3761,Technology,Binders,136.8,18,0.18,295.12
+913,ORD-1947,2025-07-01,2025-07-02,Second Class,CUST-406,Alejandro Leonard,Corporate,United States,Port William,South Carolina,27682,West,PROD-2568,Furniture,Tables,49.34,11,0.25,47.56
+914,ORD-4517,2025-07-02,2025-07-03,Same Day,CUST-277,Virginia Gordon,Corporate,United States,Lawsonshire,Wyoming,30310,West,PROD-8569,Office Supplies,Storage,672.3,18,0.12,496.45
+915,ORD-5425,2025-07-03,2025-07-04,First Class,CUST-520,Jorge Phillips,Home Office,United States,Thomasview,Pennsylvania,64146,West,PROD-4574,Technology,Chairs,652.85,17,0.21,354.86
+916,ORD-5898,2025-07-04,2025-07-05,Same Day,CUST-900,Stephen Rios,Home Office,United States,Wellsborough,Pennsylvania,54279,Central,PROD-6408,Technology,Chairs,262.78,8,0.41,480.09
+917,ORD-7879,2025-07-05,2025-07-06,Same Day,CUST-444,Ronald Monroe,Consumer,United States,North Mitchell,Texas,92713,South,PROD-3367,Furniture,Tables,405.13,19,0.43,450.2
+918,ORD-6469,2025-07-06,2025-07-07,First Class,CUST-413,Selena Carey,Home Office,United States,Randallhaven,Vermont,94699,South,PROD-3842,Furniture,Binders,123.8,10,0.5,446.08
+919,ORD-2075,2025-07-07,2025-07-08,Standard Class,CUST-542,Randall Oliver,Consumer,United States,Wellsside,Wisconsin,92468,East,PROD-5700,Technology,Tables,398.11,1,0.02,194.96
+920,ORD-5217,2025-07-08,2025-07-09,Second Class,CUST-320,Stacy Underwood,Consumer,United States,New Jerry,Maryland,80012,South,PROD-2320,Furniture,Binders,922.85,15,0.17,94.3
+921,ORD-6510,2025-07-09,2025-07-10,Standard Class,CUST-560,Heather Osborn,Consumer,United States,East Jennifer,Hawaii,59429,South,PROD-4791,Office Supplies,Accessories,621.02,13,0.45,-14.21
+922,ORD-1370,2025-07-10,2025-07-11,Standard Class,CUST-824,Adam Richardson,Corporate,United States,Melanieport,South Dakota,40156,Central,PROD-3872,Furniture,Appliances,64.09,8,0.24,199.86
+923,ORD-7096,2025-07-11,2025-07-12,Standard Class,CUST-991,Morgan Smith,Home Office,United States,Lake Thomas,Mississippi,70947,East,PROD-5061,Technology,Storage,881.11,6,0.09,269.03
+924,ORD-2635,2025-07-12,2025-07-13,Standard Class,CUST-595,Julie Meyer,Corporate,United States,New Debbieburgh,Delaware,59397,South,PROD-8700,Furniture,Accessories,453.67,12,0.42,123.82
+925,ORD-9793,2025-07-13,2025-07-14,Second Class,CUST-253,Michelle Perry,Corporate,United States,South Chrisview,Indiana,80701,East,PROD-6356,Technology,Storage,399.54,10,0.24,-21.46
+926,ORD-5767,2025-07-14,2025-07-15,First Class,CUST-864,Kevin Morgan,Home Office,United States,South Richardbury,Florida,62347,East,PROD-9022,Furniture,Binders,347.17,10,0.01,388.26
+927,ORD-1361,2025-07-15,2025-07-16,Second Class,CUST-209,Tammy Dixon,Home Office,United States,East Hollyton,Tennessee,77908,West,PROD-3206,Furniture,Storage,211.26,11,0.33,57.66
+928,ORD-5787,2025-07-16,2025-07-17,First Class,CUST-512,Heather Phillips,Home Office,United States,Leonardbury,Delaware,98733,South,PROD-2841,Technology,Accessories,161.16,20,0.38,-6.25
+929,ORD-6071,2025-07-17,2025-07-18,Second Class,CUST-956,Philip Lewis,Corporate,United States,Gilbertchester,Virginia,64286,East,PROD-3440,Office Supplies,Tables,947.42,13,0.21,196.98
+930,ORD-5425,2025-07-18,2025-07-19,First Class,CUST-872,John Stevens,Home Office,United States,Barrettton,Ohio,24665,Central,PROD-5136,Technology,Storage,65.15,3,0.18,370.9
+931,ORD-2947,2025-07-19,2025-07-20,Same Day,CUST-215,Danielle Miller,Corporate,United States,Taylorton,Maryland,51826,West,PROD-3239,Office Supplies,Accessories,708.85,1,0.09,499.57
+932,ORD-5168,2025-07-20,2025-07-21,Same Day,CUST-641,Bryce Vincent,Corporate,United States,Georgefort,West Virginia,86021,East,PROD-7187,Office Supplies,Binders,418.25,17,0.05,73.72
+933,ORD-1125,2025-07-21,2025-07-22,First Class,CUST-663,Christopher Mitchell,Corporate,United States,North Jeremiah,Nebraska,83267,South,PROD-5879,Furniture,Phones,671.65,2,0.24,-5.76
+934,ORD-9091,2025-07-22,2025-07-23,Second Class,CUST-928,Bonnie Cook,Home Office,United States,Julieshire,Tennessee,24803,Central,PROD-8757,Furniture,Storage,257.85,8,0.01,465.03
+935,ORD-8004,2025-07-23,2025-07-24,Same Day,CUST-262,Michael Johnson,Corporate,United States,Walkerhaven,Kentucky,20442,East,PROD-6656,Technology,Accessories,482.89,20,0.22,184.73
+936,ORD-9567,2025-07-24,2025-07-25,Same Day,CUST-380,Audrey Drake,Home Office,United States,Valdezberg,Connecticut,87392,West,PROD-4810,Furniture,Phones,952.06,6,0.4,425.52
+937,ORD-6114,2025-07-25,2025-07-26,First Class,CUST-678,Mark Johnson,Home Office,United States,Santosview,South Carolina,22887,Central,PROD-5361,Technology,Binders,657.48,18,0.09,25.54
+938,ORD-3395,2025-07-26,2025-07-27,Same Day,CUST-721,Thomas Reid,Corporate,United States,Amyshire,Wyoming,67316,East,PROD-4590,Furniture,Tables,115.02,7,0.41,282.85
+939,ORD-8929,2025-07-27,2025-07-28,Second Class,CUST-337,Kelly Mcintosh,Corporate,United States,Burnsfurt,Delaware,53914,Central,PROD-3753,Office Supplies,Binders,899.37,20,0.15,195.7
+940,ORD-6253,2025-07-28,2025-07-29,Second Class,CUST-731,Andrew Wright,Corporate,United States,New Zacharyfurt,Wisconsin,84462,East,PROD-4487,Furniture,Chairs,449.8,15,0.08,360.38
+941,ORD-6707,2025-07-29,2025-07-30,First Class,CUST-606,Mrs. Misty Meyer,Home Office,United States,Lake Dana,New Jersey,64967,East,PROD-7422,Technology,Tables,338.9,19,0.43,20.58
+942,ORD-2265,2025-07-30,2025-07-31,Second Class,CUST-488,Jennifer Hill,Corporate,United States,West Joseph,Massachusetts,75865,West,PROD-3834,Furniture,Phones,92.69,2,0.05,472.7
+943,ORD-2578,2025-07-31,2025-08-01,Second Class,CUST-706,Cindy Nichols,Corporate,United States,Port Jessica,Louisiana,85613,West,PROD-7985,Furniture,Appliances,102.63,4,0.05,175.68
+944,ORD-1453,2025-08-01,2025-08-02,First Class,CUST-329,Jeffrey Vasquez,Consumer,United States,Olsonland,Nebraska,70328,East,PROD-4767,Technology,Tables,996.24,17,0.28,394.87
+945,ORD-5050,2025-08-02,2025-08-03,First Class,CUST-400,Tiffany Martinez,Consumer,United States,East Raymond,Missouri,78654,South,PROD-5192,Technology,Tables,912.4,3,0.4,368.66
+946,ORD-3542,2025-08-03,2025-08-04,First Class,CUST-604,Linda Waters DDS,Consumer,United States,Williamsview,New York,76826,South,PROD-8333,Technology,Accessories,476.51,15,0.34,96.94
+947,ORD-6801,2025-08-04,2025-08-05,First Class,CUST-734,Alfred Ross,Consumer,United States,East Austin,Pennsylvania,86210,Central,PROD-7698,Furniture,Storage,203.57,8,0.07,326.84
+948,ORD-2242,2025-08-05,2025-08-06,First Class,CUST-421,Sandra Jordan,Home Office,United States,Brownton,Colorado,34185,Central,PROD-7226,Furniture,Storage,597.4,16,0.13,97.37
+949,ORD-1794,2025-08-06,2025-08-07,First Class,CUST-541,Tracey Stewart,Consumer,United States,Barrfort,Indiana,73950,Central,PROD-1362,Office Supplies,Appliances,851.8,1,0.37,302.7
+950,ORD-2983,2025-08-07,2025-08-08,Same Day,CUST-977,Victoria Heath,Home Office,United States,Lewisport,Idaho,30385,West,PROD-2700,Office Supplies,Accessories,436.9,10,0.44,224.9
+951,ORD-2050,2025-08-08,2025-08-09,Second Class,CUST-297,Scott Ruiz,Corporate,United States,Mcphersonmouth,New Hampshire,97522,East,PROD-9044,Technology,Phones,140.76,8,0.4,-37.79
+952,ORD-8810,2025-08-09,2025-08-10,Standard Class,CUST-591,Christopher Goodman,Home Office,United States,New Seanberg,Washington,80693,East,PROD-2583,Technology,Tables,793.08,8,0.14,114.09
+953,ORD-3262,2025-08-10,2025-08-11,First Class,CUST-126,Tiffany Villanueva,Home Office,United States,Port Darren,Delaware,40983,West,PROD-8819,Furniture,Chairs,869.5,2,0.19,203.28
+954,ORD-1813,2025-08-11,2025-08-12,Standard Class,CUST-914,William Wilkinson,Home Office,United States,Jennifermouth,Iowa,88257,South,PROD-4913,Furniture,Accessories,333.86,17,0.26,30.4
+955,ORD-1491,2025-08-12,2025-08-13,Standard Class,CUST-359,Donald Rivera,Home Office,United States,Port Sheryl,Colorado,46075,West,PROD-2620,Office Supplies,Storage,984.36,11,0.23,90.55
+956,ORD-7873,2025-08-13,2025-08-14,Second Class,CUST-941,Dr. Diana Garcia MD,Home Office,United States,Michaelchester,Utah,71592,East,PROD-3208,Office Supplies,Storage,563.63,17,0.37,35.83
+957,ORD-3991,2025-08-14,2025-08-15,Standard Class,CUST-564,Richard Collins,Consumer,United States,Lake Brittanyborough,Kansas,73256,West,PROD-6086,Technology,Tables,439.73,18,0.06,43.76
+958,ORD-6338,2025-08-15,2025-08-16,Standard Class,CUST-300,Jessica Skinner,Consumer,United States,Lake Darleneburgh,Massachusetts,25281,Central,PROD-2650,Furniture,Tables,173.7,13,0.39,132.57
+959,ORD-6652,2025-08-16,2025-08-17,Standard Class,CUST-168,Danielle Estrada,Consumer,United States,Justinville,Kansas,34884,South,PROD-4585,Office Supplies,Binders,493.45,15,0.24,446.99
+960,ORD-8192,2025-08-17,2025-08-18,Second Class,CUST-555,Mark Adams,Home Office,United States,Port Timothyland,Delaware,79081,East,PROD-6805,Technology,Binders,668.14,7,0.48,331.54
+961,ORD-9452,2025-08-18,2025-08-19,Standard Class,CUST-689,Melissa Daniels,Consumer,United States,North David,Indiana,85681,Central,PROD-4803,Furniture,Appliances,562.13,8,0.08,106.27
+962,ORD-5923,2025-08-19,2025-08-20,Second Class,CUST-360,Jacob Graham,Corporate,United States,Marvinchester,Vermont,36634,East,PROD-4460,Furniture,Storage,890.61,13,0.11,91.35
+963,ORD-9504,2025-08-20,2025-08-21,Second Class,CUST-306,Noah Thomas,Corporate,United States,Reedville,Indiana,54590,South,PROD-8982,Office Supplies,Chairs,591.62,9,0.13,446.6
+964,ORD-8420,2025-08-21,2025-08-22,First Class,CUST-662,Nina Miller,Consumer,United States,West Frankville,Delaware,21780,West,PROD-9016,Technology,Chairs,630.03,2,0.1,284.44
+965,ORD-9933,2025-08-22,2025-08-23,Standard Class,CUST-709,Juan Smith,Corporate,United States,Ericafort,South Dakota,61910,East,PROD-2889,Technology,Tables,576.69,12,0.11,-48.67
+966,ORD-7085,2025-08-23,2025-08-24,Second Class,CUST-400,Brian Burns,Corporate,United States,Jonesshire,Missouri,59108,Central,PROD-9655,Technology,Chairs,980.73,10,0.17,474.37
+967,ORD-2495,2025-08-24,2025-08-25,Standard Class,CUST-803,Ashley Jenkins,Corporate,United States,Port Nicolemouth,Louisiana,32386,East,PROD-1655,Furniture,Tables,302.13,8,0.35,455.4
+968,ORD-9549,2025-08-25,2025-08-26,Standard Class,CUST-895,Ana Williams,Consumer,United States,East Caleb,Colorado,27914,Central,PROD-8413,Office Supplies,Tables,750.59,1,0.48,342.53
+969,ORD-6787,2025-08-26,2025-08-27,Standard Class,CUST-756,Cody Davis,Corporate,United States,Kellyside,Oklahoma,49842,Central,PROD-1656,Office Supplies,Tables,755.05,2,0.25,212.35
+970,ORD-6919,2025-08-27,2025-08-28,Second Class,CUST-220,John Espinoza,Corporate,United States,East Patricktown,Washington,88351,West,PROD-3340,Technology,Phones,36.61,8,0.19,431.95
+971,ORD-5228,2025-08-28,2025-08-29,Second Class,CUST-450,Denise White,Home Office,United States,West Carla,Massachusetts,46501,Central,PROD-3157,Office Supplies,Binders,438.31,2,0.44,168.43
+972,ORD-4962,2025-08-29,2025-08-30,First Class,CUST-945,Nicole Black,Corporate,United States,Hernandezside,Texas,64077,East,PROD-7554,Furniture,Accessories,180.62,6,0.05,40.97
+973,ORD-1557,2025-08-30,2025-08-31,Same Day,CUST-329,Anthony Reynolds,Home Office,United States,South Shannonside,New York,10548,South,PROD-9218,Furniture,Chairs,437.65,20,0.29,-16.36
+974,ORD-6535,2025-08-31,2025-09-01,Second Class,CUST-369,Robert Maddox,Home Office,United States,Port Mariahbury,Missouri,41492,Central,PROD-4759,Technology,Storage,973.02,3,0.41,146.57
+975,ORD-8654,2025-09-01,2025-09-02,Standard Class,CUST-696,Nicholas Smith,Consumer,United States,Vasquezville,South Carolina,54633,East,PROD-6664,Technology,Storage,360.48,3,0.38,428.85
+976,ORD-7245,2025-09-02,2025-09-03,First Class,CUST-574,Lindsay Hooper,Home Office,United States,Davidburgh,West Virginia,68610,West,PROD-4306,Furniture,Appliances,73.73,3,0.28,281.14
+977,ORD-2637,2025-09-03,2025-09-04,First Class,CUST-533,Earl Randall,Corporate,United States,Port Jessicatown,Alabama,64030,Central,PROD-7167,Office Supplies,Appliances,71.78,6,0.06,141.29
+978,ORD-4775,2025-09-04,2025-09-05,Standard Class,CUST-509,Autumn Jones,Corporate,United States,Tracyland,South Carolina,64747,East,PROD-6119,Technology,Appliances,473.21,18,0.46,101.3
+979,ORD-6912,2025-09-05,2025-09-06,Standard Class,CUST-666,Todd Simmons,Corporate,United States,West Chadville,Utah,52694,Central,PROD-7849,Technology,Binders,716.66,4,0.25,482.58
+980,ORD-6299,2025-09-06,2025-09-07,Second Class,CUST-173,Jason Shea,Corporate,United States,Lake Michaelton,Maryland,60797,South,PROD-9941,Office Supplies,Storage,469.86,16,0.2,459.83
+981,ORD-3770,2025-09-07,2025-09-08,Standard Class,CUST-599,Larry Johnson,Corporate,United States,Jacquelineburgh,New Jersey,38831,East,PROD-1239,Furniture,Accessories,653.41,2,0.1,398.15
+982,ORD-6442,2025-09-08,2025-09-09,First Class,CUST-323,Kevin Wells,Corporate,United States,New Mark,Arkansas,27516,Central,PROD-8804,Technology,Accessories,696.31,5,0.43,379.52
+983,ORD-4448,2025-09-09,2025-09-10,First Class,CUST-233,Christopher Meyer,Home Office,United States,Laurenfurt,Indiana,66905,West,PROD-2000,Furniture,Chairs,23.79,16,0.4,7.4
+984,ORD-1530,2025-09-10,2025-09-11,Second Class,CUST-501,Alexis Day,Corporate,United States,North Shannonland,Maryland,55485,West,PROD-1015,Furniture,Phones,186.69,16,0.13,19.19
+985,ORD-6928,2025-09-11,2025-09-12,First Class,CUST-988,Mrs. Sandra Gardner DDS,Corporate,United States,Georgebury,Nebraska,10268,Central,PROD-1626,Technology,Binders,896.69,6,0.14,367.26
+986,ORD-1357,2025-09-12,2025-09-13,Same Day,CUST-855,Ronald Medina,Consumer,United States,Grayside,Hawaii,10969,West,PROD-5182,Furniture,Binders,631.49,11,0.12,112.44
+987,ORD-1557,2025-09-13,2025-09-14,Second Class,CUST-696,Timothy Moore,Home Office,United States,North Sheila,Florida,12854,West,PROD-3341,Technology,Storage,801.07,3,0.19,470.47
+988,ORD-3259,2025-09-14,2025-09-15,Standard Class,CUST-918,Deborah Ferguson,Corporate,United States,East Lisaville,New Mexico,36257,South,PROD-8314,Furniture,Tables,245.96,10,0.35,268.46
+989,ORD-9061,2025-09-15,2025-09-16,Standard Class,CUST-616,Mr. Dennis Butler,Home Office,United States,Vickistad,Louisiana,58489,South,PROD-3135,Technology,Storage,272.7,17,0.01,91.72
+990,ORD-1762,2025-09-16,2025-09-17,First Class,CUST-789,Daniel Ellison,Consumer,United States,West Spencer,Arkansas,87091,Central,PROD-1644,Technology,Storage,922.6,19,0.46,178.04
+991,ORD-1585,2025-09-17,2025-09-18,Same Day,CUST-714,Eric Sullivan,Corporate,United States,New Randy,Florida,57214,South,PROD-6847,Technology,Accessories,758.84,6,0.5,-34.69
+992,ORD-4129,2025-09-18,2025-09-19,First Class,CUST-203,Jacqueline Davis,Consumer,United States,Charlesport,Iowa,27076,Central,PROD-4507,Office Supplies,Accessories,200.73,6,0.4,310.74
+993,ORD-1433,2025-09-19,2025-09-20,Second Class,CUST-463,Richard Wood,Consumer,United States,West Mario,Oklahoma,79191,East,PROD-6442,Office Supplies,Appliances,553.71,1,0.49,163.0
+994,ORD-9835,2025-09-20,2025-09-21,Second Class,CUST-881,Joshua Finley,Home Office,United States,Rebeccamouth,Tennessee,52052,Central,PROD-9293,Technology,Appliances,667.19,1,0.04,200.1
+995,ORD-6290,2025-09-21,2025-09-22,First Class,CUST-146,James Arroyo,Corporate,United States,North Joseph,Idaho,22695,South,PROD-8939,Office Supplies,Tables,28.61,11,0.4,345.16
+996,ORD-4566,2025-09-22,2025-09-23,Second Class,CUST-707,Hannah Rivera,Consumer,United States,Port Melissaborough,Utah,61694,Central,PROD-7802,Furniture,Accessories,695.08,18,0.11,-25.86
+997,ORD-1485,2025-09-23,2025-09-24,Same Day,CUST-840,Chad Harrell,Consumer,United States,South Taylor,Oklahoma,84039,East,PROD-8271,Furniture,Appliances,910.57,1,0.15,171.83
+998,ORD-9075,2025-09-24,2025-09-25,Same Day,CUST-350,Robert Padilla,Corporate,United States,South Lauraland,North Carolina,50358,South,PROD-2726,Furniture,Binders,347.81,6,0.3,490.55
+999,ORD-7151,2025-09-25,2025-09-26,Second Class,CUST-972,Walter Wagner,Corporate,United States,Micheleville,Montana,16833,West,PROD-3558,Furniture,Appliances,15.8,17,0.11,73.35
+1000,ORD-9692,2025-09-26,2025-09-27,First Class,CUST-335,Nancy Price,Consumer,United States,Eddieton,Georgia,88658,East,PROD-8967,Office Supplies,Accessories,767.59,11,0.09,342.1
